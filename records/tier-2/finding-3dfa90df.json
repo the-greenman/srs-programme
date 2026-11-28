@@ -1,0 +1,28 @@
+{
+  "instanceId": "3dfa90df-db5e-4826-a8ab-5892e5533d00",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "Using contains as the 'uses' edge renders parts today, and makes the structural tree claim the item is made of the part",
+    "summary": "On a copy of the prototype, contains from agenda items to parts plus titleFieldId rendered the layered meeting with reuse; W-001 then appeared in the tree three times instead of twice.",
+    "evidence": [
+      "LTH prototype copy g-repo: srs tree count of W-001, 2 before and 3 after; render of meeting-plan with titleFieldId, 2026-11-28"
+    ],
+    "body": "No validator warning for two contains parents. The part's container had to be duplicated as contains edges, depth is unbounded, and only contains can be followed. Acceptable in local prototypes only, never in the standard."
+  },
+  "tags": [
+    "research",
+    "topic:navigation",
+    "prototype"
+  ],
+  "createdAt": "2026-11-28T19:38:08.741276755+00:00",
+  "updatedAt": "2026-11-28T19:38:08.741278314+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

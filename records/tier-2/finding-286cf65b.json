@@ -1,0 +1,28 @@
+{
+  "instanceId": "286cf65b-356d-4834-aa90-7902d254a60b",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "Rendered compositions drop integer, number and boolean field values",
+    "summary": "value_to_text_owned in render_service.rs returns text only for strings and string lists, so a placement's minutes never render.",
+    "evidence": [
+      "srs-rust crates/srs-repository/src/render_service.rs value_to_text_owned; LTH prototype meeting-plan render, 2026-11-28"
+    ],
+    "body": "Found while rendering agenda items whose minutes is an integer field. Placement values (a session's length, a module-use's minutes) depend on this. A bug, to be filed as a bug."
+  },
+  "tags": [
+    "research",
+    "topic:navigation",
+    "bug"
+  ],
+  "createdAt": "2026-11-28T19:38:08.891749658+00:00",
+  "updatedAt": "2026-11-28T19:38:08.891754330+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

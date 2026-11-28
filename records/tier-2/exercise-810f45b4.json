@@ -6,10 +6,10 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "How does a section follow a relation to the part a member uses?",
-    "thinking_reached": "Raised by Research: Navigable repositories, part 2. The contains recursion is the seam; RFC-050 Alt B is the objection to answer.",
-    "tensions": "Options, none chosen:\n- A. An option on an arranged container-subset section: relation type, direction, target (record or its section container), depth.\n- B. Bring back relation-query as its own section source.\n- C. A declared edge on the container (a child entry pointing at another container), no renderer traversal.",
+    "thinking_reached": "Investigated 2026-11-28 (options document attached to Research: Navigable repositories, part 2): seven options against twelve criteria, a spike of E (324 lines, tests pass) and a test of the contains workaround. Recommended, not chosen: E, relationsPresentation entries that expand in place, in one RFC that amends RFC-042 [R13], answers RFC-050 Alt B and records the return of relation-query capability under rfc-decision-4f1e12e5.",
+    "tensions": "Options, none chosen:\n- A. An option on an arranged container-subset section.\n- B. Bring back relation-query as its own section source (rejected in the investigation).\n- C. Declared child containers per placement (rejected: cannot place a part twice).\n- D. A reference field expanded by a View (not seen by the graph).\n- E. relationsPresentation entries gain expand (recommended).\n- F. Strata on the Blueprint supply default expansions (complementary).\n- G. contains as the uses edge (prototype workaround only).",
     "unresolved_questions": "Whether A keeps arranged order and placement values in practice; whether a relation path (derived-from then inverse evidences) needs B.",
-    "next_action": "Prototype A against muDemocracy's Video 1 once its records exist."
+    "next_action": "Owner rules between E and A; then draft the RFC with the protocol holon (shared with its strata unit)."
   },
   "lifecycleState": "open",
   "tags": [
@@ -18,7 +18,7 @@
     "topic:navigation"
   ],
   "createdAt": "2026-11-28T18:00:21.538792319+00:00",
-  "updatedAt": "2026-11-28T18:00:21.538794084+00:00",
+  "updatedAt": "2026-11-28T19:38:10.436354925+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:researcher",

@@ -17,6 +17,13 @@
       "content": "The fix is to generalise the hard-coded contains recursion: relation type, direction, target (the record or its section container) and depth, on an arranged container-subset section. Order and placement values then come free, and childContainerIds stays unordered as RFC-034 requires. A relation path gives evidence drill-down (derived-from claim, then incoming evidences). Answers SP-201."
     }
   ],
+  "sourceRefs": [
+    {
+      "sourceType": "repository-document",
+      "sourceId": "33ef1f66-ac6e-4a97-b2bb-e8c18b121edc",
+      "sourceRole": "attaches"
+    }
+  ],
   "createdBy": {
     "kind": "ai",
     "id": "agent:researcher",
