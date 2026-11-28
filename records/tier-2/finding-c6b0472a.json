@@ -1,0 +1,27 @@
+{
+  "instanceId": "c6b0472a-24e1-4498-9a9e-a1366d5de3f6",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "RFC-042 [R13] admits a different parent-child shape only through declared child containers",
+    "summary": "Rendering a part under the item that uses it is a parent-child shape that differs from contains; [R13] as amended in Revision 5 allows that only through declared child containers.",
+    "evidence": [
+      "srs rfcs/rfc-042-concept-tree-spine.md [R13] (Revision 5 sentence)"
+    ],
+    "body": "So any relation-following option (A or E) must amend [R13] in the same RFC, keeping the rule that a presented shape is not a claim about the records. Option C fits [R13] but cannot place a part twice (childContainerIds is a set)."
+  },
+  "tags": [
+    "research",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T19:38:08.589412776+00:00",
+  "updatedAt": "2026-11-28T19:38:08.589414868+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

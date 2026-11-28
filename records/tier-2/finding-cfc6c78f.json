@@ -1,0 +1,30 @@
+{
+  "instanceId": "cfc6c78f-518b-4ed0-84f6-a3f18d7ec8c8",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "Spike: relationsPresentation entries that expand in place render parts by reference in 324 lines",
+    "summary": "A throwaway srs-rust branch rendered each agenda item, then the part it is about in place, then the part's own tasks, with reuse across two meetings and inverse drill-down; only about 50 lines depend on where the option is declared.",
+    "evidence": [
+      "srs-rust worktree spike-relation-expand, git diff --stat 324 insertions",
+      "render of the LTH prototype meetings 2026-11-25 and 2026-10-27, 2026-11-28",
+      "cargo test -p srs-repository --lib: 1945 passed"
+    ],
+    "body": "Branch spike/relation-expand (local worktree, not pushed): 3 files, about 175 lines of code and 100 of tests; full srs-repository suite passes. It reuses RFC-027's collect_relation_rows (direction, inverse, both, validation), renders targets through a derived section, and finds the part's container by [R19]. Gaps it exposed: a placement rule for nested blocks, target order, render state for depth and cycles, filters on targets, an anchor index, JSON projection parity, and a closed schema entry (expand is a spec change). Options A and E share the core; E is recommended in the attached options document."
+  },
+  "tags": [
+    "research",
+    "topic:navigation",
+    "prototype"
+  ],
+  "createdAt": "2026-11-28T19:38:08.436757424+00:00",
+  "updatedAt": "2026-11-28T19:38:08.436762550+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
