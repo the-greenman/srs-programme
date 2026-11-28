@@ -6,10 +6,10 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "Does a group's edit in Obsidian come back into the repository?",
-    "thinking_reached": "Raised by part 4 and SP-20. Replacing the vault means people keep writing in Obsidian.",
+    "thinking_reached": "Owner ruling 2026-11-28: read-only is fine (option A).",
     "tensions": "Options, none chosen:\n- A. Read-only export first; edits stay in SRS tools.\n- B. Round trip by srs_id in frontmatter: changed files become proposed updates.\n- C. Obsidian is the editor; SRS is built from the vault on each save.",
     "unresolved_questions": "What LTH members will actually do; whether srs_id survives Obsidian renames and moves.",
-    "next_action": "Ship A to LTH, watch what people try to edit."
+    "next_action": "None until a group asks to edit from Obsidian."
   },
   "lifecycleState": "open",
   "tags": [
@@ -18,7 +18,7 @@
     "topic:navigation"
   ],
   "createdAt": "2026-11-28T18:00:22.910209419+00:00",
-  "updatedAt": "2026-11-28T18:00:22.910211184+00:00",
+  "updatedAt": "2026-11-28T18:56:10.848733618+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:researcher",

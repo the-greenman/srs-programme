@@ -6,10 +6,10 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "How does a rendered record link to its own page?",
-    "thinking_reached": "Raised by part 3. Every consumer (srs-web, OKF, Obsidian, markdown) addresses a record differently.",
+    "thinking_reached": "Owner ruling 2026-11-28: leave links in content out for now. Deferred, not chosen.",
     "tensions": "Options, none chosen:\n- A. A Theme placeholder for the record id; the caller resolves it to its own address.\n- B. The renderer emits srs:// addresses (RFC-049) and each consumer rewrites them.\n- C. Links only in exports, never in rendered compositions.",
     "unresolved_questions": "Whether srs-web can intercept srs:// links cleanly; whether OKF and Obsidian need paths fixed at export time.",
-    "next_action": "Try A in the Obsidian prototype with [[wiki links]]."
+    "next_action": "Revisit when a reader needs to navigate between pages from inside the content."
   },
   "lifecycleState": "open",
   "tags": [
@@ -18,7 +18,7 @@
     "topic:navigation"
   ],
   "createdAt": "2026-11-28T18:00:21.812504761+00:00",
-  "updatedAt": "2026-11-28T18:00:21.812506637+00:00",
+  "updatedAt": "2026-11-28T18:56:10.218092816+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:researcher",

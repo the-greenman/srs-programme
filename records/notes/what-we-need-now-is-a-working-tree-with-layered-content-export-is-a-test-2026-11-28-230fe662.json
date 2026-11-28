@@ -1,0 +1,27 @@
+{
+  "instanceId": "230fe662-c9b6-4322-9636-5646bd5b349b",
+  "title": "What we need now is a working tree with layered content; export is a test (2026-11-28)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:navigation"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "Let's  not obsessed over okf. It's a test. Read only is fine. What we need at this time is a way to build a working tree with layered content. The stable name is handy. Let's leave out links in content for now"
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-28, verbatim, ruling on the navigable-repositories planning brief."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
