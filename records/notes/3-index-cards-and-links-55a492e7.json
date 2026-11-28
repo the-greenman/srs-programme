@@ -1,0 +1,26 @@
+{
+  "instanceId": "55a492e7-2895-4a5b-b114-6359bb98189a",
+  "title": "3. Index cards and links",
+  "tags": [
+    "research",
+    "topic:navigation"
+  ],
+  "sections": [
+    {
+      "name": "summary",
+      "label": "In short",
+      "content": "An index is children rendered as we define them: a custom view embedded in a list."
+    },
+    {
+      "name": "detail",
+      "label": "Detail",
+      "content": "Card Views exist (part 1). Two gaps stop an index from being navigable: rendered records carry no link to their own page, and a child container cannot appear as one entry. Shared summary fields are not needed: each type's card View decides what it shows, which settles the brief's open question about a core summary field. Answers SP-118 and SP-119."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

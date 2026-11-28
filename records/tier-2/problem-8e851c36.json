@@ -1,0 +1,25 @@
+{
+  "instanceId": "8e851c36-0a09-44e5-83bd-e2a11576c2bb",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-202",
+    "title": "A group's knowledge cannot be read in the tools it already uses",
+    "statement": "Groups keep shared knowledge in tools they already have: LTH keeps its institutional memory in an Obsidian vault of numbered folders, folder notes and wiki links. An SRS repository can only be read through SemanticOps tools, which a newcomer finds hard; the OKF export writes a folder of files with no folder notes, no summaries and no reading order. So SRS cannot meet a group where it already works, and cannot begin to replace the tool it uses.",
+    "kind": "capability",
+    "source_ref": [
+      "lth/hexium-vault (VAULT-PLAN.md, folder notes)",
+      "srs-rust okf_export_service.rs"
+    ]
+  },
+  "createdAt": "2026-11-28T17:59:58.092967672+00:00",
+  "updatedAt": "2026-11-28T17:59:58.092971555+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

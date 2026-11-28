@@ -1,0 +1,29 @@
+{
+  "instanceId": "8485f96c-14a1-403c-9f70-0d58d9f41040",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "Card views already work: a View lists only the fields it shows, and typeDispatch picks one per type",
+    "summary": "The owner's model of an index (children rendered as we define them) is today's View and typeDispatch.",
+    "evidence": [
+      "srs docs/schema/2.0/view.json (fieldViews)",
+      "srs-rust render_service.rs render_record_at_level and resolve_heading_field_id, 2026-11-28."
+    ],
+    "body": "A View's fieldViews are the fields it shows; field rows a View omits are treated as visible: false. A section's typeDispatch routes each type to its View, renderViewId is the fallback, and a View with no fields renders the heading alone (from the type's identity field). So a persona card (title, summary, favourite ice-cream) and a course card (title, intro) are two Views in one section. Trap: setting titleFieldId switches on the contains recursion, so an index section must not set it."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:18.449512693+00:00",
+  "updatedAt": "2026-11-28T18:00:18.449514276+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

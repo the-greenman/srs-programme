@@ -1,0 +1,27 @@
+{
+  "instanceId": "125186e0-669c-4069-98dd-a537a34c7152",
+  "title": "A standard way to guide agents to build repositories comes before any generic browser (2026-11-28)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:navigation"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "The goal is to have an established standard way that we can guide agebts to build repositories. This is important for the third party ready and first time users. Srs-web is very difficult to use, so we cannot really build any generic browser until we get this right"
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-28, verbatim."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

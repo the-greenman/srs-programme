@@ -1,0 +1,26 @@
+{
+  "instanceId": "93efb48c-6c56-4361-9505-edf86e09fc2f",
+  "title": "5. The standard agents follow",
+  "tags": [
+    "research",
+    "topic:navigation"
+  ],
+  "sections": [
+    {
+      "name": "summary",
+      "label": "In short",
+      "content": "The finished capabilities land in structure.md and its checks."
+    },
+    {
+      "name": "detail",
+      "label": "Detail",
+      "content": "structure.md is what agents follow today, and its twelve checks are how 'Readable repositories, tested' audits a corpus. It gains: a recipe for documents built from parts, an index recipe with card Views, a home rule, and export checks (the Obsidian bundle opens with a folder note per area and no broken link). Third-party readiness and first-time users are measured by a cold agent building a repository from it and a newcomer opening the export."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

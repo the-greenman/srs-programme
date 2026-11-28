@@ -1,0 +1,28 @@
+{
+  "instanceId": "0513d407-9480-43b5-8923-ddd4763ed51f",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "Where is a record's home when several containers show it?",
+    "thinking_reached": "Raised by part 4. OKF and Obsidian give each record one path; srs-web needs one canonical page. Today the exporter's walk order decides.",
+    "tensions": "Options, none chosen:\n- A. Convention, written in structure.md and checked by a validator warning.\n- B. Directory-kind containers (spec design note f48d489f) with diagnostics.\n- C. An export setting: the first container in a declared order wins.",
+    "unresolved_questions": "How often real repositories put one record in two homes (personas already do); whether a validator warning is enough for agents.",
+    "next_action": "Count multi-home records in muSrs and srs-programme."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:22.636604756+00:00",
+  "updatedAt": "2026-11-28T18:00:22.636608763+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

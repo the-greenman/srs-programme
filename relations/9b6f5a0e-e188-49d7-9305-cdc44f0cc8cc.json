@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "9b6f5a0e-e188-49d7-9305-cdc44f0cc8cc",
+  "relationType": "derived-from",
+  "sourceInstanceId": "851c6244-8141-4e65-a353-78b211fa6db7",
+  "targetInstanceId": "b41a8074-bf14-492a-b99f-b5b5e9442fba",
+  "createdAt": "2026-11-28T18:00:23.372182854+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "instanceId": "fc105ad7-eba8-4893-aa39-1824ebab005f",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "The LTH Obsidian vault already has the shape of an anchored container tree",
+    "summary": "Numbered folders, each with a folder note holding a short introduction and wiki links to its pages: the container, its identity record and an index section.",
+    "evidence": [
+      "lth/hexium-vault, VAULT-PLAN.md and 03-Governance/03-Governance.md, read 2026-11-28."
+    ],
+    "body": "hexium-vault has 52 notes in numbered areas (00-INDEX, 01-History, 02-People, 03-Governance, ...), each area with a folder note of the same name ('03-Governance/03-Governance.md': why it matters, then [[page]] links). That is structure.md's tree (front door, areas, parts) in Obsidian's conventions. An export that writes a folder per home container, a folder note from the identity record plus an index section, a file per record, and [[wiki links]] for relations would read as the vault does today."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:20.681183608+00:00",
+  "updatedAt": "2026-11-28T18:00:20.681185457+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

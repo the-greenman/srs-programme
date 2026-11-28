@@ -1,0 +1,28 @@
+{
+  "instanceId": "6f98bf23-f3c3-4a63-b398-e9c3c43de3e2",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "What is a record's stable name, for files, paths and routes?",
+    "thinking_reached": "Raised by the Obsidian prototype (Research: Navigable repositories, part 4): Obsidian links by file name, and the title is not a name.",
+    "tensions": "Options, none chosen:\n- A. A core optional name field, beside the core title.\n- B. A per-type field each package declares.\n- C. Derived from the title at first export and frozen in the record.",
+    "unresolved_questions": "Whether names must be unique per folder or per repository; what happens on rename (Obsidian rewrites links, SRS does not).",
+    "next_action": "Decide in the navigable-repositories session (planning brief decision 7)."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:08:30.570228912+00:00",
+  "updatedAt": "2026-11-28T18:08:30.570230509+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

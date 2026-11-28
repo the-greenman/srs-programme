@@ -1,0 +1,32 @@
+{
+  "instanceId": "54505a39-14a5-4897-96ce-7326ec3db326",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "A Composition cannot follow a relation from a member to the part it uses",
+    "summary": "Section sources are container-subset and discovery-query; relation-query was removed under the dormancy rule. The one relation the renderer follows is contains, hard-coded and unbounded, and only in structured mode.",
+    "evidence": [
+      "srs-rust render_service.rs ~3341",
+      "RFC-043 [R19]",
+      "RFC-042 [R24]",
+      "RFC-050 Alt B",
+      "srs-context 2b82780b, 8ec35fce."
+    ],
+    "body": "Rendering a session needs: each module-use, in the session's arranged order, with its own fields (the placement), then the module it uses and the module's own container. RFC-043 [R19] already gives record to container (the container whose anchorInstanceId is the record) and RFC-042 [R24] already renders a reused record once per place. Making the contains recursion's relation type, direction, target (record or its section container) and depth configurable, on an arranged container-subset section, gives order and placement values for free. It must answer RFC-050 Alt B, which rejected 'the container anchored on each member' as a nesting edge: here the edge is a declared relation, and the anchor only resolves its target's container."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:18.783540531+00:00",
+  "updatedAt": "2026-11-28T18:00:18.783544309+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

@@ -1,0 +1,26 @@
+{
+  "instanceId": "9852ff01-13c5-475a-9b2c-3ca097815a53",
+  "title": "1. What the engine already does",
+  "tags": [
+    "research",
+    "topic:navigation"
+  ],
+  "sections": [
+    {
+      "name": "summary",
+      "label": "In short",
+      "content": "Most of a navigable repository's mechanism exists and is unused."
+    },
+    {
+      "name": "detail",
+      "label": "Detail",
+      "content": "Ordered outlines with depth (RFC-043 arranged); per-type card Views (typeDispatch, omitted fields hidden); field filters on discovery-query sections (RFC-056, Accepted and implemented, so srs-context finding afe5482d is resolved); record to section container (RFC-043 [R19]); a record reused in two places renders in both (RFC-042 [R24]); child containers placed by their anchor among the parent's members ([R22]); an OKF exporter (srs render okf-bundle) with srs_id, type and relation lists."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

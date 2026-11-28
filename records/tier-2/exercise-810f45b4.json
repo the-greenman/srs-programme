@@ -1,0 +1,28 @@
+{
+  "instanceId": "810f45b4-14c6-4594-a2d5-cd97f60713d1",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How does a section follow a relation to the part a member uses?",
+    "thinking_reached": "Raised by Research: Navigable repositories, part 2. The contains recursion is the seam; RFC-050 Alt B is the objection to answer.",
+    "tensions": "Options, none chosen:\n- A. An option on an arranged container-subset section: relation type, direction, target (record or its section container), depth.\n- B. Bring back relation-query as its own section source.\n- C. A declared edge on the container (a child entry pointing at another container), no renderer traversal.",
+    "unresolved_questions": "Whether A keeps arranged order and placement values in practice; whether a relation path (derived-from then inverse evidences) needs B.",
+    "next_action": "Prototype A against muDemocracy's Video 1 once its records exist."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:21.538792319+00:00",
+  "updatedAt": "2026-11-28T18:00:21.538794084+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

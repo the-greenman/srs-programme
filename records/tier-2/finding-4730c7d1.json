@@ -1,0 +1,29 @@
+{
+  "instanceId": "4730c7d1-8058-4cc7-94e7-8a854ef9976b",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "Counter-evidence: child folders already appear in an index when their anchor record is a member of the parent",
+    "summary": "The folder-index composition showed a child folder as its folder note's card with no engine change, because structure.md already puts each anchor record in its parent.",
+    "evidence": [
+      "render composition folder-index on the LTH prototype, 07-Working-Groups, 2026-11-28"
+    ],
+    "body": "This narrows the earlier finding that a child container cannot appear as one entry: by the existing convention it can. What remains is that rendering a folder repeats its title (once as the section, once as the anchor's card), and that the depth of the index cannot be chosen."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation",
+    "prototype"
+  ],
+  "createdAt": "2026-11-28T18:08:30.047788326+00:00",
+  "updatedAt": "2026-11-28T18:08:30.047790863+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

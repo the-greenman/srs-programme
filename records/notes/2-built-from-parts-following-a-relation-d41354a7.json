@@ -1,0 +1,26 @@
+{
+  "instanceId": "d41354a7-98e3-4209-ba31-d3a3bc3a4434",
+  "title": "2. Built from parts: following a relation",
+  "tags": [
+    "research",
+    "topic:navigation"
+  ],
+  "sections": [
+    {
+      "name": "summary",
+      "label": "In short",
+      "content": "A session is module-uses that reach modules by 'uses'; nothing renders through that edge."
+    },
+    {
+      "name": "detail",
+      "label": "Detail",
+      "content": "The fix is to generalise the hard-coded contains recursion: relation type, direction, target (the record or its section container) and depth, on an arranged container-subset section. Order and placement values then come free, and childContainerIds stays unordered as RFC-034 requires. A relation path gives evidence drill-down (derived-from claim, then incoming evidences). Answers SP-201."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

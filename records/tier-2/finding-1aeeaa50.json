@@ -1,0 +1,29 @@
+{
+  "instanceId": "1aeeaa50-aa84-4f49-b2df-ba9b879a42ac",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "Prototype: the LTH vault round-trips through SRS to Obsidian with link parity, apart from attachments",
+    "summary": "46 notes became a valid repository in five seconds and came back as a vault with the same folders and file names; 12 of 172 links unresolved, all explained.",
+    "evidence": [
+      "local prototype ~/dev/lth/srs-obsidian-prototype (import_vault.py, export_obsidian.py), 2026-11-28; not published: the vault holds personal details"
+    ],
+    "body": "Import: a container per folder anchored on its folder note, a typed record per note, a relation per wiki link; repo validate 0 errors, 0 warnings. Export (prototype exporter, about 200 lines): the original's folders and file names, a folder note per folder with a generated card index in arranged order, relations as link properties. Unresolved: six attachments and four templates not imported, two already broken in the original (original: 88 links, 7 broken). The exporter's rules (H1 home, N1 names, F1 folder note, P1 properties, B1 body, R1 root, O1 order) are the proposed spec for the engine profile."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation",
+    "prototype"
+  ],
+  "createdAt": "2026-11-28T18:08:28.514508019+00:00",
+  "updatedAt": "2026-11-28T18:08:28.514512205+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
