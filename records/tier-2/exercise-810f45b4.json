@@ -9,7 +9,7 @@
     "thinking_reached": "Owner ruling 2026-11-28: option E, relationsPresentation entries that expand in place. Investigation and spike in the options document attached to Research: Navigable repositories, part 2. The RFC amends RFC-042 [R13], answers RFC-050 Alt B, records the return of relation-query capability under rfc-decision-4f1e12e5, and is shared with the protocol holon strata unit.",
     "tensions": "Options, none chosen:\n- A. An option on an arranged container-subset section.\n- B. Bring back relation-query as its own section source (rejected in the investigation).\n- C. Declared child containers per placement (rejected: cannot place a part twice).\n- D. A reference field expanded by a View (not seen by the graph).\n- E. relationsPresentation entries gain expand (recommended).\n- F. Strata on the Blueprint supply default expansions (complementary).\n- G. contains as the uses edge (prototype workaround only).",
     "unresolved_questions": "Whether A keeps arranged order and placement values in practice; whether a relation path (derived-from then inverse evidences) needs B.",
-    "next_action": "Draft the RFC (srs) from the options document; spike branch spike/relation-expand in srs-rust-worktrees is the reference implementation sketch."
+    "next_action": "RFC-057 drafted (the-greenman/srs#1056, Revision 4, three review rounds, 0 blocking). Owner rules on the successor to rfc-decision-8aed3412 (RFC Change H); then Stage 5: branch, commit and an owner-merge PR. Reference implementation sketch: srs-rust worktree spike-relation-expand (not pushed)."
   },
   "lifecycleState": "open",
   "tags": [
@@ -18,7 +18,7 @@
     "topic:navigation"
   ],
   "createdAt": "2026-11-28T18:00:21.538792319+00:00",
-  "updatedAt": "2026-11-28T19:45:41.098959579+00:00",
+  "updatedAt": "2026-11-28T20:02:44.690541664+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:researcher",
