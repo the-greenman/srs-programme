@@ -9,7 +9,7 @@
     {
       "name": "claim",
       "label": "Claim",
-      "content": "A repository is navigable when a person or agent can open it, see an index of what each level holds, drill into a document built from reusable parts, and read the same structure in a tool they already use. Most of the mechanism exists; five small engine capabilities and one exporter close the gap, and the result becomes the standard way agents build repositories."
+      "content": "What we need now is a standard way for agents to build a working tree with layered content: every level a document with an intro, an index of cards (each type's card View decides what it shows) and the detail below, parts shown in place by reference rather than copied, one home and a stable name per node. Exports are a read-only test of the tree, not the goal. The browser comes after the standard."
     },
     {
       "name": "story",
@@ -24,13 +24,18 @@
     {
       "name": "open",
       "label": "Open questions",
-      "content": "Seven exercises: how a section follows a relation; how a record links to its page; how an index shows child folders; whether Obsidian is an OKF profile; where a record's home is; whether Obsidian edits come back; what a record's stable name is. The planning brief attached to this overview proposes an answer to each, plus where LTH's repository lives and where the holon sits, and sets out units A to F in delivery order."
+      "content": "Owner ruling 2026-11-28 (vignette 230fe662): exports are a test and read-only; links in content left out for now; the stable name is wanted. Still open: how a section follows a relation, whether child folders need an index mode, the stable name's form, the home rule, where LTH's tree lives, and the holon's place. Planning brief revision 2, attached here, sets out units A to E; revision 1 is kept as history."
     }
   ],
   "sourceRefs": [
     {
       "sourceType": "repository-document",
       "sourceId": "e6f69ef2-dcdb-4082-bbaf-fd1abcbc2a18",
+      "sourceRole": "attaches"
+    },
+    {
+      "sourceType": "repository-document",
+      "sourceId": "472fb697-4895-4d27-bf54-46d5afa02e1f",
       "sourceRole": "attaches"
     }
   ],

@@ -6,10 +6,10 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "What is a record's stable name, for files, paths and routes?",
-    "thinking_reached": "Raised by the Obsidian prototype (Research: Navigable repositories, part 4): Obsidian links by file name, and the title is not a name.",
+    "thinking_reached": "Owner ruling 2026-11-28: the stable name is wanted (\"handy\"). Its form (core field, per-type field, frozen derivation) is still open; proposed: a core optional name field.",
     "tensions": "Options, none chosen:\n- A. A core optional name field, beside the core title.\n- B. A per-type field each package declares.\n- C. Derived from the title at first export and frozen in the record.",
     "unresolved_questions": "Whether names must be unique per folder or per repository; what happens on rename (Obsidian rewrites links, SRS does not).",
-    "next_action": "Decide in the navigable-repositories session (planning brief decision 7)."
+    "next_action": "Settle the form with the tree recipe (planning brief revision 2, Unit B)."
   },
   "lifecycleState": "open",
   "tags": [
@@ -18,7 +18,7 @@
     "topic:navigation"
   ],
   "createdAt": "2026-11-28T18:08:30.570228912+00:00",
-  "updatedAt": "2026-11-28T18:08:30.570230509+00:00",
+  "updatedAt": "2026-11-28T18:56:11.160684419+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:researcher",
