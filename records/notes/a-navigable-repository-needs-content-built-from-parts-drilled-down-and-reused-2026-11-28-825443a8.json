@@ -1,0 +1,27 @@
+{
+  "instanceId": "825443a8-819d-41f2-9fbe-5bc65c2a6057",
+  "title": "A navigable repository needs content built from parts, drilled down and reused (2026-11-28)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:navigation"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "The problem here is that it's not currently possible to create a navigable SRS repo. I need to be able to build content from components, and create a sensible, drill down structure that can use and reuse the data."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-28, verbatim."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

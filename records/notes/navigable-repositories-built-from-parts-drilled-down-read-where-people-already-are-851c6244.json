@@ -1,0 +1,43 @@
+{
+  "instanceId": "851c6244-8141-4e65-a353-78b211fa6db7",
+  "title": "Navigable repositories: built from parts, drilled down, read where people already are",
+  "tags": [
+    "research",
+    "topic:navigation"
+  ],
+  "sections": [
+    {
+      "name": "claim",
+      "label": "Claim",
+      "content": "A repository is navigable when a person or agent can open it, see an index of what each level holds, drill into a document built from reusable parts, and read the same structure in a tool they already use. Most of the mechanism exists; five small engine capabilities and one exporter close the gap, and the result becomes the standard way agents build repositories."
+    },
+    {
+      "name": "story",
+      "label": "The story so far",
+      "content": "muDemocracy's training brief (2026-11-28) asked for five engine features. The audit found most of the mechanism built and unused: ordered outlines (RFC-043), field filters on discovery sections (RFC-056), record to container (RFC-043 [R19]), reuse per place (RFC-042 [R24]), card Views with typeDispatch, an OKF exporter. The owner set the goal: a standard way to guide agents to build repositories, ahead of any generic browser, and a first outside consumer, the LTH/Hexium Obsidian vault (SP-202).\n\nA prototype the same day took the vault into SRS and back out as a vault. The index works today (cards per type, in the folder's order, child folders through their anchors); the OKF export does not make a usable vault; a prototype Obsidian profile reaches link parity apart from attachments, once files are named by a stable name rather than the title. What is missing is narrower than the brief thought: following a relation to a part (SP-201), links from a rendered record, an empty View, a stable name, a home rule, and an export that uses compositions.\n\nThis thread is the drill-down half of the Protocol evolution thread's Unit D (strata): strata say which path to drill; this says how a rendered page drills it."
+    },
+    {
+      "name": "parts",
+      "label": "The parts",
+      "content": "1. What the engine already does.\n2. Built from parts: following a relation.\n3. Index cards and links.\n4. Read where people already are: OKF and Obsidian.\n5. The standard agents follow."
+    },
+    {
+      "name": "open",
+      "label": "Open questions",
+      "content": "Seven exercises: how a section follows a relation; how a record links to its page; how an index shows child folders; whether Obsidian is an OKF profile; where a record's home is; whether Obsidian edits come back; what a record's stable name is. The planning brief attached to this overview proposes an answer to each, plus where LTH's repository lives and where the holon sits, and sets out units A to F in delivery order."
+    }
+  ],
+  "sourceRefs": [
+    {
+      "sourceType": "repository-document",
+      "sourceId": "e6f69ef2-dcdb-4082-bbaf-fd1abcbc2a18",
+      "sourceRole": "attaches"
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

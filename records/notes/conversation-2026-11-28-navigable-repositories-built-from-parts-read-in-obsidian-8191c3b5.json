@@ -1,0 +1,24 @@
+{
+  "instanceId": "8191c3b5-d8d0-44a8-83b0-fcd1e78fca4d",
+  "title": "Conversation 2026-11-28: navigable repositories, built from parts, read in Obsidian",
+  "tags": [
+    "conversation",
+    "topic:navigation",
+    "topic:composition",
+    "topic:export",
+    "topic:third-party"
+  ],
+  "sections": [
+    {
+      "name": "summary",
+      "label": "Summary",
+      "content": "Starting from muDemocracy's design brief for browsable, exportable training, the owner and Claude Code audited what the engine already does for navigable repositories (compositions, views, the OKF export) and what it lacks: following a relation to reuse a part, index cards with links, child containers as entries, single homes. The owner set the goal: an established standard way to guide agents to build repositories, for third-party readiness and first-time users, before any generic browser; and a first consumer outside SemanticOps: the LTH/Hexium Obsidian vault."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

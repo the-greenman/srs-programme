@@ -1,0 +1,28 @@
+{
+  "instanceId": "29d232bd-8403-4ee3-82ce-1700cf01c000",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How does an index show child containers and stop descending?",
+    "thinking_reached": "Raised by part 3. subtree renders everything; RFC-050 children renders whole sections.",
+    "tensions": "Options, none chosen:\n- A. A depth limit on subtree: below it, a child container collapses to its anchor record's card.\n- B. An index mode on the section (label plus card per member and per child container).\n- C. Extend RFC-050 children with a card mode.",
+    "unresolved_questions": "Which reads best for the Training container and the Obsidian folder note; whether A conflicts with RFC-043 [R10].",
+    "next_action": "Render the vault's 03-Governance folder note each way."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:22.089769073+00:00",
+  "updatedAt": "2026-11-28T18:00:22.089770846+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

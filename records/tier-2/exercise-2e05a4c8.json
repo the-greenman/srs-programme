@@ -1,0 +1,28 @@
+{
+  "instanceId": "2e05a4c8-1b47-4f1e-8e4b-5db3eb31cfb1",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "Is the Obsidian export a profile of the OKF export, or its own exporter?",
+    "thinking_reached": "Raised by part 4. OKF and Obsidian are both folders of markdown with frontmatter; they differ in links, folder notes and index files.",
+    "tensions": "Options, none chosen:\n- A. One exporter with profiles (okf, obsidian): links as markdown or [[wiki]], index.md or folder note.\n- B. A separate Obsidian exporter.\n- C. A site export driven by Compositions, with markdown as one target.",
+    "unresolved_questions": "How much of the folder and link logic is shared; whether profiles should also carry field filters (participant, published).",
+    "next_action": "Build the prototype as an OKF post-processor and count what differs."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:22.362300455+00:00",
+  "updatedAt": "2026-11-28T18:00:22.362304870+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

@@ -1,0 +1,29 @@
+{
+  "instanceId": "afa23fd7-e01e-4f04-9ffc-11802b5ce85b",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "Obsidian links by file name, so a record needs a stable name besides its title",
+    "summary": "The vault's notes are named 'Conventions' and titled 'LTH Works: Conventions'; links use the file name. Exporting by title broke 38 links; by the stable name, none.",
+    "evidence": [
+      "export_obsidian.py, runs before and after rule N1, 2026-11-28"
+    ],
+    "body": "A file name is an identifier that people type in links; a title is display text that changes. OKF paths and srs-web routes need the same stable name. The prototype used the note's original path; a repository built in SRS has nothing to use. Raised as exercise 'What is a record's stable name?'."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation",
+    "prototype"
+  ],
+  "createdAt": "2026-11-28T18:08:29.188292081+00:00",
+  "updatedAt": "2026-11-28T18:08:29.188293632+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

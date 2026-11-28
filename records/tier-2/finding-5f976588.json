@@ -1,0 +1,29 @@
+{
+  "instanceId": "5f976588-fe1a-4e6e-9956-bc70fe09b506",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "structure.md is the agents' standard today, and it cannot yet say how to compose or index",
+    "summary": "engine.semanticops.com/structure.md teaches the tree, reading views and twelve checks, but has no recipe for a document built from reused parts, an index of children, or an export.",
+    "evidence": [
+      "srs-rust site/public/structure.md (the twelve checks)",
+      "srs-programme thread 'Readable repositories, tested'."
+    ],
+    "body": "Agents already build readable trees from it (the muSrs and third-party audits). The gaps above are what stop the standard from covering courses, guides and folders of mixed records, and what stops a newcomer's first repository from opening in a tool they know. The guide and its checks are where the finished capabilities land."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:21.017117381+00:00",
+  "updatedAt": "2026-11-28T18:00:21.017122214+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

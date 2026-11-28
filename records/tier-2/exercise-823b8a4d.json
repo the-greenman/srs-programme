@@ -1,0 +1,28 @@
+{
+  "instanceId": "823b8a4d-03c8-4722-820f-3a2c3146e0b3",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How does a rendered record link to its own page?",
+    "thinking_reached": "Raised by part 3. Every consumer (srs-web, OKF, Obsidian, markdown) addresses a record differently.",
+    "tensions": "Options, none chosen:\n- A. A Theme placeholder for the record id; the caller resolves it to its own address.\n- B. The renderer emits srs:// addresses (RFC-049) and each consumer rewrites them.\n- C. Links only in exports, never in rendered compositions.",
+    "unresolved_questions": "Whether srs-web can intercept srs:// links cleanly; whether OKF and Obsidian need paths fixed at export time.",
+    "next_action": "Try A in the Obsidian prototype with [[wiki links]]."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:21.812504761+00:00",
+  "updatedAt": "2026-11-28T18:00:21.812506637+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

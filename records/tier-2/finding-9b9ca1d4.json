@@ -1,0 +1,29 @@
+{
+  "instanceId": "9b9ca1d4-8001-42ac-96e2-baa4633afcbd",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "Rendered records carry no link to their own page, so an index cannot be navigated",
+    "summary": "The renderer never emits a link to a record; a Theme template gets record-heading, type and css classes, nothing that identifies the record.",
+    "evidence": [
+      "srs-core theme.rs ElementTemplates",
+      "render_service.rs apply_wrapper placeholders (record-heading, type-namespace, type-name, css-classes)."
+    ],
+    "body": "An index lists each child with its card and a link to the child's own page. srs-web needs a route, the OKF or Obsidian export needs a relative path or a wiki link, plain markdown an srs:// address. One small change serves all: an identifier placeholder in the record wrapper, resolved by the caller into its own address."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:19.121168360+00:00",
+  "updatedAt": "2026-11-28T18:00:19.121172340+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

@@ -1,0 +1,29 @@
+{
+  "instanceId": "1cfcfb07-5092-40b2-a00c-ca12a1c741be",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "A View must have at least one field, so a heading-only card needs a hidden field",
+    "summary": "view create refuses a View with no field views; the label-only fallback card had to carry one hidden field.",
+    "evidence": [
+      "srs view create, build 680: 'view must contain at least one field view', 2026-11-28"
+    ],
+    "body": "The fallback for a type with no card View is its heading alone. Allowing an empty View is part of Unit C."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation",
+    "prototype"
+  ],
+  "createdAt": "2026-11-28T18:08:29.709498330+00:00",
+  "updatedAt": "2026-11-28T18:08:29.709500037+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

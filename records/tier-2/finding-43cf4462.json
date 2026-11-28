@@ -1,0 +1,29 @@
+{
+  "instanceId": "43cf4462-ac99-4cd6-bbc0-61bae3a0f542",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "The OKF export misplaces records in nested folders and breaks every wiki link",
+    "summary": "On the LTH repository the export put a nested working group's pages at the bundle root, wrote a flat 47-line index and named files slug-id8.md.",
+    "evidence": [
+      "srs render okf-bundle on the LTH prototype repository, build 680, 2026-11-28"
+    ],
+    "body": "Records reached through a child container's anchor were homed at the top level, the child's folder note left empty. Bodies keep [[Title]] links that resolve against no file, because files are named slug plus id8. Evidence for Unit B and srs-context finding 35362cd7."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation",
+    "prototype"
+  ],
+  "createdAt": "2026-11-28T18:08:28.847024024+00:00",
+  "updatedAt": "2026-11-28T18:08:28.847028031+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

@@ -1,0 +1,30 @@
+{
+  "instanceId": "dea48b53-5dd3-4ccb-bf28-64232de3b9cf",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "A child container cannot appear in an index as one entry",
+    "summary": "containerScope subtree renders every child container in full; RFC-050's draft 'children' scope renders whole sections. Nothing renders a child container as one card.",
+    "evidence": [
+      "srs-rust render_service.rs build_container_subset_entries",
+      "RFC-050 Change C (Draft)",
+      "muSrs Training container 99ce87f2."
+    ],
+    "body": "An index of a folder lists its child folders too, each as its anchor or identity record through the same typeDispatch, without descending. A depth limit (collapse below depth N) would also give 'sections, libraries and their contents' to a chosen depth. Data gap alongside: muDemocracy's Training container declares no child containers."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:19.637642879+00:00",
+  "updatedAt": "2026-11-28T18:00:19.637644493+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

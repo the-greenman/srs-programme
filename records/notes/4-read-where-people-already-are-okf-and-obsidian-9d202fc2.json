@@ -1,0 +1,26 @@
+{
+  "instanceId": "9d202fc2-3cba-4a26-9cf9-0a1a873ca084",
+  "title": "4. Read where people already are: OKF and Obsidian",
+  "tags": [
+    "research",
+    "topic:navigation"
+  ],
+  "sections": [
+    {
+      "name": "summary",
+      "label": "In short",
+      "content": "The first outside consumer is a group's Obsidian vault."
+    },
+    {
+      "name": "detail",
+      "label": "Detail",
+      "content": "The LTH vault is already an anchored container tree in Obsidian's conventions: folders, folder notes, wiki links. The OKF exporter is the base, but it bypasses compositions, ignores arranged order, chooses homes by walk order and drops outside links. An Obsidian profile needs folder notes from the identity record and an index section, [[wiki links]], arranged order, a declared home and link closure. Answers SP-202 and bears on SP-20."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

@@ -1,0 +1,28 @@
+{
+  "instanceId": "2d38f1e7-a08a-4536-b12b-680156edb1d8",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "Does a group's edit in Obsidian come back into the repository?",
+    "thinking_reached": "Raised by part 4 and SP-20. Replacing the vault means people keep writing in Obsidian.",
+    "tensions": "Options, none chosen:\n- A. Read-only export first; edits stay in SRS tools.\n- B. Round trip by srs_id in frontmatter: changed files become proposed updates.\n- C. Obsidian is the editor; SRS is built from the vault on each save.",
+    "unresolved_questions": "What LTH members will actually do; whether srs_id survives Obsidian renames and moves.",
+    "next_action": "Ship A to LTH, watch what people try to edit."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:22.910209419+00:00",
+  "updatedAt": "2026-11-28T18:00:22.910211184+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

@@ -1,0 +1,29 @@
+{
+  "instanceId": "ad81f75a-1acf-498c-a247-67bbaa585f85",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "The OKF export bypasses Compositions and predates the arranged outline",
+    "summary": "srs render okf-bundle walks contains plus anchor-rooted membership: order by the precedes chain, home by first visit, out-of-bundle links dropped, a flat index without summaries, no profiles.",
+    "evidence": [
+      "srs-rust okf_export_service.rs, render.rs write_okf_bundle_to_dir",
+      "srs-context 35362cd7."
+    ],
+    "body": "So a Composition improvement reaches srs-web but not the export, and 'export equals browse' does not hold. The exporter already writes srs_id, type, frontmatter relation lists and a Related section, so it is the right base for an Obsidian profile. Recorded in srs-context as finding 35362cd7."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation"
+  ],
+  "createdAt": "2026-11-28T18:00:20.156535679+00:00",
+  "updatedAt": "2026-11-28T18:00:20.156537324+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

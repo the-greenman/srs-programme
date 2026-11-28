@@ -1,0 +1,25 @@
+{
+  "instanceId": "aff8bc37-ca8d-4d03-99d6-a2fb36c699ab",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-201",
+    "title": "A document cannot be built from reusable parts without copying them",
+    "statement": "A course, guide or plan is made of parts that are reused elsewhere: a module sits in two sessions at different lengths, an example serves three modules. A Composition renders a container's own members, but cannot follow a relation from a member to the part it uses and render that part's content in place, with the placement's own values (its order, its length). So the author copies the part, or writes a rendering script, and the reuse the records model is lost on the page.",
+    "kind": "capability",
+    "source_ref": [
+      "muDemocracy brief 'Design brief: engine features for browsable, exportable training' (2026-11-28); ",
+      "srs-context findings 2b82780b, 8ec35fce"
+    ]
+  },
+  "createdAt": "2026-11-28T17:59:57.400419533+00:00",
+  "updatedAt": "2026-11-28T17:59:57.400423546+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

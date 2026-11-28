@@ -1,0 +1,27 @@
+{
+  "instanceId": "b41a8074-bf14-492a-b99f-b5b5e9442fba",
+  "title": "An index is children rendered as we define them: a custom view embedded in a list (2026-11-28)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:navigation"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "Can we not just create a composition that will display a field (or set of fields) from each of a set of children?\n\nA training course needs a title and intro. But a persona may have a title and summary and favourite ice-cream.\n\nI would prefer to be able to create a composition that rendered children as we defined it? Custom view embedded in a list?"
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-28, verbatim."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
