@@ -26,5 +26,12 @@
     "id": "agent:researcher",
     "name": "Claude Code (research)"
   },
-  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json",
+  "sourceRefs": [
+    {
+      "sourceType": "repository-document",
+      "sourceId": "7f4d0a72-d39e-49f0-9f48-6923ef205776",
+      "sourceRole": "attaches"
+    }
+  ]
 }
