@@ -1,0 +1,28 @@
+{
+  "instanceId": "255ca3b2-bab7-4c5d-902d-eedc218dfc33",
+  "title": "The container system design is approved, decision by decision (2026-11-29)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:containers",
+    "ruling"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "On the home edge: \"Yes. This is the better way. Does an anchor also define the home?\" Then: \"We need to be careful of a migration that needs to ask about homes for a large batch of containers. A migrated repo should warn if a container has no home, but it should be possible to update the repo safely after migration. Can we make the one home something that is a property of the model, not needing enforcement? Does a container just specify its parent in a way that does not allow for two?\"\n\n\"We should balance the principle of one way per goal and the idea that structure should be implicit in the design, rather than requiring enforcement.\"\n\n\"Also, if a child names its parent, do we have to scan all nodes to find children? What information needs to be kept in sync between parent and child? Make sure that we are checking the implementation layer impact.\"\n\n\"If we are building a special view for newcomers that is not going to last beyond the migration, then drop it.\"\n\n\"Run stage 0. If there are decisions waiting... Present them now if possible so that we can process them.\"\n\nAnswers given to the decisions put to him, in his selections: D1 successor to rfc-decision-0750c62f: approve the successor. D3 the child declares home: accept. D4: only containers have a home. D5 documents: manifest now, records later. D2: remove containerType. D6: shape-deciding parameters have no default: accept; a section may list unplaced and detached containers: accept. D7: drop the View-fits test. D8: absorb and supersede RFC-050. D9: approve the closed list of differences as the starting list. D12: accept that the old renderer stays inside the migration code. D10 and D11, the rollout: approve. identityInstanceId: settle it in RFC 1. Publish: a private page.\n\nOn one inside per record: \"Let's look at this with care. While we are making an export like okf possible, we don't have to deny the graph nature of the system.\" Then: \"This is worth remembering. Underneath we are still building a multidimensional graph. A tree is a representation that can match the parameters of an export, it's not the shape of the system.\""
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-29. Quotations are verbatim with spelling lightly corrected. The answers to D1 to D12 were selections in question dialogs, recorded here by their labels. The approved text is the attachment 'Containers and sections: one model (design, version 7, approved 2026-11-29)' on finding a0051778."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
