@@ -1,0 +1,28 @@
+{
+  "instanceId": "383a2928-a4cc-4f74-a158-c40e99cdfe3d",
+  "title": "A coherent, browsable repository comes before exports and protocols (2026-11-29)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:navigation",
+    "topic:containers"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "I don't like any hidden or unexpected behaviour, we should generally make sure that behaviour is what we asked for.\n\nLet's also perform a review of the different container modes. While I like that we are adding modes based on evidence, once we have a few, we may be describing a system and that system needs to be coherent.\n\nLet's pull 57. We obviously need to perform a full refinement of containers. This will need a significant breaking change, so we need to now actually do a full system design for this. We design a full set of parameters that combine in a way that allows us to handle the spectrum of needs. We can now go beyond evidence of use and design for a complete system.\n\nWe need to be very careful to establish a rollout. Previous multi-rfc rollouts with migration have become so convoluted they got lost and never completed.\n\nSelect, order, nest, present. Fire, earth, air, water. This is a good sign of a system.\n\nIn terms of priority, this work is part of being third party ready... It's a consistent usable spec. These kinds of inconsistencies need to be removed before public use. This must come before work to improve exports and protocols.\n\nThe discovery here is that I am now starting initial rollout with other people. The work now needs to be seen and used by others, who will have basic expectations that they see something coherent immediately. They need to be able to browse and understand a repo before they can trust the system."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-29, verbatim (spelling lightly corrected), across six messages while RFC-057 was withdrawn and the container system design began."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
