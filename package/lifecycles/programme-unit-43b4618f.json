@@ -5,39 +5,60 @@
   "name": "programme_unit",
   "states": [
     {
+      "id": "1ace818c-8234-5ba1-b030-e29274d32408",
+      "version": 1,
+      "namespace": "com.semanticops.programme",
       "key": "proposed",
       "label": "Proposed",
       "description": "Named as a unit of work, but not yet shaped — decision mode or door may still be unresolved.",
       "isInitial": true
     },
     {
+      "id": "283b1043-0463-515a-9149-f92d336ebea2",
+      "version": 1,
+      "namespace": "com.semanticops.programme",
       "key": "ready",
       "label": "Ready",
       "description": "Shaped and unblocked: mode and door are settled and the unit can be picked up as it stands."
     },
     {
+      "id": "7ebe9dc6-0433-58a0-a70c-c9991cdca6f5",
+      "version": 1,
+      "namespace": "com.semanticops.programme",
       "key": "in_flight",
       "label": "In Flight",
       "description": "Being worked on right now."
     },
     {
+      "id": "6fb936b5-3ccc-5f44-afb0-152c50b1d163",
+      "version": 1,
+      "namespace": "com.semanticops.programme",
       "key": "in_review",
       "label": "In Review",
       "description": "The work is complete and is being checked before it lands."
     },
     {
+      "id": "ace8b8f4-e654-5bf4-a1e3-47abc3b44c4c",
+      "version": 1,
+      "namespace": "com.semanticops.programme",
       "key": "landed",
       "label": "Landed",
       "description": "The work merged and the unit is done.",
       "isFinal": true
     },
     {
+      "id": "c3f1f0c9-6872-51c0-abee-3c0678dd0e62",
+      "version": 1,
+      "namespace": "com.semanticops.programme",
       "key": "parked",
       "label": "Parked",
       "description": "Deliberately set aside; the unit still makes sense but is not being pursued.",
       "isFinal": true
     },
     {
+      "id": "18971ff8-4008-5dad-be34-97e368fdaf9d",
+      "version": 1,
+      "namespace": "com.semanticops.programme",
       "key": "abandoned",
       "label": "Abandoned",
       "description": "Dropped without a successor — the unit no longer makes sense.",

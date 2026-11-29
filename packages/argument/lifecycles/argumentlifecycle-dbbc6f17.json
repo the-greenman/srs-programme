@@ -7,34 +7,44 @@
   "namespace": "com.mudemocracy.argument",
   "states": [
     {
-      "description": "Being assembled; not yet put forward.",
       "id": "6943da58-0e2f-4048-aa1e-23be2c0f0195",
+      "version": 1,
+      "namespace": "com.mudemocracy.argument",
+      "description": "Being assembled; not yet put forward.",
       "isInitial": true,
       "key": "draft",
       "label": "Draft"
     },
     {
-      "description": "Put forward for accountable adoption.",
       "id": "9ffdf9dc-69ca-4d7c-8092-a0f7ba71472b",
+      "version": 1,
+      "namespace": "com.mudemocracy.argument",
+      "description": "Put forward for accountable adoption.",
       "key": "proposed",
       "label": "Proposed"
     },
     {
-      "description": "Adopted as the current project position.",
       "id": "43313258-334a-465a-983e-202c7fda43c0",
+      "version": 1,
+      "namespace": "com.mudemocracy.argument",
+      "description": "Adopted as the current project position.",
       "key": "ratified",
       "label": "Ratified"
     },
     {
-      "description": "No longer adopted and has no successor.",
       "id": "36e93740-5112-45fb-9e7a-40e554d25d18",
+      "version": 1,
+      "namespace": "com.mudemocracy.argument",
+      "description": "No longer adopted and has no successor.",
       "isFinal": true,
       "key": "withdrawn",
       "label": "Withdrawn"
     },
     {
-      "description": "Replaced by a ratified successor.",
       "id": "37f75274-760a-4837-b5b2-138b0b3ecdfd",
+      "version": 1,
+      "namespace": "com.mudemocracy.argument",
+      "description": "Replaced by a ratified successor.",
       "isFinal": true,
       "key": "superseded",
       "label": "Superseded",

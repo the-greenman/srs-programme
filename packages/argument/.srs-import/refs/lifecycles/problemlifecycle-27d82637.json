@@ -7,28 +7,36 @@
   "namespace": "com.mudemocracy.argument",
   "states": [
     {
-      "description": "Being drafted; not yet active.",
       "id": "f44082d7-5071-42c5-b252-8cec506a8584",
+      "version": 1,
+      "namespace": "com.mudemocracy.argument",
+      "description": "Being drafted; not yet active.",
       "isInitial": true,
       "key": "draft",
       "label": "Draft"
     },
     {
-      "description": "In force as a current problem statement.",
       "id": "37053373-d4f3-49ff-be14-3bb91fef8a43",
+      "version": 1,
+      "namespace": "com.mudemocracy.argument",
+      "description": "In force as a current problem statement.",
       "key": "active",
       "label": "Active"
     },
     {
-      "description": "Withdrawn; no longer asserted.",
       "id": "adb71c2c-f5c7-445a-9902-e31d205e1bf7",
+      "version": 1,
+      "namespace": "com.mudemocracy.argument",
+      "description": "Withdrawn; no longer asserted.",
       "isFinal": true,
       "key": "withdrawn",
       "label": "Withdrawn"
     },
     {
-      "description": "Replaced by a successor record.",
       "id": "1bb78fb9-089b-4123-b8cc-81503a8b8529",
+      "version": 1,
+      "namespace": "com.mudemocracy.argument",
+      "description": "Replaced by a successor record.",
       "isFinal": true,
       "key": "superseded",
       "label": "Superseded",
