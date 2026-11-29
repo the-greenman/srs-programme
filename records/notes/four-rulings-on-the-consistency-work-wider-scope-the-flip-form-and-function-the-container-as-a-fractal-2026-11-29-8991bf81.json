@@ -1,0 +1,28 @@
+{
+  "instanceId": "8991bf81-c704-4061-bfb5-ee7584220dea",
+  "title": "Four rulings on the consistency work: wider scope, the flip, form and function, the container as a fractal (2026-11-29)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:capabilities",
+    "ruling"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "\"Good this is a good plan.\n\n1. I'm ok with the wider scope. We began with the first time users experience, and this is a continuation. A properly technical person will look for consistency in the spec. It's a signal of a generic tool.\n\n2. I think we do need to plan a proper spec version update process. The flip mark may not be a fixed number, it will be an environmental trigger... Another user. We aim to keep our momentum to get the spec to its best possible foundation before then.\n\n3. Yes. The two registers are a system mirror of a foundational difference: form & function.\n\n4. A container probably needs to update. A container should be a fractal implementation of the whole system as much as is practical. Nested systems however are allowed to reverse polarity preferences. This is possibly another foundational element that prevents infinitely recursive loops.\""
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-29, verbatim with spelling lightly corrected. Answers the four questions at the end of the working paper Signals, tests and clean-up (attached to finding a0051778): the scope of revision 13 and a second boundary before release; the mark for the Continuity flip; the forms and operations registers; and whether a container head may refuse unknown keys."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

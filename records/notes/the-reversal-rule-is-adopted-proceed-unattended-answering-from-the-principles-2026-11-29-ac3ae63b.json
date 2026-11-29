@@ -1,0 +1,28 @@
+{
+  "instanceId": "ac3ae63b-7a69-46fa-82f2-1da1189c80ef",
+  "title": "The reversal rule is adopted; proceed unattended, answering from the principles (2026-11-29)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:capabilities",
+    "ruling"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "\"Let's do the check for the recursion/reversal rules and instances. Then, it feels like we are ready to do the full work plan and begin implementing. Where possible, we answer any questions based on the principles. But let's check any reversals... They need to be made consciously with an understanding of consequences.\"\n\nOn the proposed rule (a nested level may take the opposite pole when a decision states it, gives its test and names its consequence; the reversal stops the outer machinery at that boundary; what crosses keeps the outer contract; a difference with no decision is an accident): \"Let's use that rule. Now do what you can to progress this unattended. I will not be able to provide input for the next few hours. Manage token use.\""
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-29, verbatim with spelling lightly corrected. The rule is in the working paper Reversals (attached to finding a0051778). Three questions in that paper were answered by the agent from the principles and not yet confirmed by the owner: a container outline is edited in place; a container carries createdBy; contains keeps one parent through revision 13 and is ruled on afterwards."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
