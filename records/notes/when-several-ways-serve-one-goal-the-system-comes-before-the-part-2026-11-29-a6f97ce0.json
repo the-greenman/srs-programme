@@ -1,0 +1,28 @@
+{
+  "instanceId": "a6f97ce0-6a9f-404c-be3f-4d243d487825",
+  "title": "When several ways serve one goal, the system comes before the part (2026-11-29)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:containers",
+    "ruling"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "Asked whether filters are consistent wherever they are used, and shown five different forms: \"Yes. We removed an early version of our query because we had no consistent language for it, now we are adding multiple ways to achieve the same goal in different places. We should have one consistent way to identify parts of the system. This is another instance of a tension between: design based on real use cases - design for the system. We now have an emerging rule. We have found multiple ways to achieve the same goal... And so now need to prioritise the system over the part.\""
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-29, verbatim with spelling lightly corrected (the last words were typed as \"the system I've the part\" and read as \"over\"). It approves part L of the container system design: one record filter, one relation filter and one container filter, regularised in revision 13."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
