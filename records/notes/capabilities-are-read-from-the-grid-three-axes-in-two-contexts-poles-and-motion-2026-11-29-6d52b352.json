@@ -1,0 +1,28 @@
+{
+  "instanceId": "6d52b352-90dc-4eab-a441-bc7f797db4eb",
+  "title": "Capabilities are read from the grid: three axes in two contexts, poles and motion (2026-11-29)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:capabilities",
+    "ruling"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "\"Take a look at the T3 and foundational synthesis notes in the greenmans creation SRS repo.\"\n\n\"Also, look at the work on the markers in muSrs. Some properties are based on an axis rather than a pole.\"\n\nOn the proposal to build the capabilities from the six charter axes, with poles and motion: \"Let's do this. If we have 6 axes... Let's do one more check. The 6 are actually three applied in different contexts... Bagua - i-ching. Lower and upper trigrams.\""
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-29, verbatim. The check held: opposite cells of the Pattern Grid share a modality, so the six axes are Cardinal, Fixed and Mutable, each in a Fire-Air and an Earth-Water context. Written up as part M of the container system design (attachment on finding a0051778), as a first reading that has not been reviewed."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
