@@ -1,0 +1,28 @@
+{
+  "instanceId": "20c2f257-225f-4a2b-b0f2-5ae685f1a516",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "Published governance packages 1.0.0 to 1.2.4 fail the revision-12 lifecycle schema: exempt them as history, or publish 1.2.5?",
+    "decision_question": "srs#1027 promotes lifecycle.json so every lifecycle state requires id, version and namespace. The seven published com.mudemocracy.governance package versions (1.0.0 to 1.2.4) hold bare states and now fail validate-package. How does the spec repository's gate treat published, immutable packages?",
+    "context": "Problem: Revision 12 (RFC-006 Revision 9, ratified decision 7324ac6f) is released (srs-rust build 705). The spec corpus migrates cleanly and the schema is ready to promote, but validate-all goes red on the seven published governance package versions, which carry lifecycle states without version and namespace. Why it matters: the phase 2 PR cannot merge while the gate is red, so revision 12 stays half landed (schema staged, corpus at 11, the two reading differently) and every later pin advance waits behind it. Published packages are what other repositories install, so editing them in place rewrites what was shipped. Options and consequences: (A) Publish com.mudemocracy.governance 1.2.5 from the migrated package and exempt 1.0.0 to 1.2.4 from the lifecycle check by path and sha256, as revisions 10 and 11 did for the seeds; history stays byte-identical, installs get a conforming version, and the gate gains one pinned exemption list. (B) Exempt 1.0.0 to 1.2.4 only and publish nothing new; smallest change, but the current published governance package stays non-conformant to the spec it ships with. (C) Migrate all seven versions in place; the gate needs no exemption, but published bytes change under their version numbers. (D) Do nothing; revision 12 never lands. Recommendation: A. Action needed: decide. Urgency: medium; blocks srs#1027 and the revision-12 pin advances in srs-web, muDemocracy.org, srs-programme, srs-context and clerk. Answers: SP-01 Spec, schema and tool keep drifting apart.",
+    "friction": "A conformance gate change (an exemption) and a new published package version are both outside the builder's mandate (anything touching gates or merge rules; publishing). Revisions 10 and 11 already exempted published seeds by path and sha256 but validate-package has no such list, so the builder cannot extend an existing exemption; it would be a new one.",
+    "alternatives_considered": "A: publish 1.2.5 plus a path-and-sha256 exemption for 1.0.0 to 1.2.4. B: exemption only. C: migrate the seven published versions in place. D: do nothing, leave revision 12 unlanded.",
+    "key_requirements": "Published packages are immutable history. The current published version conforms to the current schema. A gate never silently weakens: an exemption names exact paths and hashes. The one-rule-per-goal principle of decision 7324ac6f holds.",
+    "decision_statement": "Option A: publish com.mudemocracy.governance 1.2.5 built from the migrated package, and exempt versions 1.0.0 to 1.2.4 from the lifecycle conformance check as published history, pinned by path and sha256.",
+    "rationale": "It matches the discipline revisions 10 and 11 set for the seeds (history exempt, current checked), it keeps shipped bytes honest, and it leaves the current package conforming. B leaves the current package non-conformant; C rewrites published versions; D abandons a ratified decision.",
+    "revisit_when": "A further revision changes the shape of a published package again, or an installed consumer is found to depend on a bare-state version.",
+    "next_steps": "On approval: the builder resumes srs#1027 on branch claude/exciting-heisenberg-qeeqvt (schema promoted, corpus migrated to 12, pin build.705, docs updated), adds the exemption list and the 1.2.5 package, re-renders, runs both gates, and opens the PR. Follow-ups: pin advances in srs-web, muDemocracy.org, srs-programme, srs-context, clerk."
+  },
+  "lifecycleState": "proposed",
+  "createdAt": "2026-11-29T10:21:22.980605658+00:00",
+  "updatedAt": "2026-11-29T10:21:31.328578543+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
