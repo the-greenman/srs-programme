@@ -6,10 +6,10 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "How does a section follow a relation to the part a member uses?",
-    "thinking_reached": "Owner ruling 2026-11-28: option E, and a successor to rfc-decision-8aed3412 is made. RFC-057 Revision 5 (In Progress) with schema changes is in the-greenman/srs#1057 (gate:owner-merge), closing srs#1056.",
+    "thinking_reached": "Owner ruling 2026-11-28: option E, with a successor to rfc-decision-8aed3412; RFC-057 reached Revision 5 in the-greenman/srs#1057. Owner ruling 2026-11-29: RFC-057 is withdrawn (srs#1057 closed unmerged, srs#1056 closed). A coherence review found it would add a fourth way to nest beside three existing ones, one of them hidden. Following a relation is carried into the container and section system design as one declared nesting source (finding a0051778).",
     "tensions": "Options, none chosen:\n- A. An option on an arranged container-subset section.\n- B. Bring back relation-query as its own section source (rejected in the investigation).\n- C. Declared child containers per placement (rejected: cannot place a part twice).\n- D. A reference field expanded by a View (not seen by the graph).\n- E. relationsPresentation entries gain expand (recommended).\n- F. Strata on the Blueprint supply default expansions (complementary).\n- G. contains as the uses edge (prototype workaround only).",
     "unresolved_questions": "Whether A keeps arranged order and placement values in practice; whether a relation path (derived-from then inverse evidences) needs B.",
-    "next_action": "Owner merges srs#1057 to accept; then Stage 6 fold (spec records, successor decision, RFC-027 Rev 6 and RFC-042 Rev 8 text, re-render, conformance fixtures) and the srs-rust implementation (spike branch spike/relation-expand as the sketch)."
+    "next_action": "Write the design document 'Containers and sections: one model' (needs spectrum, data model, section model with select/order/nest/present, Views and fallbacks, navigation, projection, migration, what is replaced, RFC cut, rollout) for the owner to approve as a whole. No RFC is opened before the rollout is approved. Branch rfc/057-relation-targets-in-place and spike/relation-expand are kept as input."
   },
   "lifecycleState": "open",
   "tags": [
@@ -18,7 +18,7 @@
     "topic:navigation"
   ],
   "createdAt": "2026-11-28T18:00:21.538792319+00:00",
-  "updatedAt": "2026-11-28T20:27:17.283180638+00:00",
+  "updatedAt": "2026-11-29T08:34:15.906232715+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:researcher",

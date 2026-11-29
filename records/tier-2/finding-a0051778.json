@@ -1,0 +1,30 @@
+{
+  "instanceId": "a0051778-2ce5-449b-8932-478e1a0b9103",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "The container and section modes do not form one system",
+    "summary": "A coherence review on 2026-11-29 found four ways to nest, hidden triggers and silent fallbacks. The owner withdrew RFC-057 and ruled for a full system design with one migration.",
+    "evidence": [
+      "srs-rust render_service.rs:3043: structured = section.title_field_id.is_some() switches on the contains recursion, de-duplication and re-ordering",
+      "Bugs filed from the review: the-greenman/srs-rust#1732, the-greenman/srs-rust#1733, the-greenman/srs#1058",
+      "the-greenman/srs#1057 closed unmerged, srs#1056 closed, 2026-11-29"
+    ],
+    "body": "What the review found.\n- Four ways to nest a record under another: the contains recursion (switched on by titleFieldId, defined by no spec rule), arranged depth, child containers (subtree scope), and RFC-057 expand. Heading level is computed three ways.\n- Behaviour nobody asked for: a missing View renders the baseline with no diagnostic; 'a View fits a record' is undefined and the renderer contradicts view.json; filters reach unevenly; excludeInstanceId has no spec; section-level show-placeholder is not honoured.\n- Data model: the anchor does three jobs (typing, record to container lookup, placement); containerType is unreliable; childContainerIds is unused by the spec corpus; Part container membership is copied from contains by a script.\n\nOwner rulings, 2026-11-29.\n- No hidden or unexpected behaviour: what renders is what was asked for.\n- RFC-057 is pulled.\n- A full system design for containers, sections and navigation, as a deliberate breaking change, designed for completeness and no longer only on evidence of use.\n- One design document approved as a whole, then cut into RFCs.\n- A new dataModelRevision with a mechanical migration; rendered output stays the same except for behaviours removed on purpose, each listed.\n- The rollout is designed before any RFC is cut: one revision, one migration, one flip; RFCs are review units and not release units; one ledger; one unit in progress at a time; done is proven by a golden-output harness over every corpus."
+  },
+  "tags": [
+    "research",
+    "topic:navigation",
+    "topic:containers"
+  ],
+  "createdAt": "2026-11-29T08:34:04.534180230+00:00",
+  "updatedAt": "2026-11-29T08:34:15.764910638+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
