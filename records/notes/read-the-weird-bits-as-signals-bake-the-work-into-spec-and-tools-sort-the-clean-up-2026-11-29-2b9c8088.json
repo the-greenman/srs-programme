@@ -1,0 +1,27 @@
+{
+  "instanceId": "2b9c8088-da0b-4ce7-9326-8c9528d68146",
+  "title": "Read the weird bits as signals; bake the work into spec and tools; sort the clean-up (2026-11-29)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:capabilities"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "\"Something that will happen. The edges are blurry. Some elements can exist in adjacent domains, depending on how they are viewed. This is a natural property of the synthetic process. But what we do is check positions relative to what else we place in a domain. We will find that one placement may be the hinge. It can also just be a judgement call made based on current information. It's ok to be uncertain and blurry at the edge... It may actually be a signal for a good design.\"\n\n\"An update on the neighbours. The main boundary I have found is between Aries and Taurus, Taurus and Gemini etc. but this does not rule out neighbours on different dimensional configurations.\"\n\n\"Let's look closer at the weird bits. Foundational synthesis as a practice uses these as signals. Then, we need to review how this work gets baked into our spec and tools. We are definitely crossing between SRS and srs-rust here... These are their own pair. But the spec should be aware of what lives in the tools and ensure that it's guided. Where needed we refine the compass and add a new mechanism that allows the design to build towards deep consistency. We don't have to solve all problems at once, but we do need to take action to fix errors. Once we have designed the tests, we need an inventory of spec cleanup tasks. Should some happen before the new container work? What can happen as part of this? What can come after?\""
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-29, verbatim with spelling lightly corrected. The three grid inventories and the working paper that answers the last message are attached to finding a0051778."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
