@@ -29,9 +29,9 @@ concurrency:
 
 jobs:
   upkeep:
-    uses: the-greenman/clerk/.github/workflows/programme-pr-upkeep.yml@c4e5f049b9584a51f5109104d6ff6b9bb4019885
+    uses: the-greenman/clerk/.github/workflows/programme-pr-upkeep.yml@822197c5cd6b43b8e38d22c5288c70e81bcb18be
     with:
-      clerk-ref: c4e5f049b9584a51f5109104d6ff6b9bb4019885
+      clerk-ref: 822197c5cd6b43b8e38d22c5288c70e81bcb18be
       apply: ${{ inputs.apply == true }}
       digest: ${{ inputs.digest == true }}
       digest-cron: "20 7 * * *"
