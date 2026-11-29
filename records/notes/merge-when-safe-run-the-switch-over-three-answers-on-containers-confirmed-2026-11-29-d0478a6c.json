@@ -1,0 +1,29 @@
+{
+  "instanceId": "d0478a6c-1dcd-496b-833b-92bc672a550e",
+  "title": "Merge when safe; run the switch-over; three answers on containers confirmed (2026-11-29)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:containers",
+    "ruling"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "\"Oh. And our periodic architectural review agent should be looking out for the kinds of misalignment we have been detecting today.\"\n\n\"Let's add the maintenance elements, the periodic checks and retrospectives, to the bigger plan. Now that we have better rules, it's easier to check them.\"\n\n\"Clerk update is merged. When a merge is safe, go ahead with the merging for this to allow better unattended working.\"\n\nOn the relay switch-over, the three provisional answers, the next pieces of work, and the semanticops.com pull request:\n\n\"1. Run it\n2. A container is edited in place. For now.\nYes. We want created by on a container. Agent and humans will create them differently\nContains can keep one parent\n3. You can go ahead\n4. Do the semantic ops update\""
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-29, verbatim with spelling lightly corrected. \"For now\" on the first answer marks it as revisable. The agent applied \"merge when safe\" as: green checks, the change is what the PR says, no served copy, nothing deployed, no ruling pending; the relay switch-over was run only after the explicit \"Run it\"."
+    }
+  ],
+  "createdAt": "2026-11-29T19:46:30.796143623+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:researcher",
+    "name": "Claude Code (research)"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
