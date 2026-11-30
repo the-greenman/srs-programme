@@ -1,0 +1,27 @@
+{
+  "instanceId": "bc5e578e-bd19-4555-8ea1-6f581c70fee6",
+  "title": "Vignette 2026-11-30: where the meaning stays the same, we edit in place",
+  "tags": [
+    "vignette",
+    "topic:decisions",
+    "topic:versioning",
+    "topic:spec"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "Spec log: Standing rules around smaller changes is that where the meaning stays the same, we edit in place."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in conversation with Claude Code, 2026-11-30; recorded verbatim."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
