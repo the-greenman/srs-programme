@@ -1,0 +1,18 @@
+{
+  "instanceId": "a4ba2bd5-cefe-41da-acf6-2ba9881fb4a6",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "lets review and define the options"
+  },
+  "createdAt": "2026-11-30T12:20:50.619846084+00:00",
+  "updatedAt": "2026-11-30T12:20:50.619849531+00:00",
+  "createdBy": {
+    "kind": "human",
+    "id": "human:the-greenman",
+    "name": "Peter Brownell"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
