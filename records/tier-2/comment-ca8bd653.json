@@ -1,0 +1,22 @@
+{
+  "instanceId": "ca8bd653-89ce-4a7d-be86-c39cf1d0309a",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 linked 2 vignettes from 2 days to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-11-27 · touches · \"This is probably the first line of practical third party adoption.\" (The first line of practical third-party adoption (2026-11-27))\n- 2026-11-28 · touches · \"This is important for the third party ready and first time users.\" (A standard way to guide agents to build repositories comes before any generic browser (2026-11-28))",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:14:05.750156268+00:00",
+  "updatedAt": "2026-11-30T06:14:05.750164794+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

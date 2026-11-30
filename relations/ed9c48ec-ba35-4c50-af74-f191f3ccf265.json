@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "ed9c48ec-ba35-4c50-af74-f191f3ccf265",
+  "relationType": "com.semanticops.comments/comments-on",
+  "sourceInstanceId": "78c06539-deff-4862-bb36-60ef66067b94",
+  "targetInstanceId": "7a0a13f1-0a90-40eb-ae6b-9e36b8101dd4",
+  "createdAt": "2026-11-30T06:14:09.852680921+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  }
+}

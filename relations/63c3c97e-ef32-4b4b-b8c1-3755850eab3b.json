@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "63c3c97e-ef32-4b4b-b8c1-3755850eab3b",
+  "relationType": "evidences",
+  "sourceInstanceId": "cc80d922-ce33-4651-865e-b8acce04d328",
+  "targetInstanceId": "55cede0b-de38-4e9e-b2a1-c1a050c8e55b",
+  "createdAt": "2026-11-30T06:13:07.031265040+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-11-30 · touches · \"A - This should work just like it already does.\""
+}

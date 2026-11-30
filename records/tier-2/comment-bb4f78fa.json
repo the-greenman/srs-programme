@@ -1,0 +1,22 @@
+{
+  "instanceId": "bb4f78fa-a8ab-45fa-a593-b4abf924df49",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 suggests a refinement: broaden.\n\n**What the vignettes add.** The current statement is about what a person sees on first opening a repository (a dump, not a few top-level areas), instanced in muSrs. The vignettes widen it in three ways, each quoted. (1) Readers include agents: 'make sure the repo is effectively organised ... to make it discoverable by agents of any size' (83f378b2). (2) The cause is stated: 'it's not currently possible to create a navigable SRS repo. I need to be able to build content from components, and create a sensible, drill down structure that can use and reuse the data' (825443a8), and 'a way to build a working tree with layered content' (230fe662). (3) The stakes are stated: 'They need to be able to browse and understand a repo before they can trust the system', and others 'will have basic expectations that they see something coherent immediately' (383a2928). The problem is no longer limited to muSrs or to a visual first impression. It is that a repository cannot yet be authored or presented as a coherent, browsable, drill-down structure, for humans and agents, and this blocks third-party trust.\n\n**Proposed.** Someone opening a repository for the first time, a person or an agent of any size, should see a few top-level areas they can drill down through, not a dump of records. Today it is not possible to build a navigable SRS repository from reusable parts and layered content, so others cannot browse and understand a repository before they can trust the system.\n\n**Depth.** Four vignettes over 2026-11-28 to 2026-11-29 (one undated, on muSrs training structure). Three are in the same two-day Claude Code stretch about navigable repositories and container design, so the concern is recurring and rising in priority: on 2026-11-29 the owner ruled it must come before export and protocol work because of third-party readiness. Note that 383a2928 mixes in container-mode design and rollout concerns that belong to a separate container-system-coherence problem, and only its browse-before-trust sentence bears on this record. Context is moderately deep but concentrated in time.\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:14:27.416275786+00:00",
+  "updatedAt": "2026-11-30T06:14:27.416284126+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

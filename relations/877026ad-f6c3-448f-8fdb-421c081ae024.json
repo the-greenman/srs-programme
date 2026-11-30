@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "877026ad-f6c3-448f-8fdb-421c081ae024",
+  "relationType": "evidences",
+  "sourceInstanceId": "8991bf81-c704-4061-bfb5-ee7584220dea",
+  "targetInstanceId": "1cf008d0-da07-40e0-a323-54f07e0e7b66",
+  "createdAt": "2026-11-30T06:13:31.128376143+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-11-30 · touches · \"A properly technical person will look for consistency in the spec. It's a signal of a generic tool.\""
+}

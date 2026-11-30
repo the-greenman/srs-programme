@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "12796f77-5580-42a0-b61c-887b6088949f",
+  "relationType": "evidences",
+  "sourceInstanceId": "aa294941-ff60-4ffb-bb05-c743aa50f73b",
+  "targetInstanceId": "9d45763e-7a67-4d6c-b797-99e7e91ce7bc",
+  "createdAt": "2026-11-30T06:13:20.692355235+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-11-30 · touches · \"I've set codex to continue this work to test how we can do cross model protocols.\""
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "48ba94a4-64b2-46c9-b281-89ec6af23731",
+  "relationType": "evidences",
+  "sourceInstanceId": "825443a8-819d-41f2-9fbe-5bc65c2a6057",
+  "targetInstanceId": "f9fef3c3-f5ea-458a-a288-ff6b8fdd5d83",
+  "createdAt": "2026-11-30T06:13:25.326919767+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-11-30 · touches · \"create a sensible, drill down structure that can use and reuse the data\""
+}

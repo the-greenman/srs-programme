@@ -1,0 +1,22 @@
+{
+  "instanceId": "e58970a0-2358-46c9-9eaf-1c18e9233056",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 linked 4 vignettes from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-11-27 · retells · \"the topics would be built from a persistent core, so we would be able to trace conversation across time too\" (The protocol was the original incentive for SRS; minutes as a first governance product (2026-11-27))\n- 2026-11-27 · retells · \"when we process the next transcript, we are not starting from scratch, we are building on the framwork and knowledge from before\" (Not just checkable AI documents: a consistent, refining shared practice over time (2026-11-27))\n- 2026-11-27 · retells · \"The way in which topics grow through time is going to be a core feature.\" (Topics growing through time is a core feature; changes must fit the right level (2026-11-27))\n- 2026-11-27 · touches · \"be able to keep using the historical data to enhance understanding and context\" (AI outputs are black boxes: a simple summary that opens down to verifiable data, consistent over time (2026-11-27))",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:13:56.110188256+00:00",
+  "updatedAt": "2026-11-30T06:13:56.110201874+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

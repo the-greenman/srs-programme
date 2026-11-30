@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "7dc9203e-6742-406f-bf93-f4e80fb16d84",
+  "relationType": "evidences",
+  "sourceInstanceId": "8991bf81-c704-4061-bfb5-ee7584220dea",
+  "targetInstanceId": "c7a7344e-336d-4954-b180-dfb75f65dd92",
+  "createdAt": "2026-11-30T06:13:31.587437670+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-11-30 · touches · \"A properly technical person will look for consistency in the spec.\""
+}

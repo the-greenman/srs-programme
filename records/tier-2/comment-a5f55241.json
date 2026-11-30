@@ -1,0 +1,22 @@
+{
+  "instanceId": "a5f55241-e897-4f17-9f0f-e0e10855e86b",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 suggests a refinement: sharpen.\n\n**What the vignettes add.** Three vignettes, all from the owner on 2026-11-27, retell the domain's existing purpose and add specifics about minutes. (1) 24f0fde6: \"a way to build SRS minutes that could be a first governance product\", with the protocol as the original incentive for SRS. (2) 3697f857: \"a structured process for creating minutes with provenance\", where a blueprint leads a transcript through recorded stages. (3) 6fd2ddf7: \"Minutes need to show what happened in a meeting, they should not put words into people's mouths.\" They add a standard for minutes (show what happened, never invent speech, with provenance as the safeguard) and say that a decision can happen outside a meeting, so a session need not be a meeting. A decision may come up in many meetings but is \"finalised in one session\". They do not change the scope of the domain; they make the existing wording about tracing decisions to their conversations more concrete.\n\n**Proposed.** Help a group hold its meetings and keep its own record of what it decided and why. Minutes show what happened and never put words in people's mouths, a structured process with provenance builds them from the transcript, and every decision traces back to the conversation it came from. A decision may arise in many meetings or outside any meeting, but it is finalised in one session. The record stays in the group's hands.\n\n**Depth.** Three vignettes from a single day (2026-11-27) in one Claude Code session, so the context is new and not yet shown to recur over time. They agree with each other and with the domain's current 'about' text. Two of them are partly instructions (which projects to look at, build the example), and only the meaning-bearing sentences were used.\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:14:29.999974791+00:00",
+  "updatedAt": "2026-11-30T06:14:29.999984133+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

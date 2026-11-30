@@ -1,0 +1,22 @@
+{
+  "instanceId": "c6af7dd1-bbfc-4925-bc85-4c9f938c5669",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 linked 2 vignettes from 2 days to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-11-29 · touches · \"one placement may be the hinge. It can also just be a judgement call made based on current information.\" (Read the weird bits as signals; bake the work into spec and tools; sort the clean-up (2026-11-29))\n- undated · touches · \"a confidence rating on a relationship\" (Confidence on a relation: a graph built from repeated occurrence, not only affirmation)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:13:45.873988647+00:00",
+  "updatedAt": "2026-11-30T06:13:45.873996837+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

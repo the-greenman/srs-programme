@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "a43f4657-0ccd-437b-945d-e74b2216c7b3",
+  "relationType": "evidences",
+  "sourceInstanceId": "27a7396f-558b-4d15-8d3a-ad128ef103ea",
+  "targetInstanceId": "759b90d2-4058-4340-b9e6-6ae4c5bcc564",
+  "createdAt": "2026-11-30T06:13:17.138035845+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-11-30 · retells · \"when we process the next transcript, we are not starting from scratch, we are building on the framwork and knowledge from before\""
+}

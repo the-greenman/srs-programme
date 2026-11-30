@@ -1,0 +1,22 @@
+{
+  "instanceId": "e95c0559-8f43-4414-aaf1-6922006b475b",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-11-27 · touches · \"An actual governance protocol would also be looking for previous decisions that were relevant to any section.\" (The protocol was the original incentive for SRS; minutes as a first governance product (2026-11-27))",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:13:58.814981869+00:00",
+  "updatedAt": "2026-11-30T06:13:58.814996337+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
