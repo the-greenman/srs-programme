@@ -1,0 +1,29 @@
+{
+  "instanceId": "fee5352d-ffbf-4183-b24b-91d9afa4986a",
+  "title": "The navigable tree is going to become the default view for repositories (2026-11-30)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:navigation",
+    "topic:vscode"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "lets file the issue and build the tree mode. This is going to become the default view for repos"
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-30, verbatim, on being told that srs-vscode's Navigator lists every container flat and cannot drill down a repository's tree, and offered a tree mode built on srs repo navigation."
+    }
+  ],
+  "createdAt": "2026-11-30T23:17:10.483051707+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
