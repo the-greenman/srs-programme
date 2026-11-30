@@ -13,7 +13,8 @@ concurrency:
 
 jobs:
   board-sync:
-    uses: the-greenman/clerk/.github/workflows/programme-board-sync.yml@822197c5cd6b43b8e38d22c5288c70e81bcb18be
+    uses: the-greenman/clerk/.github/workflows/programme-board-sync.yml@06c391e2f6043ef0980046bde368c8198961fa90
     with:
-      clerk-ref: 822197c5cd6b43b8e38d22c5288c70e81bcb18be
+      clerk-ref: 06c391e2f6043ef0980046bde368c8198961fa90
+      topup-target: "20"   # per-lane deficit is the lasting fix (clerk#312)
     secrets: inherit
