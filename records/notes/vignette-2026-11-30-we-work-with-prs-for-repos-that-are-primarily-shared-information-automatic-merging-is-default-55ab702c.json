@@ -1,0 +1,27 @@
+{
+  "instanceId": "55ab702c-31b5-4c9b-9faf-65800d8dfa33",
+  "title": "Vignette 2026-11-30: we work with PRs; for repos that are primarily shared information, automatic merging is default",
+  "tags": [
+    "vignette",
+    "topic:decisions",
+    "topic:merge-gates",
+    "topic:shared-state"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "Programme: Yes. We should work with PRs. For repos that are primarily shared information, automatic merging is default."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in conversation with Claude Code, 2026-11-30; recorded verbatim."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
