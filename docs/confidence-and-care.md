@@ -287,6 +287,7 @@ The signals a grade or rule may name. Their meaning is the clerk's code (lib/pra
 - `ruling.names-fix`: The item cites a recorded ruling (a "Ruling:" line naming a decision record id) and, in the same text, says what that ruling has it build (a "Fix:" line).
 - `plan.section`: The item's body carries a "## Technical plan" section with content: a plan written as one, on purpose.
 - `plan.steps`: The item's body lists at least three steps (a checklist or numbered list) with code references or acceptance criteria: a plan in substance, without the heading. Agent-written issues read like this too, so it proves less than the heading (clerk#157 review, B3).
+- `item.bug` (not used by this policy): The item carries the bug label: a defect against behaviour already decided, which needs no problem (owner, 2026-10-25) and whose fix starts from a reproducing test (the bug fixer's routine).
 - `owner.directed`: The owner is driving this work directly: the session actor (SRS_ACTOR) is the settings owner_actor, as in a command-line session.
 
 ### Changing the policy
