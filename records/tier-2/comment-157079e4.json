@@ -1,0 +1,22 @@
+{
+  "instanceId": "157079e4-a953-4107-b503-47167254e846",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 suggests a refinement: broaden.\n\n**What the vignettes add.** The record frames the drift as a specification adding mechanisms, with authors losing track. The vignettes show it is not only a spec problem and not only a loss of track: the same goal gets several ways in different places (filters in five forms, images as attachments or sources, container modes, blueprint/protocol capabilities), and a user cannot tell the ways apart. They add the owner's ruling that follows from it: 'one way' as far as possible, one consistent way to identify parts of the system, and the system takes priority over the part. They also name the cause: capabilities are 'reproduced in different ways in different areas because we have not identified them directly'. Design from real use cases alone drifts, so coherence is needed before third parties arrive. The 'slow, observed stability traded away' clause is not touched by any vignette.\n\n**Proposed.** The same goal ends up with several ways to achieve it, in different places, because a shared capability was never identified and named directly. Authors lose track of which way is current, users cannot tell the ways apart, and each part designed from its own use case makes the system less coherent.\n\n**Depth.** Five vignettes. Two come from an image-as-source discussion (semanticops.com#71, srs-web#826; undated, touching). Three come from 2026-11-29 (retelling): container modes and RFC-057 withdrawn, filters in five forms, capabilities duplicated across containers, blueprints and protocols. The concern recurs across at least four distinct areas (images/sources, container modes, query filters, shared capabilities) within a short span, so the context is moderately deep and recent. The older vignettes give no dates, so the span cannot be stated more precisely.\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:14:26.201505366+00:00",
+  "updatedAt": "2026-11-30T06:14:26.201521817+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

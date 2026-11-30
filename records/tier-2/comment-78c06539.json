@@ -1,0 +1,22 @@
+{
+  "instanceId": "78c06539-deff-4862-bb36-60ef66067b94",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-11-27 · touches · \"an srs reader should also be able to see the transcript, the data that it was enriched with, an in-between topic map\" (SRS is a file format designed to carry provenance (2026-11-27))",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:14:09.484825364+00:00",
+  "updatedAt": "2026-11-30T06:14:09.484838346+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

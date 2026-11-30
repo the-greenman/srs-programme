@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "b35b8f26-beff-4590-a311-83901c07d9a2",
+  "relationType": "evidences",
+  "sourceInstanceId": "982d0174-5285-4baf-938d-a4640e4a944d",
+  "targetInstanceId": "1cf008d0-da07-40e0-a323-54f07e0e7b66",
+  "createdAt": "2026-11-30T06:13:08.957867371+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-11-30 · touches · \"How would SRS need to update to handle that kind of data?\""
+}

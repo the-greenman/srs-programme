@@ -1,0 +1,23 @@
+{
+  "instanceId": "1ede60db-9adc-4efa-9cdb-26a20c051675",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "Programme dream 2026-11-30",
+    "run_date": "2026-11-30",
+    "chose": "Dreamed over 55 vignettes since 2026-11-22 in 3 batches: 85 links proposed, 66 kept (39 records), 39 evidence comments, 4 refinement suggestions, 1 new problem (SP-203 Groups cannot shape their own structures).",
+    "rationale": "Weekly programme dream (clerk routines/programme-dream.md). Suggests only; nothing affirmed, ranked or decided. Readers proposed, a checker per batch rejected 19 links.",
+    "figures": "vignettes 55; links proposed 85, kept 66; evidence comments 39; refinements 4; new problems 1; recurring-problem total 78 -> 82; evidence 363 -> 405",
+    "landed_as": "PR (dream-2026-11-30)"
+  },
+  "createdAt": "2026-11-30T06:16:06.799571975+00:00",
+  "updatedAt": "2026-11-30T06:16:06.799580571+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

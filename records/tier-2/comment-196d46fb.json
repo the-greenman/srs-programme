@@ -1,0 +1,22 @@
+{
+  "instanceId": "196d46fb-164e-426e-82a8-56a8c8f14fac",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-11-28 · touches · \"Srs-web is very difficult to use\" (A standard way to guide agents to build repositories comes before any generic browser (2026-11-28))",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:14:13.406982887+00:00",
+  "updatedAt": "2026-11-30T06:14:13.407001450+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

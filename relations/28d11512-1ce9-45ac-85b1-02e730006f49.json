@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "28d11512-1ce9-45ac-85b1-02e730006f49",
+  "relationType": "evidences",
+  "sourceInstanceId": "b6aaba09-a87b-4291-8c80-61ea168d8ac1",
+  "targetInstanceId": "1df06c34-7783-4011-a12a-3422ba8dcec3",
+  "createdAt": "2026-11-30T06:13:10.044466501+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-11-30 · touches · \"Our rules are strict and not every agent I work with knows or follows them.\""
+}

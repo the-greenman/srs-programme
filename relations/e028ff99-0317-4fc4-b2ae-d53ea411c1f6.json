@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "e028ff99-0317-4fc4-b2ae-d53ea411c1f6",
+  "relationType": "evidences",
+  "sourceInstanceId": "1392d20e-36c7-4662-82a2-f14c09aa5102",
+  "targetInstanceId": "97abd2dd-08b8-4255-a2db-2dbda7ab3df5",
+  "createdAt": "2026-11-30T06:13:03.380263741+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-11-30 · touches · \"An agent should be able to add image attachments and link them to an essay, but it can't place them in the essay itself\""
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "72aaf605-aa19-4698-ad21-a5b793d04f1c",
+  "relationType": "evidences",
+  "sourceInstanceId": "383a2928-a4cc-4f74-a158-c40e99cdfe3d",
+  "targetInstanceId": "11cb3832-0f6d-4a62-be6d-c641335f28cd",
+  "createdAt": "2026-11-30T06:13:29.590520057+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-11-30 · retells · \"once we have a few, we may be describing a system and that system needs to be coherent\""
+}

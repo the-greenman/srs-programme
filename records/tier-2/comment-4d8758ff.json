@@ -1,0 +1,22 @@
+{
+  "instanceId": "4d8758ff-113b-4584-a2fa-7ca6c8ee679e",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 linked 3 vignettes from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-11-27 · retells · \"a way to build SRS minutes that could be a first governance product\" (The protocol was the original incentive for SRS; minutes as a first governance product (2026-11-27))\n- 2026-11-27 · retells · \"structured process for creating minutes with provenance\" (The blueprint should lead a transcript through recorded stages to minutes with provenance (2026-11-27))\n- 2026-11-27 · retells · \"Minutes need to show what happened in a meeting, they should not put words into people's mouths.\" (Minutes show what happened and put no words in mouths; a decision is finalised in one session (2026-11-27))",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:14:00.016576094+00:00",
+  "updatedAt": "2026-11-30T06:14:00.016588314+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

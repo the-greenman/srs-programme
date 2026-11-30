@@ -1,0 +1,22 @@
+{
+  "instanceId": "fb722582-69cc-4fe8-a4c8-38f2f793f21f",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 linked 5 vignettes from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- undated · touches · \"an agent has no path to put an image near an essay at all\" (An agent may add and link image attachments to an essay, but never place them in it)\n- undated · touches · \"If images are attachments, then we should use them like we use attachments\" (Images are attachments, so they are used the way attachments are used)\n- undated · touches · \"An image can be a source reference.\" (An image can be a source reference)\n- undated · touches · \"Can I specify that this image is a source? This may add unnecessary complexity\" (Images that are sometimes sources create two ways)\n- undated · touches · \"A - This should work just like it already does.\" (An agent's image is a source in the essay's references, as sources already work)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:13:36.801304645+00:00",
+  "updatedAt": "2026-11-30T06:13:36.801318563+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

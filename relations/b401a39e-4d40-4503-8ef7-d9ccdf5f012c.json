@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "b401a39e-4d40-4503-8ef7-d9ccdf5f012c",
+  "relationType": "evidences",
+  "sourceInstanceId": "cc59d4f2-827d-44e7-8d87-e605b97807fe",
+  "targetInstanceId": "55cede0b-de38-4e9e-b2a1-c1a050c8e55b",
+  "createdAt": "2026-11-30T06:13:06.487662865+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-11-30 · touches · \"Can I specify that this image is a source? This may add unnecessary complexity\""
+}

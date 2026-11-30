@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "d85eab51-d67a-4bf1-9ba8-fcec642ec29e",
+  "relationType": "evidences",
+  "sourceInstanceId": "d0478a6c-1dcd-496b-833b-92bc672a550e",
+  "targetInstanceId": "92a06409-21a3-442e-a76f-cc87372bc9f2",
+  "createdAt": "2026-11-30T06:13:34.997043354+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-11-30 · touches · \"our periodic architectural review agent should be looking out for the kinds of misalignment we have been detecting today.\""
+}

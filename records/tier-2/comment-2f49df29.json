@@ -1,0 +1,22 @@
+{
+  "instanceId": "2f49df29-d942-4670-afbf-39eb9cf378a9",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-11-29 · touches · \"Bagua - i-ching. Lower and upper trigrams.\" (Capabilities are read from the grid: three axes in two contexts, poles and motion (2026-11-29))",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:14:21.191856653+00:00",
+  "updatedAt": "2026-11-30T06:14:21.191869900+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

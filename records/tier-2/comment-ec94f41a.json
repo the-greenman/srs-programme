@@ -1,0 +1,22 @@
+{
+  "instanceId": "ec94f41a-bd33-41cf-987c-5219ffe31fe6",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-11-30 suggests a refinement: sharpen.\n\n**What the vignettes add.** The current statement (SP-192) says a new source is processed as if nothing came before, so open items are dropped and a reader cannot follow a matter across documents. The vignettes confirm this and add the positive requirement. 27a7396f: 'when we process the next transcript, we are not starting from scratch, we are building on the framwork and knowledge from before'. 24f0fde6: 'the topics would be built from a persistent core, so we would be able to trace conversation across time too'. 74d47f2c: 'The way in which topics grow through time is going to be a core feature'. 0986f08a: 'be able to keep using the historical data to enhance understanding and context'. They sharpen the problem in two ways. The unit that should persist is the topic, which grows over time. What carries over is both the earlier data and the framework or protocol, which refines as the group learns. They also name a related concern: a governance process should surface earlier decisions relevant to a section and flag contradictions (24f0fde6), but that is a separate problem and not part of this statement. The vignettes also raise where the update fits (spec, engine, then a processor like the clerk), but that is design, not problem.\n\n**Proposed.** When we process the next meeting transcript, we start from scratch instead of building on the framework and knowledge from before. Topics do not persist and grow through time, so what earlier documents left open is dropped without anyone noticing, and a reader cannot trace a matter from one document to the next.\n\n**Depth.** Four vignettes, all from one day (2026-11-27), all from the owner in a single Claude Code planning session on the protocol and governance-product holon. Three are retells of the same concern in different words (carry forward, persistent core, topics grow), and one touches it. The concern recurs within the day but is not yet shown across dates, so depth is moderate and narrow in time. Still unaffirmed (SP-192, persona b3889bd4).\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-11-30T06:14:28.731991236+00:00",
+  "updatedAt": "2026-11-30T06:14:28.731999534+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
