@@ -1,0 +1,26 @@
+{
+  "instanceId": "11619e36-9d39-4159-bf41-be09358dc73e",
+  "title": "Vignette 2026-11-30: a decision exists at the level where it matters, removes future options, and is not a moment in time",
+  "tags": [
+    "vignette",
+    "topic:decisions",
+    "topic:decision-log"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "Lets look at the decision rules. A decision needs to exist at the level where it matters and removes future options. A decision is not a moment in time."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in conversation with Claude Code, 2026-11-30; recorded verbatim. The closing instruction (check which of the proposed decisions need to be in the log) is omitted."
+    }
+  ],
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
