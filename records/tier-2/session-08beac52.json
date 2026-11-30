@@ -1,0 +1,29 @@
+{
+  "instanceId": "08beac52-7867-4a8e-a212-672d4ae41604",
+  "typeId": "6f46d6ff-dd8b-4a7e-b957-d6be32bfa7d9",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "session",
+  "fieldValues": {
+    "title": "Session 2026-11-30 13:29 UTC: SemanticOps",
+    "held_at": "2026-11-30T13:29:13Z",
+    "convened": "ad-hoc",
+    "session_status": "ended",
+    "summary": "Session 2026-11-30 13:29 UTC: SemanticOps\nAttendees: Owner\n- Received: WG Agent-supported editor report 2026-11-30\n- Received: WG Third-party ready report 2026-11-30\nActs in the order taken (UTC):\n- 13:29:31Z receive: WG Agent-supported editor report 2026-11-30 [942eb8f5] (Reports 1 of 2)\n- 13:29:33Z receive: WG Third-party ready report 2026-11-30 [b2cdd096] (Reports 2 of 2)"
+  },
+  "createdAt": "2026-11-30T14:20:53.643860358+00:00",
+  "updatedAt": "2026-11-30T14:20:53.643862458+00:00",
+  "createdBy": {
+    "kind": "human",
+    "id": "human:the-greenman",
+    "name": "Peter Brownell"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json",
+  "sourceRefs": [
+    {
+      "sourceType": "repository-document",
+      "sourceId": "fdf27113-7b04-4aba-aca5-cf02dfc5c0ec",
+      "sourceRole": "attaches"
+    }
+  ]
+}
