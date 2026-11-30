@@ -1,0 +1,30 @@
+{
+  "instanceId": "00cd5802-0372-4b2c-9cb3-d3260fc77ae9",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-204",
+    "title": "How a conversation landed is lost to the argument",
+    "statement": "I need each conversation where we explain our work to show what landed: which telling of the argument moved the listener, when they began to engage, and what they said in their own words. Today a call ends as a recording, a few notes and a feeling. Nothing records which retelling worked for which audience, so the argument chains and the website copy are rewritten from memory, and every conversation's lesson about how to explain the work is lost.",
+    "kind": "condition",
+    "source_ref": [
+      "Owner, 2026-11-30: vignettes ab963dd2 and 1e835594 (srs-programme, conversation c2e96ac6)",
+      "muDemocracy.org temp transcript '30 Nov at 11-03 - Mu Unitarian interview 1'"
+    ]
+  },
+  "tags": [
+    "suggested",
+    "topic:mudemocracy",
+    "topic:conversation-reading",
+    "topic:projection"
+  ],
+  "createdAt": "2026-11-30T14:02:03.228805321+00:00",
+  "updatedAt": "2026-11-30T14:02:03.228808153+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
