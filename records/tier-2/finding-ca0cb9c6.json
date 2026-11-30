@@ -1,0 +1,33 @@
+{
+  "instanceId": "ca0cb9c6-6f8a-44f2-b5cb-2d52aa6d2e09",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "Unit A, second tree: The Party Utility backstage refiled as a working tree, kept filed by a re-runnable tool",
+    "summary": "A live event-planning repository (418 records, built by a protocol and map passes) was refiled to the recipe with no engine change: 41 levels, every record one home, the export check reads back as an Obsidian vault with 1775 links and none broken. A filer that re-runs after every pass keeps it that way, which is what 'a good structure by default' needs.",
+    "evidence": [
+      "The Party Utility backstage repository (id f4b3fa1b), Dropbox, served on the srs relay from 2026-11-30; tools/file-tree.py, tools/export-tree.py, WORKFLOW.md section 'The tree' (2026-11-30). Not published: it holds names and roles.",
+      "Before: root held only the purpose record; Areas was one flat container of 37 areas; items reached their area only by an `about` relation; 51 items added by map passes sat in no container.",
+      "After file-tree.py --apply: 90 changes, repo validate 0 errors; second run 0 changes; the rendered website byte-identical before and after.",
+      "export-tree.py (the LTH prototype's rules H1 N1 F1 P1 B1 R1 O1, plus T1 as an exit status): 418 notes, 43 folders, 1775 links, 0 broken, 0 without a home, 0 folders without a note."
+    ],
+    "body": "The brief's Unit A names LTH and muDemocracy's training area as its two trees. This is a third kind of case: a repository already in use, grown by a protocol and by hand passes, refiled after the fact. What it adds to the draft recipe:\n\n1. **A level that is not a domain record needs an intro record.** Areas, Meetings and Crew had nothing to anchor them, and an `area` record would have shown as an area on the site. A small `section` type (title, summary) in the repository's own package did it. The recipe should say this; a package that wants navigable repositories by default should ship such a type and start new repositories with their top levels.\n2. **The root's identity entry may have no descendants** (arrangement-identity). The root's levels sit beside it at depth 0; every other level is anchor at depth 0, children at depth 1. The recipe should state the difference.\n3. **childContainerIds are stored as a set**; order comes only from the arrangement. A tool comparing them must compare sorted.\n4. **`container update` with memberInstanceIds replaces the whole arrangement.** That makes an idempotent filer simple: compute each level's members, keep the order of those already there, insert new ones where they sort, write only when the arrangement differs. Run after each pass and checked before publishing, it is how 'a good structure by default' holds without the protocol knowing about the tree yet.\n5. **One home works with a second membership.** Items stay members of their meeting's container (that is where their meeting comes from) and the area is their home because Areas comes before Meetings in the root walk: the written rule proposed for Unit D, exercised on 418 records without ambiguity.\n6. **Stable names are needed (Unit B).** Two records titled 'Bounty hunter game' (a project and a meeting note) collided as file names; the exporter disambiguates with an id suffix. Long task titles had to be cut for file names.\n7. **Serving it on the relay needed migration to data model revision 12** (rfc006-lifecycle-state-identity); the migration changed only the manifest's revision.\n\nStill missing for layer 2 in srs-web: card Views for area, person, task, session and section, and a folder-index Composition. In the picture package (com.semanticops.picture 0.2.0) the section type and the tree should move into the Blueprint and the protocol's stages, so a new repository starts filed."
+  },
+  "tags": [
+    "research",
+    "readability",
+    "topic:navigation",
+    "prototype",
+    "unit-a"
+  ],
+  "createdAt": "2026-11-30T22:55:32.788804393+00:00",
+  "updatedAt": "2026-11-30T22:55:53.127345140+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
