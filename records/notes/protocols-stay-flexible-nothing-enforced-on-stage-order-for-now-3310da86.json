@@ -1,0 +1,20 @@
+{
+  "instanceId": "3310da86-8c6a-4804-a7cc-ee6f8c8dcdf8",
+  "title": "Protocols stay flexible: nothing enforced on stage order for now",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner, 2026-11-30 (on srs-rust#1722, enforcing dependsOn)",
+      "content": "For now, we should allow protocols to be flexible. We may need to allow for flexible protocols with optional steps in the future, so we don't need to enforce anything right now"
+    }
+  ],
+  "createdAt": "2026-11-30T14:05:09.917094428+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

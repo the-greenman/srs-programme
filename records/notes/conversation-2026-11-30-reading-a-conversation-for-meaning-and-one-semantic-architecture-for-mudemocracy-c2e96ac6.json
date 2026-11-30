@@ -1,0 +1,29 @@
+{
+  "instanceId": "c2e96ac6-8634-45df-8168-32a86a6dfb53",
+  "title": "Conversation 2026-11-30: reading a conversation for meaning, and one semantic architecture for muDemocracy",
+  "tags": [
+    "conversation",
+    "topic:mudemocracy",
+    "topic:protocol",
+    "topic:conversation-reading",
+    "topic:projection"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "After a first discovery call with the Unitarian Innovation Fund, the owner asked for the meaning of the conversation and how it was transferred to be extracted, rather than minutes or tasks: the topics, how they were told, when the listener began to engage, and which retelling of the mission worked best. That reading is to be compared with the funding essay, the website front page and the argument chains in muSrs, and it is to lead to a protocol for doing this to every conversation. The owner also stated that muDemocracy needs one core semantic architecture that holds the work, with everything else a projection of it. Plan: two protocols in a muSrs conversation package (conversation-reading per conversation, argument-landing-update across conversations), with a new landing stratum between evidence and argument."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "Opened by Claude Code, 2026-11-30."
+    }
+  ],
+  "createdAt": "2026-11-30T13:58:06.938852578+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

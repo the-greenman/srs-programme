@@ -1,0 +1,30 @@
+{
+  "instanceId": "54697729-fe24-4668-99f7-374f58861484",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "A bug fix builds, not probes",
+    "decision_question": "Should a bug fix with a reproducing test merge on green without the owner?",
+    "context": "On 2026-11-30 nine PRs waited on the owner; five were bug fixes with green checks, each classified Door 1, mode clear, gated only because the care mode was probe. Bugs carry no problem (owner, 2026-10-25), so they could never reach the placement or mandate grades Rules 1 to 6 need, and every bug fell through to Rule 7.",
+    "friction": "The owner merged every bug fix by hand, and the queue grew as the bug fixer sped up.",
+    "alternatives_considered": "(A) A care rule: a bug builds; its PR merges by its own mode and door, through upkeep's review. Bug fixes merge on green; the owner sees only those that ask a real question or touch the spec; a fix that changes rendered output lands unseen, undone by reverting one PR. (B) As A, but bugs that change rendered output or CLI behaviour stay with the owner: about half of the bug PRs still wait. (C) Do nothing: every bug fix stays a hand merge.",
+    "key_requirements": "Owner-merge is for real decisions only (owner, 2026-10-09). Bugs are bugs (owner, 2026-10-25). A bug fix starts from a reproducing test (bug-fixer routine).",
+    "decision_statement": "A bug fix builds in the normal care mode and merges by its pull request's own mode and door.",
+    "rationale": "Owner, 2026-11-30: option A. A bug is a defect against behaviour already decided, so there is nothing for the owner to judge unless the PR asks something; the reproducing test and green gates are the check.",
+    "revisit_when": "A bug fix merged under this rule has to be reverted because it changed behaviour someone relied on, more than once in a period.",
+    "external_links": [
+      "https://github.com/the-greenman/clerk/pull/311"
+    ],
+    "decision_kind": "policy"
+  },
+  "lifecycleState": "proposed",
+  "createdAt": "2026-11-30T13:55:58.571783900+00:00",
+  "updatedAt": "2026-11-30T13:55:58.571787184+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

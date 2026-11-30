@@ -1,0 +1,27 @@
+{
+  "instanceId": "ab963dd2-f858-4a3e-8284-feb1bd5a6041",
+  "title": "Vignette 2026-11-30: extract the meaning of a conversation and how it was transferred, not the minutes or tasks",
+  "tags": [
+    "vignette",
+    "topic:mudemocracy",
+    "topic:conversation-reading"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "What I want to extract from this transcript is not the minutes or tasks... but the meaning and how it was transferred. I want to identify what topics we spoke about, how we spoke about them, when the person on the other side started to engage, and what was the most valuable retelling of the mission."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in conversation with Claude Code, 2026-11-30; recorded verbatim. The surrounding instructions (which sources to compare and the questions about protocol design) are omitted."
+    }
+  ],
+  "createdAt": "2026-11-30T13:58:07.075895364+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

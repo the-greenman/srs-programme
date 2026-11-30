@@ -1,0 +1,22 @@
+{
+  "instanceId": "09b13745-57ba-42bc-9000-7b9466f84233",
+  "typeId": "03dd0239-e160-494b-8728-da36edf25f16",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "care-rule",
+  "fieldValues": {
+    "policy_title": "Rule 0: a bug fix builds",
+    "policy_order": 0,
+    "rule_all_of": [
+      "signal:item.bug"
+    ],
+    "policy_explanation": "A bug is a defect against behaviour already decided: it needs no problem (owner, 2026-10-25), and its fix starts from a test that reproduces it. So it builds as normal and merges by its PR's own mode and door, not as a probe. A bug fix that asks a real question still carries it as a blocks: merge ask. Owner, 2026-11-30 (option A, after five of nine owner-merge PRs were bug fixes with green checks)."
+  },
+  "createdAt": "2026-11-30T13:48:47.041112895+00:00",
+  "updatedAt": "2026-11-30T13:48:47.041115235+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
