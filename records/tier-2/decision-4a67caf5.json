@@ -18,7 +18,7 @@
     "status": "proposed",
     "decision_kind": "policy"
   },
-  "lifecycleState": "proposed",
+  "lifecycleState": "ratified",
   "tags": [
     "suggestion",
     "topic:domain-definition",
@@ -26,6 +26,6 @@
     "topic:dreamtime"
   ],
   "createdAt": "2026-11-07T14:43:27.193232535+00:00",
-  "updatedAt": "2026-11-27T23:22:08.571168690+00:00",
+  "updatedAt": "2026-11-30T12:20:44.459926977+00:00",
   "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
 }
