@@ -1,0 +1,23 @@
+{
+  "instanceId": "942eb8f5-0074-42f3-8b1e-7a750027a800",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Agent-supported editor: cycle close 2026-11-30",
+    "run_date": "2026-11-30",
+    "chose": "WG Agent-supported editor: cycle 2026-11-29 11:30 to 2026-11-30 11:30 UTC\n1. Decisions for you: none new. Still waiting on you, unchanged: srs-web#709 (P1 bug, `needs-input`, no reply since 2026-11-04) and srs-web#626 (`needs-input`, since 2026-11-06). srs-web#787 is still open and labelled ready; the earlier question whether srs-web#840 finished it is unanswered.\n2. Decided within mandate: none; no group session held, no decision has a merged PR with reviewer assent.\n3. Done: 0 delegated merges, 0 owner-merges this cycle. No tasks closed. The last group PR merged on 2026-11-27 (srs-web#840, srs#1032).\n4. Stuck or lost: nothing changed on any group issue or PR since the last report. Needs-input: srs-web#709, #626. Blocked: srs-web#634 (by srs-rust#1721), #771, #824, #825, #826, srs#1031, semanticops.com#14. No red gates, no claims released, no open group PRs.\n5. Budget: 0 of 10 delegated merges this cycle; 0 open; room 10. Pause: ok (the 2026-11-29 report was acknowledged).\n5b. Awaiting ratification: c4acef1a (an essay exported whole: how a child container stays open to agent filing, srs-web#634), proposed 2026-11-04, 26 days old; decided on principle and relayed on the issue, no merged PR with assent, so not ratified here. Session to ratify: `clerk session --as owner --repo <srs-programme> --ratify all` (the-greenman/clerk; the TUI is `clerk --as owner`).\n6. Next: ready and unblocked: srs-web#787, srs-web#601 (umbrella), semanticops.com#57. srs-web#634 is ready but blocked by srs-rust#1721; srs-web#626 is ready but needs-input. None ready in srs-rust, srs, srs-vscode. Top 3 in the Builder's order: #787, #601, then semanticops.com#57. Open group PRs: none. Budget left: 10. **Queue running dry: 3 ready, budget 10. Needs feeding.** Sources: label srs-rust#1721, #1490, #1413 (the last two P0) ready, or the P2 unready issues (srs-web#786 to #788, #717, #718, #768; srs-rust#1660, #1527). Waits on you: the #709 and #626 answers, ratification of c4acef1a. Local priorities: none. Fed by the analyst: not needed.\n6b. Exercises: none open.\n7. What we learned: a quiet cycle again; the constraint is the empty ready queue, not the budget or the pause. I1 (measurement-result 580796cd, evidenced by this report): the window holds no group merges; the tool read 0 of 1 merged PR grounded to a problem. The useful/noisy/misleading line is yours to give in a session. I2 to I4: pending.\n",
+    "rationale": "No new escalation: the two needs-input items and the c4acef1a ratification are unchanged and already listed; nothing outside the mandate was stopped on.",
+    "figures": "merged 0 delegated + 0 owner-merge; open 0 group PRs; running; budget 0 of 10",
+    "landed_as": "pending"
+  },
+  "createdAt": "2026-11-30T11:39:48.328696348+00:00",
+  "updatedAt": "2026-11-30T11:39:48.328701068+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
