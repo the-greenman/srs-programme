@@ -1,0 +1,27 @@
+{
+  "instanceId": "afed26bc-4d41-468c-9039-35d80203b1f2",
+  "title": "Conversation 2026-12-01: what muDemocracy sells, and products as part of the evidenced ecosystem",
+  "tags": [
+    "conversation",
+    "topic:mudemocracy",
+    "topic:products"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "The owner brought a transcript of a 2026-12-01 product conversation (muDemocracy.org transcripts/'1 Dec at 13-52 mu - product .txt'): a Hackney councillor conversation showed the website offers nothing beyond 'let's have another conversation'. The owner asked for the product types and ideas to be extracted, a data structure to hold products and maintain a product page, and a new Products area in muSrs, with products linkable to the argument."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "Opened by Claude Code, 2026-12-01."
+    }
+  ],
+  "createdAt": "2026-12-01T14:46:59.788213076+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
