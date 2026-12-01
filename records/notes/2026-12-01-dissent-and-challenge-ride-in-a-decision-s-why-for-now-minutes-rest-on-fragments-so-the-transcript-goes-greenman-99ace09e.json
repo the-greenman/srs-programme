@@ -1,0 +1,39 @@
+{
+  "instanceId": "99ace09e-5beb-4586-a0f4-84fc4b7bf94f",
+  "title": "2026-12-01 — Dissent and challenge ride in a decision's why for now; minutes rest on fragments, so the transcript goes (Greenman)",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "greenman-1",
+      "label": "Greenman — 2026-12-01",
+      "content": "For now, they can be carried in the \"why\" section of a decision (but we need to add an issue to update our standard decision record type with dissent and challenge."
+    },
+    {
+      "name": "greenman-2",
+      "label": "Greenman — 2026-12-01",
+      "content": "Rules about naming people should be collected."
+    },
+    {
+      "name": "greenman-3",
+      "label": "Greenman — 2026-12-01",
+      "content": "We have a ratification process in our governance package, but will keep refining that."
+    },
+    {
+      "name": "greenman-4",
+      "label": "Greenman — 2026-12-01",
+      "content": "Our rules for minutes should also include removing the transcript - we already just base our minutes on fragments"
+    },
+    {
+      "name": "context",
+      "content": "Said after reading a comparison of muSrs's decision-recording work with the CGI Minute taking guidance note (2017, §5.3.4 Dissent; when to name individuals; destroy notes and recordings once minutes are approved), UK Corporate Governance Code Provision 8 (unresolved concerns recorded in the board minutes) and the FCA Handbook (minutes read as evidence, DEPP 6.2.9-CG). Rulings: dissent and challenge are carried in the decision's `why` until the standard decision type gains fields for them (issue to follow, answering SP-167); the naming rules are gathered into one rule; approval of minutes is the governance package's ratification process, still being refined; the rules for minutes add removing the transcript, since minutes already rest on fragments."
+    }
+  ],
+  "createdAt": "2026-12-01T16:31:55.055810264+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
