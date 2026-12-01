@@ -1,0 +1,29 @@
+{
+  "instanceId": "9e665192-fd9b-47dc-baf5-d8f659e273af",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "A done issue stays open because its PR said Refs, and the steward reopens it after the builder closes it",
+    "summary": "srs-rust#1667 (Container tags against Vocabularies, I-65) was done by srs-rust#1695, merged 2026-11-22. The PR said \"Refs\", not \"Closes\", so the issue stayed open and was still counted as ready. The builder claimed it on 2026-11-23, found its guard met, and closed it with no PR. steward-check reopened it the same day because no merged PR closed it. It then sat open, unlabelled, for eight days as a sub-issue of semanticops.com#31, until the analyst linked #1695 and closed it on 2026-12-01.",
+    "evidence": [
+      "srs-rust#1695 merged 2026-11-22T12:08:50Z (b850c303), body 'Refs #1667'",
+      "srs-rust#1667 builder run report 2026-11-23T11:14:05Z: guard tripped, no PR",
+      "srs-rust#1667 steward-check reopen-no-pr 2026-11-23T18:21:15Z",
+      "srs-rust#1667 closed by agent:tpr-analyst 2026-12-01 with the PR linked"
+    ],
+    "body": "- A claim on done work cost one builder run, and the reopen cost eight days in which the issue looked open to every count.\n- The two guards are each right on their own. A PR that does an issue's whole guard should say Closes. steward-check is right to distrust a close with no PR. Nothing joins them: the builder that finds the guard met has no step that links the PR that met it before closing.\n- Obvious remedy: when a builder's guard trips, it closes the issue with a comment that names the merged PR that met the guard, which is the form steward-check accepts."
+  },
+  "tags": [
+    "flow-stop"
+  ],
+  "createdAt": "2026-12-01T12:20:51.581012739+00:00",
+  "updatedAt": "2026-12-01T12:20:51.581026235+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-analyst",
+    "name": "Third-party-ready analyst"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
