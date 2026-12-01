@@ -10,7 +10,8 @@
     "evidence": [
       "Counts by srs find and ls, 2026-10-28",
       "Open PRs carrying decision blocks: srs-rust 2, clerk 1 (2026-10-28, after the day's cleanup)",
-      "source-documents/archaeology-2026-10-08 (unfollowed decisions, work lost in branches)"
+      "source-documents/archaeology-2026-10-08 (unfollowed decisions, work lost in branches)",
+      "2026-12-01, srs#1013: RFC-032 owner decision D5 (no sum/union range) exists only in RFC-032 prose and has no rfc-decision record, so a search of the decision records cannot find it. The union-range question was filed again as an RFC request (srs#1013) and reached the RFC drafter, which found D5 only by reading RFC-032. RFC-048 rulings 1 to 11 likewise live only in that Draft RFC's revision history."
     ],
     "body": "- Each store has its own id scheme: UUID records, ADR-nnn, rfc-decision slugs, table rows.\n- The owner's question (vignette e3069d0d): do we need a decisions server? This inventory is the baseline to measure against."
   },
@@ -18,7 +19,7 @@
     "decision-stop"
   ],
   "createdAt": "2026-10-28T19:30:15.931891366+00:00",
-  "updatedAt": "2026-10-28T19:30:15.931896082+00:00",
+  "updatedAt": "2026-12-01T18:33:26.511309689+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:claude-code",
