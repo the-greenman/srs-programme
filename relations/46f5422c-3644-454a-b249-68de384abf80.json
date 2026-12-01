@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "46f5422c-3644-454a-b249-68de384abf80",
+  "relationType": "evidences",
+  "sourceInstanceId": "8fd14c04-dfb5-460c-b84f-e35bb5ce1aa7",
+  "targetInstanceId": "668c6c31-aab4-402a-93d4-0e87042259a6",
+  "createdAt": "2026-12-01T18:33:25.571324026+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:rfc-drafter",
+    "name": "RFC drafter"
+  }
+}
