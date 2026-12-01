@@ -1,0 +1,29 @@
+{
+  "instanceId": "63184d99-d3ee-48e0-8715-1c5eb408d564",
+  "title": "Vignette 2026-12-01: muDemocracy has one persona layer and one argument, applied everywhere — it is all one system",
+  "tags": [
+    "vignette",
+    "topic:mudemocracy",
+    "topic:personas",
+    "topic:argument",
+    "topic:architecture"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "MuDemocracy should have a single persona layer that applies everywhere. \nThe same applies for the argument and the problems and claims. \n\nThis is all one system"
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in conversation with Claude Code, 2026-12-01; recorded verbatim. Rulings given alongside, by choice among options Claude Code offered: roles (clerk, participant, founder, constituent, the group) are personas, of kind role, and audiences refine a role; a problem keeps its persona field for now, its value the key of a role persona, moving to a relation later; the consolidation of argument links is designed first and ruled on before any edge moves."
+    }
+  ],
+  "createdAt": "2026-12-01T16:19:25.025124260+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
