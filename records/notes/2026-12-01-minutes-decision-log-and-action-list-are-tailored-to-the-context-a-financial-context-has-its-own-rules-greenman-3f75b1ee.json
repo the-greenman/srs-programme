@@ -1,0 +1,29 @@
+{
+  "instanceId": "3f75b1ee-5b1b-48e1-9edd-7fb75012eaf5",
+  "title": "2026-12-01 — Minutes, decision log and action list are tailored to the context; a financial context has its own rules (Greenman)",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "greenman-1",
+      "label": "Greenman — 2026-12-01",
+      "content": "We need to be able to tailor minute, decision log and and action list for different contexts."
+    },
+    {
+      "name": "greenman-2",
+      "label": "Greenman — 2026-12-01",
+      "content": "For this financial context we have some slightly different rules. We are not interested in the types of minute at the moment."
+    },
+    {
+      "name": "context",
+      "content": "Said after the first run of the minutes protocol on a different organisation: the DSGM Risk and Compliance Committee (20 November 2026), an FCA-regulated broker. The outputs were the generic ones (minute types shown, decision log and actions as prose). The owner asked for a context to shape the three outputs, with tables for the decision log and action list."
+    }
+  ],
+  "createdAt": "2026-12-01T20:40:44.988252625+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
