@@ -122,7 +122,9 @@ standing when it was made. Consensus is not unanimity: agreement reached over an
 ## Approval
 
 **14. The minutes are approved by the group's own ratification, not by the process.** Who drafts and who
-confirms are different people: the process drafts, the secretary checks, and the group (or its chair on its
-behalf) approves. Approval is a lifecycle transition made in a session, and it is the point at which the
+confirms are different people: the process drafts, the person the group makes responsible for its minutes
+checks the draft, and the group (or its chair on its behalf) approves. No particular office is required: a
+company secretary is a matter of company law (Companies Act 2006 ss. 270-271: a private company need not
+have one), and the FCA Handbook requires none. Approval is a lifecycle transition made in a session, and it is the point at which the
 transcript is removed (rule 6).
 - *Held by:* the governance package's ratification process (`ratify` in its lifecycle), still being refined.
