@@ -1,0 +1,22 @@
+{
+  "instanceId": "d6a45c1c-4379-4edd-a78a-779eaac1d6fb",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Agent-supported editor: cycle close 2026-12-01",
+    "run_date": "2026-12-01",
+    "chose": "WG Agent-supported editor: cycle 2026-11-30 11:30 to 2026-12-01 11:30 UTC\n1. Decisions for you: none new. Still waiting on you, unchanged: srs-web#709 (P1 bug, `needs-input`, no reply since 2026-11-04) and srs-web#626 (`needs-input`, since 2026-11-06). srs-web#787 is still open and labelled ready; the earlier question whether srs-web#840 finished it is unanswered.\n2. Decided within mandate: none. No group session held: the group log holds no proposed decision with a merged PR and reviewer assent. c4acef1a (srs-web#634) is now ratified, so it is off the pending list.\n3. Done: 4 PRs merged, all `gate:owner-merge` (0 delegated), each with a quorum line builder=agent:editor-builder / reviewer=agent:editor-reviewer / mandate=384a704a, verdict approve, findings none: srs-rust#1748 (reach service, #1413), srs-rust#1749 (readable outline in container order, #1490), srs#1080 (git textconv driver for readable record diffs), srs-web#844 (Open in <Editor> and editors under Go, #691).\n4. Stuck or lost: srs-rust CI `Test` is red on master itself (`core_bundle_matches_committed_sha256`, the embedded core bundle drifted from the canonical srs bundle), noted on srs-rust#1748 and #1749; fix is a bundle re-sync on master, not group scope. Open group PR: srs-rust#1752 (bare-id lookups resolve to the highest version, I-155; builder's, awaiting review, no quorum line yet). Needs-input: srs-web#709, #626. Blocked: srs-web#634 (by srs-rust#1721), #771, #824, #825, #826, srs#1031, semanticops.com#14. No claims released.\n5. Budget: 0 of 10 delegated merges this cycle; 1 open; room 9. Pause: ok.\n5b. Awaiting ratification: none.\n6. Next: ready group issues: srs-web#787, srs-web#601 (umbrella), srs#1030, srs-rust#1660 (in progress, PR srs-rust#1752). Top 3 in the Builder's order: #787, #601, srs#1030. Open group PRs: srs-rust#1752. Budget left: 9. Queue running dry: 4 ready (1 already in flight), budget 10. Needs feeding: unready P2 issues such as srs-web#786 to #788, #717, #718, #768, srs-rust#1527, #1706, #1628. Waits on you: the #709 and #626 answers. Local priorities: none. Fed by the analyst: not needed.\n6b. Exercises: none open.\n7. What we learned: the cycle was productive but outside the delegated budget: all four merges went by owner-merge, so the delegated count stays 0 while real throughput rose; budget alone understates the group's work. I1 (measurement-result 5cf14600-7952-4d11-80ba-e6127f7c37a1, evidenced by this report): 1 of 1 merged PR in the tool's window grounded to a problem (100%), with an affirmed persona and domain (100%); the tool's window starts at 11:30 today, so it does not cover the four merges above. The useful/noisy/misleading line is yours to give in a session. I2 to I4: pending.",
+    "rationale": "No escalation raised: nothing outside the mandate or budget stopped a run; the red master Test is a bundle drift outside group scope and already noted on the PRs.",
+    "figures": "Delegated merges: 0 of 10 (4 owner-merges: srs-rust#1748, #1749, srs#1080, srs-web#844). Open group PRs: 1 (srs-rust#1752). Pause: ok. I1 measurement-result 5cf14600."
+  },
+  "createdAt": "2026-12-01T11:39:29.032764861+00:00",
+  "updatedAt": "2026-12-01T11:39:29.032769805+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

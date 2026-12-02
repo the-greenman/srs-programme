@@ -1,0 +1,28 @@
+{
+  "instanceId": "902daa3c-0484-429c-b378-13c91dd30012",
+  "title": "Repositories should be built in a good structure by default (2026-11-30)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:navigation"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "Lets do option 1. I want to build repos in a good strcture by default"
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-11-30, verbatim, choosing to refile The Party Utility backstage as a working tree (option 1) over a read-only export derived from relations (option 2)."
+    }
+  ],
+  "createdAt": "2026-11-30T23:17:09.882435735+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

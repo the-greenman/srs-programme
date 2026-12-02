@@ -1,0 +1,29 @@
+{
+  "instanceId": "8fd14c04-dfb5-460c-b84f-e35bb5ce1aa7",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "An RFC request whose Draft had merged came back into the RFC queue after a stale-claims reset",
+    "summary": "srs#1014 asked for an RFC. The RFC drafter drafted RFC-060 on 2026-11-30 (srs#1078, which says Refs #1014), and the owner merged it as a Draft on 2026-12-01 at 15:48. Separately, the stale-claims job had already reset srs#1014 to Ready at 23:06 on 2026-11-30, and the issue still carried the RFC-request label (requires-spec-rfc). On 2026-12-01 the next RFC drafter run therefore found it first in clerk queue --rfcs. Step 0 (one Draft at a time) passed because the Draft PR had merged. Only a manual read of the thread stopped a second draft.",
+    "evidence": [
+      "srs#1014 run report 2026-11-30T18:48:51Z: landed_as srs#1078",
+      "srs#1014 auto-reclaim comment 2026-11-30T23:06:50Z",
+      "srs#1078 merged 2026-12-01T15:48:02Z, body 'Refs the-greenman/srs#1014'",
+      "clerk queue --rfcs, 2026-12-01: srs#1014 first queued row; label removed by agent:rfc-drafter the same day"
+    ],
+    "body": "- Cost: one drafter run read the whole thread before taking the next row. A run that trusted the queue would have numbered a second RFC for the same question.\n- Two things are missing. The drafter's brief has no step that takes the RFC-request label off an issue once its Draft exists. Stale-claims does not see that a merged PR references the issue.\n- Obvious remedy: when the Draft PR opens, the drafter removes the RFC-request label (or clerk queue --rfcs drops an issue that a merged or open rfc PR references). Either way the RFC issue then carries the work."
+  },
+  "tags": [
+    "flow-stop"
+  ],
+  "createdAt": "2026-12-01T18:33:14.634661743+00:00",
+  "updatedAt": "2026-12-01T18:33:14.634666484+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:rfc-drafter",
+    "name": "RFC drafter"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
