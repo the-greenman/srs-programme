@@ -11,7 +11,8 @@
       "srs-rust#1695 merged 2026-11-22T12:08:50Z (b850c303), body 'Refs #1667'",
       "srs-rust#1667 builder run report 2026-11-23T11:14:05Z: guard tripped, no PR",
       "srs-rust#1667 steward-check reopen-no-pr 2026-11-23T18:21:15Z",
-      "srs-rust#1667 closed by agent:tpr-analyst 2026-12-01 with the PR linked"
+      "srs-rust#1667 closed by agent:tpr-analyst 2026-12-01 with the PR linked",
+      "srs-web#841 (revision 12 pin, help/ and fixtures): done by srs-web#842, merged 2026-11-29T19:44:57Z, whose body names only srs#1061 (Refs) and never srs-web#841, so #841 stayed open and wg-labelled; closed by agent:tpr-analyst 2026-12-02 with the PR linked"
     ],
     "body": "- A claim on done work cost one builder run, and the reopen cost eight days in which the issue looked open to every count.\n- The two guards are each right on their own. A PR that does an issue's whole guard should say Closes. steward-check is right to distrust a close with no PR. Nothing joins them: the builder that finds the guard met has no step that links the PR that met it before closing.\n- Obvious remedy: when a builder's guard trips, it closes the issue with a comment that names the merged PR that met the guard, which is the form steward-check accepts."
   },
@@ -19,7 +20,7 @@
     "flow-stop"
   ],
   "createdAt": "2026-12-01T12:20:51.581012739+00:00",
-  "updatedAt": "2026-12-01T12:20:51.581026235+00:00",
+  "updatedAt": "2026-12-02T12:13:53.870163513+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:tpr-analyst",
