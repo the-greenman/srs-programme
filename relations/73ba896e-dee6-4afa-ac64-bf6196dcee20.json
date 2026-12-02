@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "73ba896e-dee6-4afa-ac64-bf6196dcee20",
+  "relationType": "supersedes",
+  "sourceInstanceId": "868bbc8a-5372-4dce-9dee-14329f5f93d3",
+  "targetInstanceId": "20c2f257-225f-4a2b-b0f2-5ae685f1a516",
+  "createdAt": "2026-12-02T14:00:04.851271571+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "notes": "20c2f257 asked the question this standing ruling answers; set aside 2026-11-30."
+}
