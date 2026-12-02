@@ -1,0 +1,29 @@
+{
+  "instanceId": "868bbc8a-5372-4dce-9dee-14329f5f93d3",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "A new data-model revision republishes the current package; earlier published versions stay frozen",
+    "decision_question": "When a data-model revision changes what a valid package looks like, what happens to the packages already published under the old shape?",
+    "context": "Published packages are what other repositories install, and the spec's gates validate them. Each data-model revision that changes package shape turns those gates red on every earlier published version. Before 2026-10-23, revision cutovers rewrote published package trees in place. The owner ruled on 2026-10-23, in a comment on srs#949: \"a new revision republishes the current package at that revision; older versions stay frozen\". That ruling was applied at revision 11 (governance 1.2.4) and revision 12 (governance 1.2.5, srs#1059), but it lived only in a comment, so a builder raised the same question again as 20c2f257, which the owner set aside on 2026-11-30 with \"lets review and define the options\". This record states the ruling so the next revision cites it.",
+    "friction": "A ruling held only in a PR comment is not found by the next builder, so the same question returns to the owner at every revision bump.",
+    "alternatives_considered": "1. Republish and freeze (recommended): at each revision publish the current package version built at that revision, and exempt earlier published versions from the current-revision checks, pinned by path and sha256. Leads to: shipped bytes stay unchanged, the installable version always conforms, and the exemption list grows by one entry per revision.\n2. Freeze only: exempt earlier versions and publish nothing new. Leads to: the smallest change, but the package people install fails the spec it ships with.\n3. Migrate in place: rewrite every published version at the new revision (the practice before 2026-10-23). Leads to: no exemptions, but shipped versions change their bytes under the same version number.\n4. Do nothing. Leads to: every revision bump stalls on a red gate until someone chooses, as at revision 12.",
+    "decision_statement": "When a data-model revision changes the shape of a published package, the current package is republished as a new version built at that revision, and every earlier published version stays byte-identical, exempted from the current-revision checks by exact path and sha256.",
+    "rationale": "Published versions are history that installers depend on, so their bytes never change under the same version number; the version people install must conform to the spec it ships with; and a gate never weakens silently, so an exemption names exact paths and hashes.",
+    "revisit_when": "When the exemption list becomes a burden to maintain, or when an installed consumer is found to need an earlier version migrated rather than frozen.",
+    "next_steps": "Ratify in a session. Revision 13 (srs#1060) is the next case that cites it. 20c2f257 stays set aside as answered by this ruling.",
+    "owner": "Peter Brownell",
+    "status": "proposed",
+    "decision_kind": "policy"
+  },
+  "lifecycleState": "proposed",
+  "createdAt": "2026-12-02T13:59:59.751266563+00:00",
+  "updatedAt": "2026-12-02T14:00:04.822451556+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
