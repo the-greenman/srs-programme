@@ -1,0 +1,27 @@
+{
+  "instanceId": "f27d9260-91e6-47ce-b4cc-16024ebee496",
+  "title": "Finding 2026-12-03: muSrs's Argument area against the structure checks",
+  "tags": [
+    "finding",
+    "topic:navigation",
+    "topic:argument"
+  ],
+  "sections": [
+    {
+      "name": "summary",
+      "label": "In short",
+      "content": "Audited muSrs root > Argument (2aa69d46) against the readable-repository checks in srs-rust site/public/structure.md, from the served clone on 2026-12-03. It holds three shapes of argument side by side, several walls, two near-copies of one case, and causal-chain records without titles."
+    },
+    {
+      "name": "detail",
+      "label": "Detail",
+      "content": "Three shapes: causal chains (diagnosis > hypothesis > mechanism > outcome > impact) under 'Arguments under test' (Decision Capacity, Conviviality, The ladder, The common question, The muscle, the theory-of-change argument 84bcb5d2); claim graphs with evidences/challenges ('The case', 'The core case', 'Why it matters', the six Spines); argument cards (ARG-DC-01, ARG-TOC-01/02) with options, option-considerations (selected/rejected), tensions and argument-tests.\n\nS4 walls (more than 15 children at one level): Problems 198, The case 161, Evidence 228, The core case 179, Stewardship 147, Quotes 45, Arguments under test 74, boundary domain e614cc21 61, ARG-DC-01 26, theory-of-change argument 42 under one parent; Decision Capacity 17 and Why it matters 18 are just over.\n\nS3 thin anchors (under 200 characters): Argument 184, Argument workings 181, Argument cards 57, Theory of change 84, five of six Spines, The core case 129, Decision grid and its cells 56-106.\n\nOne meaning, two places: 'The case' and 'The core case' share 151 claims (162 and 179 members). The Spines share 27 claims with The core case and none with the theory-of-change argument 84bcb5d2, so the theory of change exists twice in unconnected shapes.\n\nOrder: in the causal chains the precedes edges agree with the container's entry order (0 conflicts in Decision Capacity, Conviviality, Why it matters), so they duplicate the container order the structure page says to use alone.\n\nTitles: causal-chain records leave title empty: outcome 9 of 12, activity 8 of 17, mechanism 6 of 32, premise 5 of 18, condition 5 of 16, hypothesis 3 of 5, impact 2 of 4, diagnosis 1 of 3. Clients fall back to the causal_id code (DC-DIAG-01).\n\nPlacement: Stewardship (run reports, standing jobs) sits under Argument."
+    }
+  ],
+  "createdAt": "2026-12-03T12:56:44.327442984+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
