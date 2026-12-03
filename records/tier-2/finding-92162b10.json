@@ -16,7 +16,8 @@
       "2026-11-19 12:2x UTC (fourth occurrence): POST repos/the-greenman/semanticops.com/issues/31/sub_issues for srs-rust#1665, #1666 and #1667 (filed by the analyst this run) returned HTTP 422 \"Parent cannot have more than 100 sub-issues\"; #31 holds 100 (68 closed, 32 open). clerk flow --chain shows ✗ epic on all three and no other gap. Nothing has been detached and no intermediate stories exist since 2026-11-11, so every issue the analyst files or unparks now carries this gap.",
       "2026-11-20 12:3x UTC (fifth occurrence): POST repos/the-greenman/semanticops.com/issues/31/sub_issues for srs#1041, srs#1042, srs-rust#1678 and #1679 (filed by the analyst this run) returned HTTP 422 \"Parent cannot have more than 100 sub-issues\"; #31 holds 100 (69 closed, 31 open). clerk flow --chain shows ✗ epic on all four and no other gap except srs-rust#1679's real blocker (srs#1041). Still nothing detached and no intermediate stories since 2026-11-11.",
       "2026-11-24 12:2x UTC (sixth occurrence): adding srs-rust#1708 as a sub-issue of semanticops.com#31 was refused with \"Parent cannot have more than 100 sub-issues\"; srs#1051, filed the same run, carries the same gap. clerk flow --chain shows ✗ epic on both and no other gap. The owner ratified remedy 0a585d81 (finite epics with successors, reports in their own issue) in session 2026-11-24 11:27 UTC (srs-programme#614), but no successor to #31 is open yet, so new group work still says Part of #31 and cannot be linked.",
-      "2026-11-25 ~13:00 UTC (seventh occurrence): adding srs-rust#1677 as a sub-issue of semanticops.com#31 was refused with \"Parent cannot have more than 100 sub-issues and Sub issue may only have one parent\"; #31 still holds 100 (69 closed). clerk flow --chain shows ✗ epic on #1677 (its existing parent chain ends at muDemocracy.org#36). Still no successor epic open one day after the owner ratified 0a585d81."
+      "2026-11-25 ~13:00 UTC (seventh occurrence): adding srs-rust#1677 as a sub-issue of semanticops.com#31 was refused with \"Parent cannot have more than 100 sub-issues and Sub issue may only have one parent\"; #31 still holds 100 (69 closed). clerk flow --chain shows ✗ epic on #1677 (its existing parent chain ends at muDemocracy.org#36). Still no successor epic open one day after the owner ratified 0a585d81.",
+      "2026-12-03 ~11:45 UTC (eighth occurrence, a second epic): adding srs-web#845 as a sub-issue of semanticops.com#29 (Epic: SRS as an agent-supported editor) was refused with \"Parent cannot have more than 100 sub-issues\"; #29 holds 100 (58 closed). clerk flow --chain srs-web#845: ✗ epic, no other gap. No successor to #29 is open, so the cap now stops the central editor epic too, not only WG Third-party ready."
     ],
     "body": "Stage: 4. Shape the work. The group's report issue is also its epic, so every issue the group has ever taken stays a sub-issue after it closes. Obvious remedies (suggestion only): detach closed sub-issues from #31 on a schedule, or give the group intermediate stories (one per cluster) under #31 and file work under those."
   },
@@ -25,7 +26,7 @@
     "topic:flow"
   ],
   "createdAt": "2026-11-09T12:36:03.794533552+00:00",
-  "updatedAt": "2026-11-25T12:14:50.402756779+00:00",
+  "updatedAt": "2026-12-03T11:40:50.619064098+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:tpr-analyst",
