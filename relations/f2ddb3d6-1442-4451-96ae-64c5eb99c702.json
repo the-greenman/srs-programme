@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "f2ddb3d6-1442-4451-96ae-64c5eb99c702",
+  "relationType": "com.semanticops.programme/attended-by",
+  "sourceInstanceId": "79cb8f07-e8fe-4b3e-bb0d-01e2b1461f28",
+  "targetInstanceId": "599b24c6-1418-48f4-9314-710834877bfc",
+  "createdAt": "2026-12-02T14:07:00.220Z",
+  "createdBy": {
+    "kind": "human",
+    "id": "human:the-greenman",
+    "name": "Peter Brownell"
+  }
+}

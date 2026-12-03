@@ -1,0 +1,23 @@
+{
+  "instanceId": "32445c1a-01c2-4629-84a0-136409183902",
+  "title": "Conversation 2026-11-30: a live repository refiled as a working tree, and the tree as the default view",
+  "tags": [
+    "conversation",
+    "topic:navigation",
+    "topic:vscode"
+  ],
+  "sections": [
+    {
+      "name": "summary",
+      "label": "Summary",
+      "content": "Working on The Party Utility backstage (an event-planning repository rendered as a website), the owner chose to refile it as a navigable working tree rather than derive a read-only export, so that repositories are built in a good structure by default (finding ca0cb9c6). Seeing that srs-vscode lists containers flat and cannot drill down, the owner asked for a tree mode in its Navigator and ruled that it becomes the default view for repositories."
+    }
+  ],
+  "createdAt": "2026-11-30T23:17:02.585180282+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

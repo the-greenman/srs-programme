@@ -1,0 +1,60 @@
+{
+  "instanceId": "5b9ed180-9098-4ebb-ab23-754426c1172a",
+  "title": "How meaning lands in a conversation: a base in grounding and change talk",
+  "tags": [
+    "research",
+    "topic:conversation-reading",
+    "topic:communication",
+    "topic:protocol",
+    "topic:mudemocracy"
+  ],
+  "sections": [
+    {
+      "name": "claim",
+      "label": "Claim",
+      "content": "No validated instrument exists for whether a pitch or explanation landed with a listener, so a conversation-reading protocol is a synthesis. The best-evidenced base has two spines. Clark's grounding (Clark & Schaefer 1989; Clark 1996) gives the lower rungs: attention, identification, understanding, uptake, each with an evidence scale. Motivational-interviewing change-talk coding (Amrhein et al. 2003; MISC) gives the upper ones: commitment language with valence and strength, where a rising trajectory near the end predicted outcome. Frame analysis (Entman 1993; Benford & Snow 2000) and FrameWorks' cultural-models and persistence methods code what each telling does and whether it survives retelling. The method stays honest by one falsifier: do the highest rung and end-of-call commitment predict what actually followed?"
+    },
+    {
+      "name": "story",
+      "label": "The story so far",
+      "content": "On 2026-11-30 the owner asked for a protocol that reads a conversation for how meaning transferred, not for minutes (vignette ab963dd2, problem SP-204, muDemocracy.org#523). A first version (com.mudemocracy.conversation, protocols conversation-reading and argument-landing-update) was piloted by hand on the Unitarian Innovation Fund discovery call and merged (muDemocracy.org#524). The owner then asked for research into the stages of communication before fixing its shape. This thread records that research. The owner ruled (2026-12-01) that conversations are a part of muDemocracy's Communications area and approved rebuilding the reading on this base."
+    },
+    {
+      "name": "assessment",
+      "label": "Part 1: what each framework offers",
+      "content": "Grounding and the joint action ladder (Clark & Schaefer 1989, Cognitive Science 13:259-294; Clark 1996, Using Language ch. 8): attention, identification, understanding, uptake, with upward completion and an evidence scale (continued attention, relevant next contribution, acknowledgment, demonstration, display). Grounds the lower rungs; shows that orienting and asking for a case are grounding evidence, not engagement with the offer. Strong. Verified.\n\nConversation analysis: repair (Schegloff, Jefferson & Sacks 1977), formulations (Heritage & Watson 1979), alignment versus affiliation (Stivers 2008). Grounds reflect-back as a formulation and gives 'feels' a codable form as affiliation; repair is engagement, not failure. Strong; slow by hand. Citations unverified.\n\nAustin's uptake (1962): the conceptual name only.\n\nKrathwohl's affective domain (1964): written for learning objectives, weakly validated, top levels unobservable in one talk. Rejected as a base.\n\nRogers, Diffusion of Innovations (2003): the innovation-decision process is too slow for turn-by-turn use, but the five perceived attributes (relative advantage, compatibility, complexity, trialability, observability) are a good code book for objections; compatibility matches the identity framing seen in the pilot. Unverified.\n\nFrameWorks Institute Strategic Frame Analysis: expert versus cultural-models interviews map the gap; explanatory metaphors tested with survey experiments and Persistence Trials (does a model survive being passed on in conversation). Best practical fit for 'which framing lands'; mostly self-published, US public-issue samples. Verified from published methods.\n\nGanz public narrative (story of self, us, now): a register code for retellings; no measurement tradition. Unverified.\n\nMost Significant Change (Davies & Dart 2005): stories selected by a panel that records why. Grounds the cross-conversation choice of the telling that landed best, as a human judgement with reasons. Practice-level evidence.\n\nElaboration likelihood and narrative transportation (Petty & Cacioppo 1986; Green & Brock 2000): explain why case and story registers land without argument. Lab-strong, questionnaire-measured; an interpretive lens only. Unverified.\n\nMessage house and Lakoff framing: practitioner output formats; weak evidence, Lakoff disputed. Useful only as the page format for projection.\n\nMotivational-interviewing change talk (Amrhein et al. 2003, J. Consult. Clin. Psych. 71(5):862-878; MISC manual): DARN predicts commitment, commitment predicts behaviour; each utterance coded for valence (change versus sustain talk) and strength; the trajectory of commitment, especially late, predicted outcome. Grounds contributes and commits; shows the draft had no code for movement away, and that the asker's own moves prompt the uptake. Replication mixed. Verified.\n\nLexical entrainment (Brennan & Clark 1996): speakers converge on terms at any level, politeness included, so vocabulary adoption is a separate track, not a rung. Strong. Unverified citation.\n\nFrame alignment (Snow et al. 1986; Benford & Snow 2000): bridging, amplification, extension, transformation; diagnostic, prognostic and motivational tasks. Grounds co-framing. Unverified citations."
+    },
+    {
+      "name": "base",
+      "label": "Part 2: the recommended stages and ladder",
+      "content": "Stages for one conversation: (1) ground: setting, purpose, the listener's role and common ground, and the stakes (what this listener could do). (2) moves: segment the conversation, including our own elicits (open questions, invitations), since they prompt uptake. (3) responses: code each listener move on three axes: grounding rung, stance (aligns, affiliates, disaligns) and signed strength (towards or away, sustain talk and objections included, objections tagged with Rogers' attributes), and mark it prompted or unprompted. (4) retellings: register (story, case, history, principle) plus Ganz's self, us, now; framing functions (problem, cause, moral, remedy); the uptake window that followed, prompted or not, and its position. (5) their words: the listener's cultural model of the topic, and an entrainment log of key terms, who said each first and who took it up. (6) compare with the argument and the site: the expert-versus-listener gap. (7) report.\n\nAcross conversations: follow open gaps; a Most-Significant-Change selection of the telling that landed best per audience, with written reasons; proposals through the owner's gate; a persistence check at a later contact (can the listener retell it?); project into pages.\n\nThe ladder: 0 attends (Clark & Schaefer 1989); 1 clarifies, repair or a concrete question (Schegloff et al. 1977); 2 relevant next contribution, asks how it works (Clark & Schaefer's evidence scale); 3 reflects back, a formulation (Heritage & Watson 1979); 4 affiliates, shares the stance (Stivers 2008); 5 imagines, applies it to their own setting (elaboration, transportation); 6 contributes, own case, resource or reason (Clark's uptake; DARN reasons and need); 7 co-frames, bridges or extends the frame into their world (Snow et al. 1986); 8 commits, with strength (Amrhein 2003). Only rungs 0-3 are strictly ordinal; report the highest rung and the profile. Vocabulary is a parallel track; movement away is coded at any rung."
+    },
+    {
+      "name": "measures",
+      "label": "Part 3: what makes it testable",
+      "content": "Reliability: two coders on a fifth of conversations; Cohen's kappa for move boundaries, rungs and valence; below about 0.6, revise the code book before trusting rankings. Per conversation: where the first rung of 3 or more and of 6 or more fell; the highest rung; the slope of strength over the whole and the last third; change talk to sustain talk; the share of uptake that was unprompted. Per retelling: the rung and valence of the window after it, adjusted for position and prompting, ranked only within an audience. Entrainment: our terms the listener later used unprompted, and theirs we adopted. Persistence: the accuracy of the listener's retelling at a later contact. Stability: does the top telling per audience stay on top. The falsifier: if the highest rung and end-of-call commitment do not predict real follow-through (funding, a group trying the practice, a referral) over a number of conversations, the ladder is not measuring landing."
+    },
+    {
+      "name": "affairs",
+      "label": "Part 4: current affairs on the same layer",
+      "content": "Code each news item with Entman's four framing functions (problem definition, causal interpretation, moral evaluation, remedy; Entman 1993, J. Communication 43(4):51-58, verified); each lines up with claims it supports, challenges or ignores. Identify frames by clustering coded elements (Matthes & Kohring 2008) and read public talk through Gamson's packages (Gamson & Modigliani 1989; Gamson 1992, Talking Politics; unverified). Each item can be evidence for or against a claim's falsifier (Toulmin's data and rebuttal), a sample of default thinking the site must reframe, or a candidate case to test in later conversations. Benford & Snow's diagnostic, prognostic and motivational tasks show where coverage supplies the problem but not the remedy, the space a civic-practice argument usually occupies."
+    },
+    {
+      "name": "open",
+      "label": "What is open",
+      "content": "Whether one agent's coding agrees with a second coder at all. Whether the ladder's upper rungs stay ordered across audiences. How long a later contact must wait before a persistence check means something. Whether follow-through can be recorded often enough for the falsifier to bite."
+    },
+    {
+      "name": "find",
+      "label": "Finding the evidence",
+      "content": "Gathered 2026-11-30 by a Claude Code research agent with web search. Four references were checked against sources (Clark & Schaefer 1989 and Clark 1996; Amrhein et al. 2003; FrameWorks' published methods; Entman 1993); all others are from memory and marked unverified, to be checked before quoting. The pilot it revises: muDemocracy.org#523 and #524, muSrs container fe7f877a. Owner direction: srs-programme conversation c2e96ac6 (vignettes ab963dd2, 1e835594, 4617a199)."
+    }
+  ],
+  "createdAt": "2026-12-01T13:03:48.686533539+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
