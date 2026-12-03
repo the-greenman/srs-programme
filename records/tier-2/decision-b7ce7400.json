@@ -1,0 +1,33 @@
+{
+  "instanceId": "b7ce7400-616b-40de-adf9-f0f2544e2ef4",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "Escalation: is the primary package fixed at package/, or does packageRef.path move it? (C-017)",
+    "decision_question": "The spec's PackageRef says both \"local: definitions live in the repository under package/\" and \"path?: relative path to package.json; default: \\\"package/package.json\\\"\". The engine reads the primary package only from package/package.json. Which reading is the rule?",
+    "context": "Problem: the spec gives two answers to where a repository's own package lives, and the engine silently follows one of them. Why it matters: a third party who follows the spec's wording and sets packageRef.path gets a package the engine never reads, with no warning; this is the class of silent loss the Semantic records domain is about (SP-07). Options and consequences: A, fix the place at package/ and report any other path (matches every existing repository, one way per goal); B, honour any path everywhere (more for every tool and client to learn); C, do nothing (the contradiction stays). Recommendation: A. Action needed: pick A, B or C. Urgency: low to medium; it bites the first outside user who sets the field.\n\nClean-up inventory item C-017 (srs-programme source-documents/cleanup-inventory.md, Before, srs-rust engine): \"The primary package is loaded from the fixed path package/package.json where the spec is said to allow any package root.\" Verified 2026-12-03 at srs-rust master: store.rs lines 2240, 2374, 2691, 2875 read the literal package/package.json and ignore packageRef.path; spec srs-spec.md section 'The PackageRef shape' (line 2733) carries both statements. srs-rust#1207 (parked) is a narrower case of the same gap, the boundary listing. Neither reading has a recorded ruling, so the working group cannot file the fix.",
+    "friction": "The analyst raised this on 2026-12-01 and 2026-12-02; it could not be recorded on either day (finding 056b6719). A third party who sets packageRef.path, as the spec's default wording invites, gets a repository whose package the engine never reads, with no diagnostic.",
+    "alternatives_considered": "A. The primary package always lives at package/: the spec drops path from a local PackageRef (or says it must equal the default), and validate reports any other value. B. Honour packageRef.path everywhere the engine reads the primary package: loading, installing, upgrading, listing boundaries (widens srs-rust#1207). C. Do nothing: the spec keeps both statements and the engine keeps the fixed path.",
+    "key_requirements": "One way per goal (decision compass). A spec rule must be satisfiable as written. A field the engine ignores silently is the 'tools drop what they do not understand' problem (SP-07).",
+    "decision_statement": "Approve option A: a local primary package always lives at package/package.json; the spec's PackageRef says so, and validate reports a packageRef.path that names another place.",
+    "rationale": "Every first-party corpus already uses package/; A matches what exists, removes a second way to do one thing, and turns a silent ignore into a diagnostic. B adds a path the tooling and the clients must all learn, for no user asking for it.",
+    "revisit_when": "A repository needs its primary package elsewhere, for example two packages side by side in one tree.",
+    "next_steps": "Owner picks A, B or C. If A, the analyst files an srs issue (Door 3 wording revision of the PackageRef shape) and an srs-rust issue (validate reports a non-default path); srs-rust#1207 closes as not planned. If B, srs-rust#1207 is widened and unparked.",
+    "owner": "human:the-greenman",
+    "status": "proposed"
+  },
+  "lifecycleState": "proposed",
+  "tags": [
+    "boundary:package-layout"
+  ],
+  "createdAt": "2026-12-03T12:11:41.741219945+00:00",
+  "updatedAt": "2026-12-03T12:12:06.065002836+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

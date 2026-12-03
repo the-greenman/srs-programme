@@ -10,7 +10,8 @@
     "evidence": [
       "2026-12-01 analyst run (semanticops.com#31, comment 'Queue fed: filed 3'): the C-017 question (primary package path vs packageRef.path) could not be recorded under agent:tpr-steward",
       "2026-12-02 analyst run: the same refusal for a proposed decision recording the owner's 2026-11-29 approval of 'Containers and sections: one model' and its rollout (vignette 255ca3b2); C-017 was again not recorded",
-      "2026-12-02: all four analyst sources ran dry (affirmed problems, rulings, conformance on srs-rust build.726, drift table); the two unrecorded rulings are what would open the feed"
+      "2026-12-02: all four analyst sources ran dry (affirmed problems, rulings, conformance on srs-rust build.726, drift table); the two unrecorded rulings are what would open the feed",
+      "2026-12-03 analyst run, counter-evidence: the same write went through. Proposed decisions 97d244a4 (record the 2026-11-29 rollout approval, D10 and D11) and b7ce7400 (C-017) were created under agent:tpr-steward in the group container and proposed. The refusal is not constant, so the brief's two rules still collide whenever it recurs."
     ],
     "body": "- Cost: the group's ready queue is at 1 against a budget of 10, and the two questions that would open the most work (the revision-13 rollout units, srs-rust#1207 for C-017) wait in comments the owner's session does not list.\n- The brief's two rules collide: an agent writes only under its own actor, and only the Steward's proposals reach the agenda.\n- Obvious remedies, none chosen: (a) the Steward routine picks up questions the analyst posts under a marker on #31 and records them as its own escalations; (b) the analyst writes the proposal under its own actor and the agenda lists proposals from every member of the group; (c) the analyst writes an exercise in the group log, which the brief allows under its own actor, and the Steward turns it into a proposal."
   },
@@ -19,7 +20,7 @@
     "decision-stop"
   ],
   "createdAt": "2026-12-02T12:13:33.706862301+00:00",
-  "updatedAt": "2026-12-02T12:13:33.706866888+00:00",
+  "updatedAt": "2026-12-03T12:12:43.009435620+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:tpr-analyst",
