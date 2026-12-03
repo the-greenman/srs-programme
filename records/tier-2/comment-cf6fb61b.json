@@ -1,0 +1,21 @@
+{
+  "instanceId": "cf6fb61b-c08a-4505-b03d-248408cfc580",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "A candidate answer to question 2 (what does an affirmation assert?), from the owner's questions on 2026-12-03 about muSrs arguments (vignettes 888379a0 and d215054f).\n\n**Three acts share the word 'affirm'.**\n\n| Act | Asserts | Who |\n|---|---|---|\n| Provenance | \"These are my words; this is what I meant\" | The owner only (vignettes do this) |\n| Assessment | \"This is strong / weak, for these reasons\", dated | Agents and the owner; testimony, never authority |\n| Office | \"We rely on this\" or \"we stop using it\", dated and revisitable | The owner only |\n\n**The claim.** An affirmation never asserts that something is true. It asserts *this is mine* (provenance) or *we rely on it* (office). Everything about truth or strength is assessment, which agents can carry with stated reasons, and which keeps moving.\n\n**Tested on arguments.** The owner: \"arguments are always in progress... We don't get to affirm an argument, it probably is never done. But we will be able to asses how strong we feel an argument is, so that we can pick the good ones. We also want to know which ones are dead ends.\" An argument cannot be settled as true; any link can be countered at any time, and answered counters become part of it. What can be settled is a decision to rely on it (or to stop using it as a dead end until a way through is found). So the muDemocracy argument package's 'ratified' state and the chain's 'adopted' state put a finish line on the wrong thing.\n\n**Lifecycles.** They fit acts (a decision to rely: made, revisited, superseded) and work (rough, fit to show, retired), not truth. Strength belongs in dated assessments, kept as history.\n\n**What this would answer.** Q2 as above. Q3 and 9935bc3f: the offices are provenance and reliance; most of what queues for affirmation today is assessment, which is why it becomes clicking (tension 2). Q6 and ab9acc60: confidence is the accumulation of assessments; it never becomes office without the reliance act, which fits Office over Testimony (srs 16b20c56), 9d50126b and c373c2c1. Q1 is left open: whether reliance is a state on the record or an attestation pointing at it.\n\nProposed by Claude Code. Agree, disagree or amend.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "topic:affirmation"
+  ],
+  "createdAt": "2026-12-03T16:00:30.322314376+00:00",
+  "updatedAt": "2026-12-03T16:00:30.322316491+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
