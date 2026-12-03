@@ -1,0 +1,70 @@
+{
+  "session": "b83deb3f-c26d-441a-936f-2766dd4a1584",
+  "acts": [
+    {
+      "at": "2026-12-03T17:44:16.533Z",
+      "section": "Decisions since the last session",
+      "position": 1,
+      "of": 3,
+      "seen": [],
+      "updatedAt": "2026-12-03T17:32:40.481224733+00:00",
+      "kind": "ratify",
+      "id": "5bb1242d-cb29-4c47-b1e1-6581b17de814",
+      "title": "A telling refers to the argument, never copies it"
+    },
+    {
+      "at": "2026-12-03T17:44:37.152Z",
+      "section": "Decisions since the last session",
+      "position": 2,
+      "of": 3,
+      "seen": [],
+      "updatedAt": "2026-12-03T17:32:40.083472783+00:00",
+      "kind": "ratify",
+      "id": "a181f2b9-7f7a-4dd9-b643-daa07569e8ba",
+      "title": "Arguments are never finished"
+    },
+    {
+      "at": "2026-12-03T17:44:50.169Z",
+      "section": "Decisions since the last session",
+      "position": 3,
+      "of": 3,
+      "seen": [],
+      "updatedAt": "2026-12-03T17:32:40.285336036+00:00",
+      "kind": "ratify",
+      "id": "ce550b78-b4dc-4c63-a139-39ceff1ec3dc",
+      "title": "An affirmation asserts reliance, not truth"
+    },
+    {
+      "at": "2026-12-03T17:45:30.874Z",
+      "section": "Decisions for this session",
+      "position": 1,
+      "of": 2,
+      "seen": [],
+      "updatedAt": "2026-12-03T12:12:05.751838680+00:00",
+      "kind": "accept",
+      "id": "97d244a4-6133-4615-89ab-0d2156f8375b",
+      "title": "Escalation: record the owner's 2026-11-29 approval of the container rollout (D10, D11) as the ruling the design asks for"
+    },
+    {
+      "at": "2026-12-03T17:47:49.318Z",
+      "section": "Decisions for this session",
+      "position": 2,
+      "of": 2,
+      "seen": [
+        "full record"
+      ],
+      "updatedAt": "2026-12-03T12:12:06.065002836+00:00",
+      "kind": "comment",
+      "id": "b7ce7400-616b-40de-adf9-f0f2544e2ef4",
+      "title": "Escalation: is the primary package fixed at package/, or does packageRef.path move it? (C-017)"
+    }
+  ],
+  "words": [
+    {
+      "on": "b7ce7400-616b-40de-adf9-f0f2544e2ef4",
+      "title": "Escalation: is the primary package fixed at package/, or does packageRef.path move it? (C-017)",
+      "kind": "comment",
+      "text": "As presented, this is not the decision we need in the log. It's a moment in time operational choice. For the main log, we should understand what the principle is here and decide on that."
+    }
+  ]
+}
