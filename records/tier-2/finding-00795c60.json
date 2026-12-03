@@ -1,0 +1,30 @@
+{
+  "instanceId": "00795c60-4659-4c80-864d-b4326cbcbacf",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "Mapping an argument needs a stance and a main step that the argument model does not record",
+    "summary": "The first argument view (srs-web#845) mapped muSrs's Decision Capacity chain (container c91726b7) as main steps with supports and counters. It had to name three things that the data does not hold, so the view carries its own role map.",
+    "evidence": [
+      "2026-12-03: relation type definitions carry a category but no stance. evidences, com.mudemocracy.argument/challenges, measures and result-of are all category \"evidence\", so nothing in the engine says which side of a claim a neighbour is on. srs-web's src/lib/argument/argument-model.ts names the stance itself (ROLES): support = evidences (in), depends-on (out), argument/measures (in); counter = argument/challenges (in), essay/counters (in).",
+      "2026-12-03: which entries are main steps is not declared. The precedes chain in c91726b7 runs through all 17 members, the premises and conditions included. The view treats a member that another member depends-on as a support of that step, not a step of its own, which gives 11 steps: diagnosis, hypothesis, mechanism, 2 activities, project, 4 outcomes, impact.",
+      "2026-12-03: the claim register's `challenges` (namespace com.mudemocracy, muSrs's own package: 41 source->claim and 33 claim->claim edges) cannot be named by srs-web, which may name only public packages (ADR-029 point 4). So no counter on a claim appears in the argument view; only the argument package's com.mudemocracy.argument/challenges does.",
+      "2026-12-03: unplaced links on the chain's steps: derived-from 17, stewardship/authored-by 11, products/delivers 1, argument/produces 1 (to a record outside the container). The view lists them as 'Links this view does not place'."
+    ],
+    "body": "Evidence for exercise 451a23ba (practise the argument and method models side by side; do not converge yet). Possible remedies, as suggestions only: (a) give a relation type definition an optional stance (supports | opposes) beside its category; (b) declare main steps explicitly, for example by outline depth or a section container per step, instead of deriving them from depends-on; (c) publish the claim register's relations, or move `challenges` into the public argument package. Any of these lets the role map leave the client (capability-layering)."
+  },
+  "tags": [
+    "topic:argument-view",
+    "topic:argument-structure",
+    "suggested"
+  ],
+  "createdAt": "2026-12-03T11:57:52.199181506+00:00",
+  "updatedAt": "2026-12-03T11:57:52.199183276+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

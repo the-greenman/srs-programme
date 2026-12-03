@@ -1,0 +1,28 @@
+{
+  "instanceId": "b90dde68-b837-415d-b6e6-cc822d81f353",
+  "title": "Arguments as a nested structure: drill into an argument and build it from sections (2026-12-03)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:argument-structure",
+    "topic:zoom"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "We need to look at how we mangage arguments as a nested structure in srs, ideally I should be able to drill into an argument and build it from sections. This may need a new argument package or we may need to extend the existing one."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in conversation with Claude Code, 2026-12-03; recorded verbatim. In the same conversation the owner chose no new package for the first prototype, recording strain as evidence for exercise 451a23ba."
+    }
+  ],
+  "createdAt": "2026-12-03T11:38:28.364531657+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
