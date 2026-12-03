@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "02e7749b-35df-421b-9ed2-dfd0130c61fb",
+  "relationType": "evidences",
+  "sourceInstanceId": "5644b7a5-a33f-465e-9e19-076274f2dca0",
+  "targetInstanceId": "31022779-88da-4048-9aec-7d1ea8592d28",
+  "createdAt": "2026-12-03T11:39:28.625039263+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  }
+}
