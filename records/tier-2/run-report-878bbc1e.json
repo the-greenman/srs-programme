@@ -1,0 +1,23 @@
+{
+  "instanceId": "878bbc1e-83b5-4cac-ae58-c9ffaf1d42b5",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Third-party ready: cycle close 2026-12-03",
+    "run_date": "2026-12-03",
+    "chose": "WG Third-party ready: cycle 2026-12-02 11:30 to 2026-12-03 11:30 UTC\nPause state: running.\n\n1. Decisions for you: none new. Still waiting on you: srs#1082 (RFC-001 Revision 14, Door 3, `gate:owner-merge`; its `pr-classification` check is red) and srs#1086 (RFC-061, declared unique keys, Draft, `gate:owner-merge`, no group quorum comment yet).\n\n2. Decided within mandate: none. No builder decision record was ready, so no group session was held.\n\n3. Done: 0 group PRs merged this cycle. (srs#1089, usage docs for repo guidance, merged 09:06 UTC but carries no `wg:third-party-ready` label, so it is not counted.)\n\n4. Stuck or lost: nothing merged for 24 hours while 6 group PRs sit open.\n- srs#1088 and srs#1087 (research explorations): `gate:auto-merge`, `validate-all` and `check-release-drift` green, but auto-merge is not armed and the branches are behind master (no new commit since 2026-12-02 morning). A `pr-classification` run is also red on each.\n- srs#1086: see section 1.\n- srs#1082: see section 1.\n- srs#1079 (usage docs for record update fieldValuesMode): red on `pr-classification`, no new commit for 2 days.\n- srs-vscode#174 (record update merge mode): no new commit for 2 days; rejected earlier, red on `check-payload-schema-drift`.\nNeeds-input: srs-rust#1164, #731, #728. Pattern: a red `pr-classification` or a \"behind\" state has no route back to the builder, so the queue has stopped.\n\n5. Budget: 0 of 10 delegated merges this cycle; 6 open (group-state counts 4, excluding owner-merge). Pause state: running.\n5b. Awaiting ratification: 7ee9eaf7 (huge unknown integers in a registry are refused, not rounded; proposed 2026-11-27, 6 days; srs-rust#1716 merged without a recorded reviewer assent). Session to ratify: `clerk session --as owner --repo <srs-programme> --ratify all` (the-greenman/clerk; the TUI is `clerk --as owner`).\n\n6. Next: ready + `wg:third-party-ready` issues: srs 1 (#1012, explore uniqueness beyond the instance id), srs-rust 1 (#1510, also labelled `blocked`), srs-vscode 0, srs-web 0. **Queue running dry: 2 ready (1 blocked), budget 10. Needs feeding**: the divergence diff, the spec-to-implementation drift list, open exercises. Group PRs in flight: 6. What waits on you: srs#1082 (merge), srs#1086 when reviewed, ratifying 7ee9eaf7. Fed by the analyst: last Queue fed comment 2026-12-02 (filed 0).\n6b. Exercises: none open in the group log.\n\n7. What we learned: I1 for this window: 0 merged PRs, 0/0 grounded (n/a); the useful/noisy/misleading line is yours to give in a session. `measure` ran dry (not written); this run started 11:34, after the close, so its window is empty. I2 to I4: pending. A first zero-merge cycle after steady days: the stall is in the merge step (auto-merge not armed, branches behind), not in building.\n",
+    "rationale": "No escalations raised: the open items are owner merges or a merge-step stall inside the mandate.",
+    "figures": "merged 0 delegated + 0 owner-merge this cycle; open 6 group PRs; budget 0 of 10; ready 2 (1 blocked)",
+    "landed_as": "PENDING"
+  },
+  "createdAt": "2026-12-03T11:35:47.352191809+00:00",
+  "updatedAt": "2026-12-03T11:35:47.352197806+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
