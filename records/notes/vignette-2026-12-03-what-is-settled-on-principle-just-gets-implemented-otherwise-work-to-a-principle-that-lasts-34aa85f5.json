@@ -1,0 +1,27 @@
+{
+  "instanceId": "34aa85f5-d694-489f-a688-c442c28fec89",
+  "title": "Vignette 2026-12-03: what is settled on principle just gets implemented; otherwise work to a principle that lasts",
+  "tags": [
+    "vignette",
+    "topic:decisions",
+    "topic:decision-log"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "Remember that decisions should not be single moment in time choices. If a decision is already settled on principle, then it just gets to be implemented. Otherwise we should generally be working with a principle that lasts."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in a Claude Code session, 2026-12-03; recorded verbatim (typo 'decisisons' corrected). Said on being told that proposed decisions 4dad65bd, 97d244a4, f0c64ba4 and 3a43fd0f were waiting for a session. It restates vignette 11619e36 (2026-11-30) and adds the consequence: a question a ratified principle already answers is implementation work, not a new decision. The opening clause ('if the decisions are now available in a session I will review them') is a request and is omitted."
+    }
+  ],
+  "createdAt": "2026-12-03T18:12:14.313723352+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

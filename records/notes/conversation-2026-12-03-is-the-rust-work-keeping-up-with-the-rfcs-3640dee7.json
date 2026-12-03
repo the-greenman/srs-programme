@@ -1,0 +1,22 @@
+{
+  "instanceId": "3640dee7-c144-4b55-bf3c-26aa52b197d5",
+  "title": "Conversation 2026-12-03: is the Rust work keeping up with the RFCs",
+  "tags": [
+    "conversation",
+    "topic:decisions",
+    "topic:implementation-queue"
+  ],
+  "sections": [
+    {
+      "name": "summary",
+      "label": "Summary",
+      "content": "The owner asked whether srs-rust implementation is keeping up with RFC activity, and what blocks it. Review found Rust keeping pace (465 commits and 109 issues closed since 2026-11-01); the holds were draft RFCs, owner rulings not carried to issues, one PR to rebase (srs-rust#1752) and stale bookkeeping. Proposed decision 4dad65bd was found stranded on an unmerged srs-programme branch. On being told decisions waited for a session, the owner restated what a decision is."
+    }
+  ],
+  "createdAt": "2026-12-03T18:12:02.140613239+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
