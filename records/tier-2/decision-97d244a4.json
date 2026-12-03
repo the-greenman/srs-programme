@@ -1,0 +1,33 @@
+{
+  "instanceId": "97d244a4-6133-4615-89ab-0d2156f8375b",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "Escalation: record the owner's 2026-11-29 approval of the container rollout (D10, D11) as the ruling the design asks for",
+    "decision_question": "Should the owner's approval of 'Containers and sections: one model' (version 7), D10 (the RFCs stay proposed until the flip) and D11 (the rollout units and rules), be recorded as one decision, so that the revision-13 rollout units can be taken as work?",
+    "context": "Problem: you approved the container and section redesign, and its rollout, on 2026-11-29, but no decision record holds that approval, so under decision 0b1c25b1 the working group may not take any rollout unit as work. Why it matters: the rollout (revision 13) is the largest body of work before the first outside user depends on SRS, and the group's ready queue is at 2 against a budget of 10. Options and consequences: A, record the approval now (the rollout proceeds one unit at a time, nothing takes effect before the flip); B, wait for each RFC's acceptance at the flip (no rollout work until then, though the flip needs the units done first); C, do nothing. Recommendation: A. Action needed: pick A, B or C. Urgency: high for the queue; nothing breaks while it waits.\n\nOn 2026-11-29 the owner approved the design decision by decision. Vignette 255ca3b2 records the answers: \"D10 and D11, the rollout: approve.\" The approved text (source-documents/containers-and-sections-design-v7-approved.md, part I) says: \"One recorded owner ruling says the three are approved in substance and wait for the flip.\" Its unit 2 is done only when \"The owner ruling is recorded.\" No decision record holds this approval: none in srs (rfc-decision-*) or srs-programme quotes it. srs#1060 (the ledger), srs#1066 and the drafts RFC-058 and RFC-059 all rest on it. Under decision 0b1c25b1 a design note or a 'ratified' line in a document is not a ruling until it is recorded, so the working group cannot take any rollout unit as work.",
+    "friction": "The analyst's sources ran dry on 2026-12-02 and 2026-12-03 with 2 issues ready against a budget of 10. The rollout units (the comparison in CI, staged schemas, the six engine rows, consumers prepared) are the largest body of work waiting, and each needs this record before it can be filed.",
+    "alternatives_considered": "A. Record the approval as one decision, quoting the owner's words and the approved text, under the ledger's rules: one unit at a time, nothing in revision 13 takes effect before the flip, the RFCs stay proposed until the flip, agents open PRs and do not merge them. B. Record nothing, and let each RFC's acceptance at the flip be the ruling: the group gets no rollout work until the flip, which itself needs the units done first. C. Do nothing.",
+    "key_requirements": "A ruling is a recorded decision (0b1c25b1). The design's own text asks for one recorded owner ruling (part I). Nothing in revision 13 takes effect before unit 7 (part J5 rule 2).",
+    "decision_statement": "Approve option A: the owner's 2026-11-29 approval of 'Containers and sections: one model' (version 7, parts L and M), with D10 and D11, is recorded as the ruling that the three RFCs are approved in substance and wait for the flip, and that the rollout units of part J4 proceed one at a time under the rules of part J5 and the ledger srs#1060.",
+    "rationale": "It records a ruling the owner has already given, in the form the approved text itself asks for, and so turns the design into work the group may take, without changing anything that takes effect before the flip.",
+    "revisit_when": "The design is revised past version 7, or a unit is added to J4 (an owner decision under ledger rule 3).",
+    "next_steps": "Owner picks A, B or C. If A, the analyst files the next unit not yet started (unit 1, the comparison, shared with srs#1062) as work under srs#1066.",
+    "owner": "human:the-greenman",
+    "status": "proposed"
+  },
+  "lifecycleState": "proposed",
+  "tags": [
+    "boundary:container-rollout"
+  ],
+  "createdAt": "2026-12-03T12:11:21.202084939+00:00",
+  "updatedAt": "2026-12-03T12:12:05.751838680+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
