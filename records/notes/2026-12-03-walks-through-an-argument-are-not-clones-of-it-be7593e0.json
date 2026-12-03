@@ -1,0 +1,23 @@
+{
+  "instanceId": "be7593e0-f2db-464f-b310-49417365ef12",
+  "title": "2026-12-03 · Walks through an argument are not clones of it",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "content": "ah. \nThis is a good layer rule. \n\nIf an  argument is a tree, I may end up walking different branches. These are not clones of the argument, they are different walks"
+    },
+    {
+      "name": "context",
+      "content": "Said on the revised muSrs proposal 'One form for every argument' (muDemocracy 6a7a50e7): an argument holds its claims as a graph; reading order belongs to separate narratives that refer to the claims, and one argument may have several (vignette 9109dddb)."
+    }
+  ],
+  "createdAt": "2026-12-03T16:27:37.638452118+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
