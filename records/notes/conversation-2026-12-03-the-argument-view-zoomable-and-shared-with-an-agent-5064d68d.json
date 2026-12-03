@@ -1,0 +1,24 @@
+{
+  "instanceId": "5064d68d-40ca-4ab4-8852-8bb218e22a8d",
+  "title": "Conversation 2026-12-03: The argument view, zoomable and shared with an agent",
+  "tags": [
+    "conversation",
+    "topic:argument-view",
+    "topic:zoom",
+    "topic:argument-structure",
+    "topic:human-ai-collaboration"
+  ],
+  "sections": [
+    {
+      "name": "summary",
+      "label": "Summary",
+      "content": "The owner returned to the argument view with an Inkscape sketch (srs-lab/temp/argument-view.svg): a chain of main statements, supports on the left and counters on the right, and a zoomed frame showing one step's internals as a flowchart. They asked for a lab prototype on srs-web's browser MCP that works on large touch screens in either orientation, shares the owner's selection with a relay agent, updates live, and zooms from the chain of steps into one step. The agent does the editing; the owner affirms and comments. They raised how arguments nest in SRS: drill into an argument and build it from sections. Choices made in the conversation: the Decision Capacity chain first, a built-in view in srs-web on a lab branch, and no new package yet (strain is recorded as evidence for exercise 451a23ba)."
+    }
+  ],
+  "createdAt": "2026-12-03T11:38:11.100571783+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

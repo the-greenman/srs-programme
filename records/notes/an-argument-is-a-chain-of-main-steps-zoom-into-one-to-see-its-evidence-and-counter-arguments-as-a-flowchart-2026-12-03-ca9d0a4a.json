@@ -1,0 +1,28 @@
+{
+  "instanceId": "ca9d0a4a-da76-43ee-89bc-746d96e2569b",
+  "title": "An argument is a chain of main steps; zoom into one to see its evidence and counter-arguments as a flowchart (2026-12-03)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:argument-view",
+    "topic:zoom"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "The argument should update live. \n\nThe argument should be zoomable. I should be able to lay out the chain of main steps and then zoom into one of them to be able to see the internal elements of supporting evidence, counter aguments etc as a kind of flow chart."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in conversation with Claude Code, 2026-12-03, with the sketch srs-lab/temp/argument-view.svg; recorded verbatim."
+    }
+  ],
+  "createdAt": "2026-12-03T11:38:28.197523528+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

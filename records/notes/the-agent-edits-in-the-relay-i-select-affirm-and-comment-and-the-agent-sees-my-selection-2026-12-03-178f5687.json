@@ -1,0 +1,29 @@
+{
+  "instanceId": "178f5687-5756-47f6-b83e-cc28f04c299a",
+  "title": "The agent edits in the relay; I select, affirm and comment, and the agent sees my selection (2026-12-03)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:argument-view",
+    "topic:human-ai-collaboration",
+    "topic:affirmation"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "I should be able to select and highlight elements and an agent can see my selection and work with me. Most actual editing will be by the agent in the relay, but I should be able to handle a level of affirmation and commenting via this interface."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in conversation with Claude Code, 2026-12-03, asking for an argument view prototype; recorded verbatim."
+    }
+  ],
+  "createdAt": "2026-12-03T11:38:28.022753561+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
