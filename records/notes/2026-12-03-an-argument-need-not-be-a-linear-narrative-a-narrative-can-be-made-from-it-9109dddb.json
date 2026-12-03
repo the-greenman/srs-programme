@@ -1,0 +1,23 @@
+{
+  "instanceId": "9109dddb-591c-4785-92a0-e2c27873fa19",
+  "title": "2026-12-03 · An argument need not be a linear narrative; a narrative can be made from it",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "content": "so, we use precedes as an order for creating a single rendered document from a spine. It's used like that to render the srs spec. \n\nBut an argument may not actually need to be a single linear narrative. \nWe can create a narrative from it"
+    },
+    {
+      "name": "context",
+      "content": "Said on reading the proposed muSrs decision 'One form for every argument' (muDemocracy 6a7a50e7), which made an argument's top-level entries an ordered line of main steps and proposed superseding the draft rule 'Reading order is one line'."
+    }
+  ],
+  "createdAt": "2026-12-03T16:24:43.684058788+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
