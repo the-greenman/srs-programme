@@ -1,0 +1,29 @@
+{
+  "instanceId": "5bb1242d-cb29-4c47-b1e1-6581b17de814",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "A telling refers to the argument, never copies it",
+    "decision_question": "How does a story told about an argument relate to the argument itself?",
+    "context": "The owner, 2026-12-03: \"In my head I separate the argument tree from the narrative. The full argument, with all its detail exists as a tree it can branch and merge... I will then attempt to tell a story... Sometimes I may make a statement that is actually a whole cluster of smaller steps. I may miss out entire branches... When I create a different telling, I might discover that there are some different elements to the argument that I missed last time. These should all become part of the same original argument graph... I dont really want to end up with copies of the argument everywhere\"; and \"These are not clones of the argument, they are different walks.\" The srs charter's layer rules already say an upper layer consumes a lower one and never clones it, and expression never alters meaning.",
+    "friction": "muSrs has arguments told several ways (The case and The core case share 151 claims; chains, essays, website pages) and each telling has tended to become its own copy, so claims multiply and drift apart.",
+    "alternatives_considered": "1. Refer, never copy (recommended): a telling is its own words plus references to the argument's claims, at whatever level suits the story; anything new found while telling becomes a claim in the argument first. Leads to: one argument underneath every story; tellings can skip branches freely.\n2. Each telling owns its claims: a story is a self-contained argument. Leads to: copies everywhere, which is what the owner rejects.\n3. One canonical telling: the argument has a single fixed reading order. Leads to: no copies, but no different walks for different listeners.\n4. Do nothing. Leads to: The case and The core case pattern repeats.",
+    "decision_statement": "A telling refers to an argument's claims in its own words and order, and never holds a claim of its own.",
+    "rationale": "The owner holds the argument and the story apart, and wants many stories over one argument without copies. Making every telling a set of references, with only its connecting words its own, keeps the argument single, lets each telling skip and reorder freely, and sends anything a telling discovers back into the argument where every other telling can use it. It is the charter's consume-don't-clone rule applied to arguments.",
+    "revisit_when": "If a telling needs to say something that cannot sensibly become a claim in the argument, so that its own words start carrying assertions.",
+    "next_steps": "How arguments and tellings are arranged in muSrs (homes, nesting, telling containers) is set out in muSrs 'The argument system'; the Decision Capacity prototype is its first case.",
+    "owner": "Peter Brownell",
+    "status": "proposed",
+    "decision_kind": "design"
+  },
+  "lifecycleState": "proposed",
+  "createdAt": "2026-12-03T17:32:40.481222512+00:00",
+  "updatedAt": "2026-12-03T17:32:40.481224733+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

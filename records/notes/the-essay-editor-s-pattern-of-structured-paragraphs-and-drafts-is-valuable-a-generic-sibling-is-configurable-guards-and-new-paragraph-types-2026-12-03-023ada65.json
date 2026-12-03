@@ -1,0 +1,29 @@
+{
+  "instanceId": "023ada65-d5aa-43cb-a139-bbc2db6f19f5",
+  "title": "The essay editor's pattern of structured paragraphs and drafts is valuable; a generic sibling is configurable guards and new paragraph types (2026-12-03)",
+  "tags": [
+    "narrative",
+    "vignette",
+    "topic:essay-editor",
+    "topic:document-kinds",
+    "topic:training"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "I want to be able to build a generic srs-web editor that is a DRY sibling to the essay editor. It could be a dedicated training editor if that matters, but Ideally its a generic editor that builds on what we have from the essay editor (and can enhance the essay editor with common components). \n\nThe essay editor pattern of structured paragraphs and drafts is valuable. This is probably really making the guards configurable, and allowing new types of pragraphs. Altthough time calculations are probably something a bit new as a concept if they are in. \n\nThis should ideally also expand to the longer training sessions we have mapped out in the repo, not just the scripts."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner, in conversation with Claude Code, 2026-12-03, introducing a claude.ai brief on video scripts in muSrs; recorded verbatim (the build request is carried by the issues, the meaning by this note)."
+    }
+  ],
+  "createdAt": "2026-12-03T17:18:00.752355360+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

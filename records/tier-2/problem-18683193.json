@@ -1,0 +1,29 @@
+{
+  "instanceId": "18683193-e92e-40d5-9133-2986cd78bba9",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-205",
+    "title": "Structured writing that isn't an essay has no editor",
+    "statement": "The essay editor's way of working (an outline of paragraphs, drafts to park and swap them, a bin, comments, copies to try another version) is what I need for other kinds of writing too: a video script whose beats carry what is said, what is shown, what goes in the guide and how long each takes, and a training session built from timed modules. Today the editor only knows the essay's paragraph and image types, its rule against agent edits is fixed in code, and it cannot add up time. So scripts are forced into essays with timings typed into titles, and the other channels live outside the repository.",
+    "kind": "condition",
+    "source_ref": [
+      "Owner, 2026-12-03: vignette 023ada65 (srs-programme, conversation 16b3542a)"
+    ]
+  },
+  "tags": [
+    "suggested",
+    "topic:essay-editor",
+    "topic:document-kinds",
+    "topic:training"
+  ],
+  "createdAt": "2026-12-03T17:18:45.213847104+00:00",
+  "updatedAt": "2026-12-03T17:18:45.213848571+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

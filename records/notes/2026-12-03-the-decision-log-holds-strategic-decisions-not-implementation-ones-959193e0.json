@@ -1,0 +1,23 @@
+{
+  "instanceId": "959193e0-5ebf-4496-9bec-c9942541ffe5",
+  "title": "2026-12-03 · The decision log holds strategic decisions, not implementation ones",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "content": "ok. Lets also make sure we are using decisions right. \nWhat are the actual decisions that re relevant? \nWe don't need implementation specific decisions in the log, we want the relevant strategic decisions"
+    },
+    {
+      "name": "context",
+      "content": "Said when Claude Code offered to draft a glossary and a layout for the muSrs argument system as two more proposed decisions beside 'One argument graph, nested homes, many tellings' (muDemocracy 6a7a50e7)."
+    }
+  ],
+  "createdAt": "2026-12-03T17:27:04.719150661+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

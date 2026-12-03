@@ -1,0 +1,29 @@
+{
+  "instanceId": "a181f2b9-7f7a-4dd9-b643-daa07569e8ba",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "Arguments are never finished",
+    "decision_question": "Can an argument be settled, or is it always open?",
+    "context": "Our arguments (in muSrs, and the reasoning behind SemanticOps decisions) are built up and tested over time by people and agents. muDemocracy's argument package gives an argument a lifecycle that ends in 'ratified', and a chain one that ends in 'adopted'. The owner, 2026-12-03: \"arguments are always in progress, always being refined. We don't get to affirm an argument, it probably is never done. But we will be able to asses how strong we feel an argument is, so that we can pick the good ones. We also want to know which ones are dead ends\"; and \"Can an argument be settled? Is an argument just a hypothesis that can be countered at any time?\"",
+    "friction": "A finish line on an argument invites a ratification nobody can honestly give, and once given, it discourages the counters and refinements an argument needs. Without a stated premise each package and agent picks its own answer, as the 'ratified' and 'adopted' states already show.",
+    "alternatives_considered": "1. Never finished (recommended): an argument stays open; it is refined, its strength is assessed over time, and it can be marked a dead end until a way through is found. Leads to: no 'ratified' state on arguments; strength and dead ends need somewhere to be recorded.\n2. Ratified once tested: an argument is affirmed when its tests pass. Leads to: a finish line, and a pull to stop testing once it is reached; with no test results recorded yet, nothing could be ratified.\n3. Do nothing. Leads to: packages keep their own lifecycles, and 'ratified' means different things in different places.",
+    "decision_statement": "We hold every argument as open: it is refined, assessed and retold, and never ratified.",
+    "rationale": "Any link in an argument can be countered at any time, and answered counters become part of it, so an argument grows rather than finishes. What we need from it is a judgement of how strong it is and whether it is blocked, both of which change, not a verdict.",
+    "revisit_when": "If we find we need to treat some argument as settled in order to act, and a decision to rely on it is not enough to do so.",
+    "next_steps": "Successor lifecycles for muDemocracy's argument and chain types, and a strength and dead-end record, follow from this; tracked with the argument-system work in muSrs ('The argument system').",
+    "owner": "Peter Brownell",
+    "status": "proposed",
+    "decision_kind": "premise"
+  },
+  "lifecycleState": "proposed",
+  "createdAt": "2026-12-03T17:32:40.083469191+00:00",
+  "updatedAt": "2026-12-03T17:32:40.083472783+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
