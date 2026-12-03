@@ -1,0 +1,28 @@
+{
+  "instanceId": "54d9deb7-c537-4861-8ddb-09da53a01a49",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-206",
+    "title": "An argument has no single form to build on",
+    "statement": "I hold my argument as one graph of claims under many tellings, never finished, judged by strength and set aside at dead ends. But the records that carry it were built up piecemeal: muSrs holds arguments in three forms (causal chains, claim graphs and cards), one argument has two homes, two relations mean 'argues against', the argument lifecycle ends in 'ratified', and there is nowhere to record strength or a dead end. So every tool, check and agent that works on my argument reads it its own way, and nothing can be built on it reliably.",
+    "kind": "condition",
+    "source_ref": [
+      "Owner, 2026-12-03: vignettes 'Arguments are never done', 'One argument graph underneath, many tellings over it' and 'The argument system was built piecemeal' (srs-programme, conversation 2026-12-03 · Argument view)",
+      "muSrs: Argument > The argument system > 'Where the system contradicts itself today' (da05a7a0)"
+    ]
+  },
+  "tags": [
+    "suggested",
+    "argument-foundation"
+  ],
+  "createdAt": "2026-12-03T18:04:01.821966373+00:00",
+  "updatedAt": "2026-12-03T18:04:01.821968884+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
