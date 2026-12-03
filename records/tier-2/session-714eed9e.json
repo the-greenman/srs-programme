@@ -1,0 +1,29 @@
+{
+  "instanceId": "714eed9e-0fcc-4250-a868-6e7164a44e49",
+  "typeId": "6f46d6ff-dd8b-4a7e-b957-d6be32bfa7d9",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "session",
+  "fieldValues": {
+    "title": "Session 2026-12-03 17:22 UTC: SemanticOps",
+    "held_at": "2026-12-03T17:22:00Z",
+    "convened": "ad-hoc",
+    "session_status": "ended",
+    "summary": "Session 2026-12-03 17:22 UTC: SemanticOps\nAttendees: Owner\n- Ratified: A new data-model revision republishes the current package; earlier published versions stay frozen [868bbc8a]\n- Received: WG Agent-supported editor report 2026-12-03\n- Received: WG Third-party ready report 2026-12-03\nActs in the order taken (UTC):\n- 17:24:23Z ratify: A new data-model revision republishes the current package; earlier published versions stay frozen [868bbc8a] (Decisions since the last session 1 of 1, record updated 2026-12-02T14:00:04.822451556+00:00)\n- 17:24:30Z receive: WG Agent-supported editor report 2026-12-03 [c74500ba] (Reports 1 of 2)\n- 17:24:33Z receive: WG Third-party ready report 2026-12-03 [878bbc1e] (Reports 2 of 2)"
+  },
+  "createdAt": "2026-12-03T17:25:50.374216431+00:00",
+  "updatedAt": "2026-12-03T17:25:50.374221743+00:00",
+  "createdBy": {
+    "kind": "human",
+    "id": "human:the-greenman",
+    "name": "Peter Brownell"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json",
+  "sourceRefs": [
+    {
+      "sourceType": "repository-document",
+      "sourceId": "58da7731-02f2-4a31-a50b-10a054a2b892",
+      "sourceRole": "attaches"
+    }
+  ]
+}
