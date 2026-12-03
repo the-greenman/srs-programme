@@ -1,0 +1,23 @@
+{
+  "instanceId": "16b3542a-5397-4c33-8ff7-8208338f6270",
+  "title": "2026-12-03 · A generic document editor from the essay editor",
+  "tags": [
+    "conversation",
+    "topic:essay-editor",
+    "topic:document-kinds",
+    "topic:training"
+  ],
+  "sections": [
+    {
+      "name": "summary",
+      "label": "Summary",
+      "content": "The owner brought a claude.ai brief on video scripts in muSrs and asked for a generic srs-web editor that is a DRY sibling of the essay editor rather than a dedicated training editor: keep the essay pattern of structured paragraphs and drafts, make the guards configurable, allow new paragraph types, add time calculations, and stretch to the longer training sessions. Plan chosen: document kinds declared by a package's tagged Composition (the site editor's ADR-029 pattern), agent policy per kind in package data, a new training script-beat type, scripts first and sessions second. Echoes vignette 262e24c0 (2026-11-06): refining a domain is the essay process with a blueprint instead of a paragraph."
+    }
+  ],
+  "createdAt": "2026-12-03T17:18:00.590594826+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

@@ -1,0 +1,29 @@
+{
+  "instanceId": "ce550b78-b4dc-4c63-a139-39ceff1ec3dc",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "An affirmation asserts reliance, not truth",
+    "decision_question": "What does an affirmation assert?",
+    "context": "Exercise 'How do affirmations work?' asks, as its question 2, what an affirmation asserts. Ruled already: Office over Testimony (srs) says testimony becomes office only through a verification act; confidence never gates work; nothing affirms on the owner's behalf. The owner, 2026-12-03: \"What does affirmation mean? What can AI do and what does a human need to do?\" A suggestion on the exercise (2026-12-03) separated three acts sharing the word: provenance ('these are my words'), assessment ('this is strong or weak, for these reasons') and office ('we rely on this', or 'we stop using it').",
+    "friction": "Because 'affirm' is used for all three acts, the owner is asked to affirm what is really assessment, at a volume that turns judgement into clicking ('Affirming everything just becomes a chore... and then I just click recommended'), while the acts that are truly his are not marked out.",
+    "alternatives_considered": "1. Reliance (recommended): an affirmation is a person's dated decision to rely on something, or to stop relying on it; truth and strength are assessment, which agents may record with reasons. Leads to: far fewer affirmations, each one an act the owner can make in context; assessment can be delegated.\n2. Truth: an affirmation says the record is true. Leads to: the owner vouching for claims that stay open to counter, and an endless queue.\n3. Ownership only: an affirmation says 'these are my words'. Leads to: provenance is covered (vignettes already do it), but nothing records what we act on.\n4. Do nothing. Leads to: the exercise's tensions stay open and affirmation keeps meaning several things.",
+    "decision_statement": "An affirmation is a person's dated decision to rely on something, or to stop relying on it, and never a statement that it is true.",
+    "rationale": "What only a person can do is commit us to act on something; judging how strong it is can be done, with reasons, by anyone, agents included. Keeping affirmation to reliance makes it rare and meaningful, fits Office over Testimony, and leaves the open questions about where and how affirming happens to be answered for a much smaller set of acts.",
+    "revisit_when": "If the owner finds himself needing to mark something as true, rather than relied on, and no assessment record carries what he means.",
+    "next_steps": "Answers question 2 of the exercise 'How do affirmations work?'; its other questions (standing or copy, who may affirm, where) are narrowed by it but not settled.",
+    "owner": "Peter Brownell",
+    "status": "proposed",
+    "decision_kind": "design"
+  },
+  "lifecycleState": "proposed",
+  "createdAt": "2026-12-03T17:32:40.285333575+00:00",
+  "updatedAt": "2026-12-03T17:32:40.285336036+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
