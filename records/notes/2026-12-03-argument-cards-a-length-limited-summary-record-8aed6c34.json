@@ -1,0 +1,23 @@
+{
+  "instanceId": "8aed6c34-2976-4e8e-9ebb-e73703cca230",
+  "title": "2026-12-03 · Argument cards: a length-limited summary record",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "content": "Maybe this is a suggestion that we need to have a summary record with a length limit"
+    },
+    {
+      "name": "context",
+      "content": "Said while reading the Decision Capacity chain in the argument view (srs-web#845). The cards showed codes (causal_id, e.g. DC-DIAG-01) because the records' title is empty; showing the statement's first sentence instead was cut off and unreadable, and the owner asked to pop the full text up in a window."
+    }
+  ],
+  "createdAt": "2026-12-03T12:20:53.951454126+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

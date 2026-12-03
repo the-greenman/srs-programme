@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "4fef0345-2ede-4cd3-aa3b-fe7b0033cad6",
+  "relationType": "evidences",
+  "sourceInstanceId": "8aed6c34-2976-4e8e-9ebb-e73703cca230",
+  "targetInstanceId": "451a23ba-7028-462f-a65c-fa2126c77488",
+  "createdAt": "2026-12-03T12:20:59.697205120+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "notes": "Strain from the argument view: argument records have a code and long prose but no short readable title, so a map card has nothing to show."
+}
