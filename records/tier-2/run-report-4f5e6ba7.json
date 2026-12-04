@@ -1,0 +1,23 @@
+{
+  "instanceId": "4f5e6ba7-3872-4d69-9d46-2eeabf22bb5e",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Third-party ready: cycle close 2026-12-04",
+    "run_date": "2026-12-04",
+    "chose": "WG Third-party ready: cycle 2026-12-03 11:30 to 2026-12-04 11:30 UTC\nPause state: running.\n\n1. Decisions for you: none new from the group. Still waiting on you: srs#1082 (RFC-001 Revision 14, Door 3, `gate:owner-merge`), srs#1091 (RFC-043 Revision 14, Door 3, `gate:owner-merge`) and srs#1086 (RFC-061, declared unique keys, Draft, `gate:owner-merge`, no group quorum comment yet). The escalation b7ce7400 (where the primary package lives, C-017) is still `proposed`; your 2026-12-03 session asked for the principle instead, and 85dedac1 (spec and engine disagree: the reading every existing repository already satisfies wins) is the principle, also `proposed` (see 5b).\n\n2. Decided within mandate: none. No builder decision record was ready, so no group session was held.\n\n3. Done: 0 group PRs merged this cycle (last group merges 2026-12-01: srs#1078, srs-rust#1761, srs-web#843). Outside the group label, srs#1092 (RFC status marks) merged 07:46 UTC.\n\n4. Stuck or lost: 7 group PRs open, none merged for 3 days. srs#1088, #1087 (research explorations, `gate:auto-merge`), #1079 (usage docs), #1082, #1091, #1086 and srs-vscode#174 (record update merge mode, no new commit since 2026-12-01). The srs branches were refreshed this morning (08:42 to 08:54 UTC); all show mergeable state \"unstable\" (a non-required check is red, `pr-classification` as before) except #1086, which is clean and waits on review. Auto-merge is not armed on any of them. Needs-input and blocked issues are unchanged from yesterday. No quorum lines were recorded because nothing merged. Pattern: the same stall as yesterday; the merge step, not building, is where work stops.\n\n5. Budget: 0 of 10 delegated merges this cycle; 7 open (group-state counts 4, excluding owner-merge); room 6. Pause state: running.\n5b. Awaiting ratification: 7ee9eaf7 (huge unknown integers in a registry are refused, not rounded; proposed 2026-11-27, 7 days), b7ce7400 (primary package location; proposed 2026-12-03, 1 day, see section 1) and 85dedac1 (spec and engine disagree; proposed 2026-12-04, today). Session to ratify: `clerk session --as owner --repo <srs-programme> --ratify all` (the-greenman/clerk; the TUI is `clerk --as owner`).\n\n6. Next: ready + `wg:third-party-ready` issues: srs 1 (#1012, explore uniqueness beyond the instance id), srs-rust 1 (#1510, also `blocked`), srs-vscode 0, srs-web 0. **Queue running dry: 2 ready (1 blocked), budget 10. Needs feeding**: the divergence diff, the spec-to-implementation drift list, open exercises. Group PRs in flight: 7. What waits on you: merging srs#1082 and #1091, reviewing #1086, ratifying the three proposed decisions. Local priorities: none set. Fed by the analyst: last Queue fed comment 2026-12-03 (filed 0).\n6b. Exercises: none open in the group log.\n\n7. What we learned: I1 for this window: 0 merged PRs, 0/0 grounded (n/a); the useful/noisy/misleading line is yours to give in a session. This run started 11:34, after the close, so the measured window is empty; the result is the `measure` record for the new period. I2 to I4: pending. Third zero-merge day: refreshed branches and a red non-required check did not restart the queue, so the missing route is the arming of auto-merge, not the builder.",
+    "rationale": "No new escalation was raised: the open owner items (srs#1082, #1091, #1086 and the three proposed decisions) are already on the owner's list; a second record for them would duplicate. The report states the recurring stall (zero merges, auto-merge not armed) so the owner can see the pattern.",
+    "figures": "merged 0 of 10; open 7 (group-state 4); room 6; ready 2 (1 blocked); proposed decisions 3",
+    "landed_as": "srs-programme branch wg-report-2026-12-04 (PR link follows)"
+  },
+  "createdAt": "2026-12-04T11:35:20.129571171+00:00",
+  "updatedAt": "2026-12-04T11:35:20.129575230+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
