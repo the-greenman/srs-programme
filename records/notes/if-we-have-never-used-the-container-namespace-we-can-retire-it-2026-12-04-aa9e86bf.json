@@ -1,0 +1,26 @@
+{
+  "instanceId": "aa9e86bf-1f2e-4455-9271-85ede17a132d",
+  "title": "If we have never used the container namespace, we can retire it (2026-12-04)",
+  "tags": [
+    "vignette",
+    "topic:containers",
+    "topic:ruling"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner, verbatim",
+      "content": "Ok. Amend. \nFor D4, I'd we have never used the namespace, then we can retire"
+    },
+    {
+      "name": "occasion",
+      "content": "Answer to D4 (RFC-059 Open Question 2: does a container keep `namespace`?) after the cross-check found all 52 stored container namespaces equal their repository's own namespace. 'Amend' approves restating a361e33d: the anchor is the context a container's meaning is read in; the home also sets what the larger containers include."
+    }
+  ],
+  "createdAt": "2026-12-04T09:53:05.857207547+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
