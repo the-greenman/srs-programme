@@ -1,0 +1,34 @@
+{
+  "instanceId": "50f4761d-efd8-4c2d-96d7-b3515041f685",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "Any instance may be an anchor",
+    "decision_question": "May a container's anchor be any instance, a Note as well as a Record, or only a typed Record?",
+    "context": "The owner, 2026-12-04 (conversation container 602be94f): vignette 32ba2049: \"If we deny them as anchors, we should understand why we are using them and have an alternative. It may be that it's fine to have them as anchors because they allow for a freeform structure to emerge. (If layer 0 notes were to align with OKF, we probably need this ?) By stating that we can't change the anchor we are saying that if a container was set up on layer 0, it needs to be recreated if it gets a different anchor. Like any container\"; vignette 6e9073d5: \"Lets allow any instance to be an anchor\".\n\nWhere the ban comes from. RFC-059 Change C says, in passing and without a reason, \"A Note cannot be an anchor; it has a path by the second case.\" No earlier text forbids it: container.json only uses the anchor's Type for typing (RFC-009 I-63, I-145), and RFC-034 says \"a root Note may supply a navigation anchor\".\n\nHow note anchors are used (served corpora and muSrs, 2026-12-04): 184 containers. Two patterns. (1) A note opens a thread and says what it is about: srs-programme 110 (research 54, conversation 53), the-organization-context 15 (layer guides); the anchor is also the identity record in 122 of 125. (2) A note heads a section of a larger argument: muSrs 59 (navigation, applied-governance part overviews); anchor is identity in 9. None of the 184 anchor notes has graduated: the structure grew while the notes stayed free text.\n\nOKF: importing an OKF or Obsidian folder makes the folder's index note, a Tier-0 note, the container's anchor; srs-unified already has a folder with no such note 'get a minted directory identity record', which assumes a folder with one uses it.\n\nPrecedent consulted: a361e33d (the anchor is the context a container's meaning is read in, fixed once set); principle 7a97d3a5 (define the part before deciding what to do with it); 2e627ab1 (one way per goal); 5dda6635 (graph, not tree); RFC-034 (a root Note may supply a navigation anchor); RFC-059 B4, F4, C (path).",
+    "friction": "RFC-059's sentence would make 184 working containers invalid or unplaced at revision 13, and would force structure on Tier-0 material before its meaning is fixed.",
+    "alternatives_considered": "A. Any instance, Record or Note, may be an anchor (chosen). A Note gives context without a Type: a note-anchored container matches no Composition chosen by Type, and is otherwise like any other container. Its anchor is fixed like any other: if a typed record should become the context (say after the note graduates), that is a new container. Takes off the table: anchoring as a reason to type something; a Type-based guarantee about what every anchor is.\nB. Only Records anchor; a note-anchored container drops its anchor. Takes off the table: the note's link to its inside, and 184 containers become 'unplaced' under RFC-059.\nC. Only Records anchor; anchor notes are graduated first. Takes off the table: freeform structure at layer 0; it forces 184 records with no fitting Type, and every OKF folder import types its index note first.\nD. Only Records anchor; a typed placeholder record is minted to anchor in the note's place. Takes off the table: one form per job; the placeholder duplicates the note.",
+    "key_requirements": "Structure must be able to emerge at layer 0 before its meaning is fixed (7a97d3a5). Tier-0 content must round-trip with OKF folders. The fixed-anchor rule (a361e33d) applies to every anchor alike.",
+    "decision_statement": "Any instance, a Note as well as a Record, may be a container's anchor; a Note anchors as context without a Type, and its anchor is fixed like any other.",
+    "rationale": "The anchor is the context a container's meaning is read in (a361e33d), and a note is a context as much as a record is; a Type only adds what kind of context. Allowing notes lets a freeform structure emerge at layer 0 and keeps OKF import honest, while the fixed-anchor rule still applies: a note's graduation does not move its inside (the note remains), and choosing the typed record as context instead is a new container, as for any change of context.",
+    "revisit_when": "Note-anchored containers are routinely recreated after graduation, so that graduation should carry an inside with it; or a Type-based feature needs every anchor to have a Type.",
+    "next_steps": "RFC-059: remove 'A Note cannot be an anchor'; a Note that anchors takes its path by the first case like a Record. Typing rules (RFC-009 I-63) read a note-anchored container as untyped. Note on the RFC-059 rollout issue.",
+    "owner": "Owner role (SemanticOps)",
+    "status": "proposed",
+    "decision_kind": "design"
+  },
+  "lifecycleState": "proposed",
+  "tags": [
+    "boundary:spec-containers",
+    "topic:third-party-ready"
+  ],
+  "createdAt": "2026-12-04T14:37:52.725043967+00:00",
+  "updatedAt": "2026-12-04T14:37:52.725045735+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
