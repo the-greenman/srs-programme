@@ -1,0 +1,20 @@
+{
+  "instanceId": "32ba2049-5580-4968-b10b-f4ff76032c21",
+  "title": "Notes as anchors may let a freeform structure emerge; a note-anchored container is recreated like any other",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "owner-words",
+      "label": "Owner, 2026-12-04",
+      "content": "If we deny them as anchors, we should understand why we are using them and have an alternative\n\nIt may be that it's fine to have them as anchors because they allow for a freeform structure to emerge. (If layer 0 notes were to align with OKF, we probably need this ?)\n\nBy stating that we can't change the anchor we are saying that if a container was set up on layer 0, it needs to be recreated if it gets a different anchor. Like any container"
+    }
+  ],
+  "createdAt": "2026-12-04T14:09:57.867049622+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
