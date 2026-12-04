@@ -1,0 +1,25 @@
+{
+  "instanceId": "ca47c978-3629-4161-bd5e-deb5338ed604",
+  "title": "Decisions are a fundamental engine for our work; a lost, doubled or misread decision is a bug (2026-12-04)",
+  "tags": [
+    "vignette",
+    "topic:decisions"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner, verbatim",
+      "content": "We can consider decisions a fundamental engine for our work. A clerk not seeing the right branch, decisions created and then lost, decisions that have two statuses... Proposed and ratified... These are all bugs"
+    },
+    {
+      "name": "occasion",
+      "content": "Said after the desk reported 11 decisions to ratify that two sessions the day before had already taken: the desk read a stale local branch, 62 decisions carry status 'proposed' while their lifecycle is ratified or abandoned, and decision 7ee9eaf7 sat proposed in the group log for a week without reaching any agenda."
+    }
+  ],
+  "createdAt": "2026-12-04T08:39:28.683354707+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
