@@ -1,0 +1,20 @@
+{
+  "instanceId": "3bc4d937-3938-468c-9a85-994205d27d1e",
+  "title": "A document editor defines what kinds of records it can hold, and maybe a default type (2026-12-04)",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Owner's words",
+      "content": "hmm. Does this now only work with script beat paragraphs? A document editor would be able to define what kinds of records it can hold? Maybe we need a default type too?"
+    }
+  ],
+  "createdAt": "2026-12-04T14:41:59.093161415+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
