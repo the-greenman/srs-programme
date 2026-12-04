@@ -1,0 +1,34 @@
+{
+  "instanceId": "76c38b0b-a0cb-4c01-ae44-3ba14dab2501",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "SRS is read and written through tooling, not by hand",
+    "decision_question": "Is SRS's stored form meant to be read and written by hand, or only through tooling that presents it readably?",
+    "context": "The owner, 2026-12-04, answering D1 (vignette 4064b341, conversation container 602be94f): \"What we have already accepted, in principle I suppose, is that SRS is not hand- readable or writable. This is a price inherent in uuids. We should not really pretend otherwise. What we should be doing is working to make sure that we have core tooling that can present structures and filters in a readable way.\" Parts of this are already on record, but no ruling states the premise itself. rfc-decision-c8704763 makes ids the stored reference and demotes namespace/name@version to a display serialization. rfc-decision-b2ff7c91 says identifiers, not labels, govern machine-facing outputs. rfc-decision-2f048790 has tooling generate structural projections. The compass's source-of-truth map says the rendered spec is never edited by hand. Design choices still cite hand-readability as a reason, most recently the keyed namespace/name form in stored filters (RFC-058 Open Question 1a, Alt C: 'it is readable'). Readability needs on record: remedy 61e91e8f (a human-readable diff of what changed), and the dream refinements on first-view readability (vignettes fd67e965, 7436c396, 29eca855).\n\nPrecedent consulted: rfc-decision-c8704763 (Reference taxonomy, display serialization); rfc-decision-b2ff7c91 (identifier over label); rfc-decision-2f048790 (generated projections); 2e627ab1 and ff8d06ee (one way, same form); srs-rust capability-layering (every capability once in the core, clients add presentation only); remedy 61e91e8f.",
+    "friction": "While hand-readability counts as a design reason, it argues for a second, readable form of a reference or structure beside the id. That is the 'several forms per capability' problem the consistency programme (srs#1060) is removing. And the real gap, that people cannot read what SRS holds, gets answered with friendlier files instead of with tooling.",
+    "alternatives_considered": "A. Machine-first storage; readability is the core tooling's job (proposed). The stored form uses ids and the one canonical shape. Every readable view of a structure, filter, reference or change is a core presentation capability, exposed through the CLI, WASM and MCP. Takes off the table: hand-editing the files as a supported way of working, and readability as a reason for a second stored form. Keeps: one form per capability; readable views that are the same in every client.\nB. Hand-readable storage as a goal (status quo in practice). Stored files keep readable keys and names beside or instead of ids. Takes off the table: one form per capability (each readable form is another form to keep in step); and names that cannot drift from what they name. Keeps: editing in a text editor without tooling.\nC. Both: a readable authoring form compiled to the stored form. Takes off the table: a single source of truth (two languages that must round-trip); and it doubles every capability's surface. Keeps: hand authoring, at the cost of a compiler.",
+    "key_requirements": "One way per goal for the spec and the code (559bfb9e). Readability is a real requirement (61e91e8f, the first-view readability vignettes), so this premise only holds if the tooling delivers it. Capability layering: presentation that every client needs belongs in the core, not repeated per client.",
+    "decision_statement": "We work as if SRS's stored form is for machines: people read and write it through core tooling that presents every structure, filter and reference readably, never by hand.",
+    "rationale": "Uuids already make the files unreadable, and the programme has accepted ids as the reference form in substance (c8704763, b2ff7c91). Keeping hand-readability as a design reason buys a little readability in a few places, at the cost of second forms everywhere. Putting readability in the core turns it into a capability that can be tested and is the same for people and agents in every client.",
+    "revisit_when": "A real user group has to read or change a repository with no tooling available, for example in review on a plain git host, and the core cannot give them a readable view; or readable presentation still lags the stored form in a capability a person needs after the tooling has had a cycle to catch up.",
+    "next_steps": "A core issue for readable presentation of filters and structures, citing this premise and remedy 61e91e8f. Decision D1 (stored references name definitions by id) rests on this premise.",
+    "owner": "Owner role (SemanticOps)",
+    "status": "proposed",
+    "decision_kind": "premise"
+  },
+  "lifecycleState": "proposed",
+  "tags": [
+    "boundary:spec-readability",
+    "topic:third-party-ready"
+  ],
+  "createdAt": "2026-12-04T08:55:19.759977418+00:00",
+  "updatedAt": "2026-12-04T08:55:19.759978991+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

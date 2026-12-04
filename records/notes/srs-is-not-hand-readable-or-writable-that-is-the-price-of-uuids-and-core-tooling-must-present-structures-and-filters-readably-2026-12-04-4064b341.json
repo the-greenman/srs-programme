@@ -1,0 +1,26 @@
+{
+  "instanceId": "4064b341-9ef2-4b66-a968-6769946da757",
+  "title": "SRS is not hand-readable or writable: that is the price of uuids, and core tooling must present structures and filters readably (2026-12-04)",
+  "tags": [
+    "vignette",
+    "topic:references",
+    "topic:readability"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner, verbatim",
+      "content": "D1 : A. \nWhat we have already accepted, in principle I suppose, is that SRS is not hand- readable or writable. This is a price inherent in uuids. We should not really pretend otherwise. What we should be doing is working to make sure that we have core tooling that can present structures and filters in a readable way."
+    },
+    {
+      "name": "occasion",
+      "content": "Answer to D1 (how a stored reference names a definition; RFC-058 Open Question 1a), after the case was made that the keyed namespace/name form keeps stored filters hand-readable. Option A: a stored reference to a definition names it by id; namespace/name is display, never stored."
+    }
+  ],
+  "createdAt": "2026-12-04T08:54:27.117842890+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

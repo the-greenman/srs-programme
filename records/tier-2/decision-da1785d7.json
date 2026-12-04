@@ -1,0 +1,34 @@
+{
+  "instanceId": "da1785d7-a8cc-416b-ba82-c62b5bb613cb",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "Stored references name definitions by id",
+    "decision_question": "How does a stored reference name a definition: by id, or by its namespace/name?",
+    "context": "The owner chose option A on 2026-12-04 (vignette 4064b341, conversation container 602be94f): \"D1 : A.\" This was in answer to RFC-058 Open Question 1a, which blocks the sections RFC of Revision 13 (srs#1066, ledger srs#1060). The owner also approved it as part L1 of 'Containers and sections: one model' (2026-11-29). Today a Type is named three ways in stored data: by id (the instance binding), by id and version, and by a keyed namespace/name string (typeFilter, typeDispatch keys, the type-query typeKey of rfc-decision-7255aecc). rfc-decision-c8704763 lists typeFilter and typeDispatch keys among its KEYED uses. The RFC's argument that 'a stored name breaks when a Type is renamed' is weak: a rename already needs a new id (ID rules), so an id breaks too. The real reasons are one form for one job, and names that drift between installed versions (the revision-13 migration must report every Type whose name differs between versions).\n\nPrecedent consulted: rfc-decision-c8704763 (Reference taxonomy: ids are LINEAGE or PINNED; namespace/name@version is a display serialization, never stored; KEYED stays for substrate keys); rfc-decision-7255aecc (the keyed type-query key, which this supersedes); ff8d06ee (same form at every level); 2e627ab1 (several features for one goal become one way); premise 76c38b0b (SRS is read and written through tooling, not by hand); 4431046e (a change of position is a successor, never an edit).",
+    "friction": "The sections RFC (RFC 3 of revision 13) cannot be drafted until this is settled, and the rollout has been stalled since 2026-11-30. While two standing spec rulings name the keyed form, the approved design and the RFC contradict them.",
+    "alternatives_considered": "A. Ids everywhere a reference to a definition is stored (chosen by the owner). Filters, dispatch keys and section type selection store the Type's id; the name is shown by tooling. Takes off the table: hand-readable type names in stored files (accepted under premise 76c38b0b); and the namespace/name string as a stored form anywhere, which reaches typeDispatch keys by the same rule. Keeps: one form per reference; names that cannot drift from what they name.\nB. Names for selecting, ids for binding (status quo). Takes off the table: one form per job; three forms of a Type reference stay, and a name that drifts between versions selects silently wrong. Keeps: readable stored filters and the 60 existing discovery sections unchanged.\nC. Both accepted. Takes off the table: a single canonical form, and with it the same-form check for references.",
+    "key_requirements": "One form per capability (ff8d06ee, 2e627ab1). The Reference taxonomy keeps four strengths and no fifth (c8704763). Readability comes from tooling, not from the stored form (76c38b0b). The migration rewrites stored names to ids without asking, and reports every name it could not resolve.",
+    "decision_statement": "A stored reference to a definition names it by id; its namespace and name are shown by tooling and never stored as the reference.",
+    "rationale": "One form per job, as the system-before-the-part ruling requires. A name stored as a reference is a hint that can drift from what it names, and c8704763 already says hints never resolve. The readability it bought belongs to the tooling under premise 76c38b0b.",
+    "revisit_when": "A stored id reference cannot be presented readably by the core in a place where people review it; or keyed substrate references (relation types, lifecycle states, terms) are brought under the same rule and the boundary between definitions and substrate entries needs restating.",
+    "next_steps": "When the four revision-13 RFCs are accepted: a successor to rfc-decision-7255aecc and a refinement of rfc-decision-c8704763 in the spec repository. RFC 3 (sections) is drafted on this basis.",
+    "owner": "Owner role (SemanticOps)",
+    "status": "proposed",
+    "decision_kind": "design"
+  },
+  "lifecycleState": "proposed",
+  "tags": [
+    "boundary:spec-references",
+    "topic:third-party-ready"
+  ],
+  "createdAt": "2026-12-04T08:55:35.644115108+00:00",
+  "updatedAt": "2026-12-04T08:55:35.644116614+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
