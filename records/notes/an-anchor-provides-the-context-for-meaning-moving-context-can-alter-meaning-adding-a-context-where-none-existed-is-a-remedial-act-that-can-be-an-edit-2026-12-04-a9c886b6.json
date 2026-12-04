@@ -1,0 +1,26 @@
+{
+  "instanceId": "a9c886b6-64d7-477c-bd67-7f489fdcbb70",
+  "title": "An anchor provides the context for meaning: moving context can alter meaning; adding a context where none existed is a remedial act that can be an edit (2026-12-04)",
+  "tags": [
+    "vignette",
+    "topic:containers",
+    "topic:meaning"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner, verbatim",
+      "content": "I suspect that the proposal here is right. An anchor provides the context for meaning. Moving to a different context can significantly alter the meaning.\n\nAdding a context where none existed will also change the meaning, but we should probably consider this a remedial act that can constitue an edit."
+    },
+    {
+      "name": "occasion",
+      "content": "Answer to 'what is an anchor?' (D3, RFC-059 Open Question 3): the anchor names the record a container is the inside of; changing it makes a different container; an absent anchor may be filled once. Asked alongside: what a successor container costs, technically and semantically, and what repeated anchor edits on a large container would cost over time."
+    }
+  ],
+  "createdAt": "2026-12-04T09:21:30.516527614+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
