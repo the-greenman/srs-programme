@@ -1,0 +1,19 @@
+{
+  "instanceId": "e9dc518e-948f-4008-9c01-f8b49b4d567b",
+  "title": "Conversation 2026-12-04: decisions as a fundamental engine, and the clerk's decision bugs",
+  "tags": [
+    "conversation"
+  ],
+  "sections": [
+    {
+      "name": "about",
+      "content": "Claude Code session with the owner, 2026-12-04. It started as a status update on export, protocols and the argument editor. The desk had reported 11 decisions to ratify after two sessions the day before, so the owner asked for the decisions to be checked. The count was wrong: the desk read a stale local branch, and decision records carry a status field that disagrees with their lifecycle. One proposed decision (7ee9eaf7) had sat in the group log for a week without reaching any agenda. The principle behind C-017 was drafted as decision 85dedac1. The owner ruled that each of these failures is a bug."
+    }
+  ],
+  "createdAt": "2026-12-04T08:39:22.521385759+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
