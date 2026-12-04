@@ -1,0 +1,27 @@
+{
+  "instanceId": "670f3246-a8aa-4ae1-a44a-5d661548b396",
+  "title": "A container holds no meaning of its own, but the same boundary identifies different things in a different context; Wuji, Taiji, yin and yang is recursive (2026-12-04)",
+  "tags": [
+    "vignette",
+    "topic:containers",
+    "topic:meaning",
+    "topic:boundaries"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner, verbatim",
+      "content": "Hmm\nSo, a container doesn't hold any meaning of its own, because it provides a boundary and the meaning arises from the content within it. But a boundary created with the same rules will identify different things based on it's context.\n\nWuji - Taiji - yin Yang is recursive. I can find all the yang in a system and then define a new system boundary as just the Yang in the previous system... And divide once more into yin and Yang. \n\nSo we are saying that we can't move a container... We create a new container ?"
+    },
+    {
+      "name": "occasion",
+      "content": "Reconciling the charter decision rfc-decision-0750c62f ('a container carries no meaning of its own') with the anchor as the context for meaning (vignette a9c886b6), while weighing what a successor container costs (D3, RFC-059 Open Question 3)."
+    }
+  ],
+  "createdAt": "2026-12-04T09:36:33.320091848+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
