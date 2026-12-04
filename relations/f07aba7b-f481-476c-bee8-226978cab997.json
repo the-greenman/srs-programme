@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "f07aba7b-f481-476c-bee8-226978cab997",
+  "relationType": "derived-from",
+  "sourceInstanceId": "85dedac1-f5ae-4e41-a1d7-62a2ca9ca54d",
+  "targetInstanceId": "c9648632-462d-43ff-aa72-cddd5402f9e5",
+  "createdAt": "2026-12-04T08:34:06.667478666+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "notes": "The owner's session comment asking for the principle behind C-017."
+}
