@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "79ed6073-be97-40fc-af1f-ccc0726cdfc6",
+  "relationType": "depends-on",
+  "sourceInstanceId": "a361e33d-0171-4c14-b76f-b6d1bb61f33a",
+  "targetInstanceId": "64fab326-ae6a-4c71-a562-174f742c5dd1",
+  "createdAt": "2026-12-04T09:43:04.346889437+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "notes": "Fixing the anchor keeps identity from changing without lineage."
+}
