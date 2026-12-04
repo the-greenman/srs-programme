@@ -1,0 +1,34 @@
+{
+  "instanceId": "64fab326-ae6a-4c71-a562-174f742c5dd1",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "A repository keeps semantic lineage, not content history",
+    "decision_question": "What does an SRS repository keep over time: the lineage of meaning, or the content as it stood at each moment?",
+    "context": "The owner, 2026-12-04 (vignette d49160f7, conversation container 602be94f): \"A moment in time snapshot should be an artefact of some kind. An srs repo is not attempting to be a git repo or exact archive. Our focus is semantic lineage not content.\" Said while settling what a Presentation promises (D2). The pieces are already in force, but the premise is not stated anywhere. rfc-decision-2a1e1590 removed revisions and the changelog: state is mutable, and meaning changes only by version increment or successor-and-link. rfc-decision-c8704763's corollary says instances pin and nothing else absorbs a version bump. 4431046e makes a change of position a successor, never an edit. 868bbc8a keeps published package versions frozen as artefacts. RFC-017 defines the deterministic .srs archive. The rendered spec is a projection checked against a fresh render (check-release-drift). Design proposals still reach for in-repository reproducibility, most recently pinned Type references in stored filters (RFC-058 Open Question 1b).\n\nPrecedent consulted: rfc-decision-2a1e1590 (state is mutable; revisions removed); rfc-decision-c8704763 (instances pin); 4431046e (successors, never edits); 868bbc8a (published versions frozen); rfc-decision-92d2da05 (Composition, Presentation, Projection); RFC-017 (.srs archive); premise 76c38b0b (stored form is for machines).",
+    "friction": "Without the premise stated, each design meets the same pull again: make something inside the repository reproducible (a pinned filter, a revision field, a history view). Each such feature duplicates what git, archives and projections already do, and promises an exactness the live repository cannot keep.",
+    "alternatives_considered": "A. Semantic lineage, not content history (proposed). The repository holds meaning and how meaning succeeds meaning: version bindings, successors, supersedes and refines. A moment in time is kept outside it, as an artefact: a Projection, a .srs archive, a published package version, a git commit. Takes off the table: in-repository revision history, rollback, and 'as it was on date X' as a repository query; and any in-repository reference whose purpose is reproducibility. Keeps: one home for each job; the lineage of meaning as data agents can read.\nB. The repository also keeps content history (revisions, a changelog, dated views). Takes off the table: the removal decision 2a1e1590 (it returns what was retired as incompletely specified); and a single home for history (git and the repository would both keep it, and disagree). Keeps: history readable through SRS tooling without git.\nC. Delegate all history to git, lineage included. Takes off the table: succession as semantic data (supersedes, refines, successors) that agents and tools can read without walking commits.",
+    "key_requirements": "One home per job (2e627ab1). Meaning never changes in place (2a1e1590). A moment that must stay exact is exact only if its content is frozen, which a live repository is not.",
+    "decision_statement": "An SRS repository keeps the lineage of meaning, not the history of its content; a moment in time is kept as an artefact outside the live repository.",
+    "rationale": "The live repository cannot be exact, because state is mutable and new successors keep arriving. So any reproducibility promised from inside it is false. Git, archives, published packages and projections already keep moments exactly. What no other tool keeps is how meaning succeeds meaning, and that is the repository's job.",
+    "revisit_when": "A user needs 'what did this repository mean on date X' and no artefact from that moment exists, more than once; or a feature is proposed that needs content history inside the repository and cannot be met from an artefact.",
+    "next_steps": "D2 (a Presentation shows current state) rests on this premise. Design reviews cite it against in-repository reproducibility features.",
+    "owner": "Owner role (SemanticOps)",
+    "status": "proposed",
+    "decision_kind": "premise"
+  },
+  "lifecycleState": "proposed",
+  "tags": [
+    "boundary:spec-versioning",
+    "topic:third-party-ready"
+  ],
+  "createdAt": "2026-12-04T09:10:11.607944940+00:00",
+  "updatedAt": "2026-12-04T09:10:11.607946347+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
