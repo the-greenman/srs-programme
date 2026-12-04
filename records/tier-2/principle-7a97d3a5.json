@@ -1,0 +1,29 @@
+{
+  "instanceId": "7a97d3a5-1ab9-44e6-adc9-95fd2c9e9be1",
+  "typeId": "eff00965-e1f5-4da0-bdfd-c7c705c3b8ea",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "principle",
+  "fieldValues": {
+    "statement": "Defining what the part is over deciding what to do with it",
+    "boundary_clause": "None ratified yet: to be stated",
+    "context": "Whenever a decision stalls between options, in the SRS spec, in the semantic layer beneath it, or in any SemanticOps practice, first ask which part's meaning the options disagree about and state that meaning; the decision then often follows, and is recorded as a standing rule rather than a point-in-time choice. Owner, 2026-12-04 (vignette 6a946940): \"Many of these answers come from defining the meaning of a thing. We can't make a decision because the meaning of the part is not properly fixed.\" Evidence the same day: D2 (pinned versions in filters) was settled once a Presentation was defined as current state (67748880, from rfc-decision-92d2da05); D1 (ids in stored references) rested on what SRS's stored form is for (premise 76c38b0b); C-017 was sent back for its principle (85dedac1). Neighbour: 'Meaning in the definition over meaning in the surface' (62c02290) says where meaning lives; this says when to fix it.",
+    "source_ref": [
+      "srs-programme: conversation container 602be94f (2026-12-04)",
+      "srs-programme: vignette 6a946940",
+      "the-greenman/srs#1066 (the revision-13 open questions)"
+    ]
+  },
+  "tags": [
+    "suggested",
+    "topic:decisions",
+    "topic:meaning"
+  ],
+  "createdAt": "2026-12-04T09:12:21.487024822+00:00",
+  "updatedAt": "2026-12-04T09:12:21.487026532+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
