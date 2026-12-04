@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "69b33e3b-69ad-4c87-a153-e3cf6add0b54",
+  "relationType": "depends-on",
+  "sourceInstanceId": "da1785d7-a8cc-416b-ba82-c62b5bb613cb",
+  "targetInstanceId": "76c38b0b-a0cb-4c01-ae44-3ba14dab2501",
+  "createdAt": "2026-12-04T08:55:44.856807800+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "notes": "D1's rationale rests on the premise that readability is the tooling's job."
+}
