@@ -1,0 +1,33 @@
+{
+  "instanceId": "298d26bd-fa76-44b6-99a9-11bef1da6ec9",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "Escalation: should a store write leave either the old file or the new one, never a truncated file? (srs-rust#1443)",
+    "decision_question": "The engine's disk store writes every record, container entry and manifest with a plain fs::write, so a crash or power loss mid-write can leave a truncated file. The accepted srs-rust ADRs record this as an accepted risk (ADR-007, ADR-021, ADR-024). Should single-file writes now be made crash-safe, and how far should that go?",
+    "context": "Problem: SP-06, destructive and partial writes succeed silently (Semantic records domain, affirmed). Why it matters: a third party whose process is killed mid-write gets a repository the engine then refuses, and recovery needs a hand delete of the named file; this is the first thing an embedder running the engine in a long-lived service will hit. Options and consequences: A, one ADR that makes every single-file write write-to-temp, fsync, rename (small, local to DiskVfs, no CLI, payload or WASM contract change; multi-file atomicity stays out of scope as ADR-007 and ADR-024 say); B, a journal or write-ahead log that also repairs half-applied multi-file operations (crash-safe across files, but new machinery in the store and the load path, deferred by ADR-024); C, do nothing (the accepted risk stands). Recommendation: A. Action needed: pick A, B or C. Urgency: low to medium; it bites on a crash, and it is cheap now.\n\nEvidence, verified 2026-12-05 at srs-rust master e501ec30: crates/srs-repository/src/vfs.rs lines 224-227, DiskVfs::write is std::fs::write(&path, bytes). The derived-catalog cache in the same file (lines 369-373, ADR-056) already writes a temp file and renames it so a reader never sees a torn file, so the pattern exists in the codebase but not on the store path. ADR-007 line 59: 'A process crash during the index write itself ... can still corrupt manifest.json. That risk is accepted ... requires a broader journalling solution outside this ADR's scope.' ADR-021: 'commit_batch() uses a single std::fs::write call (not write-then-rename) ... Write-then-rename can be added in a future enhancement if needed.' srs-rust#1443 (open since 2026-10-23, found in the challenger re-review of srs-rust#1440) gives the fix and the test. Under decision 0b1c25b1 an implementation-internal change needs an accepted srs-rust ADR, and the accepted ones say the opposite, so the working group cannot file it as work.",
+    "friction": "srs-rust#1443 has been listed as 'needs a ruling' in every analyst report since 2026-12-02 without being put to the owner. Meanwhile a crash during the revision-12 migration (rfc052-root-container) leaves a truncated root file that only a hand delete clears.",
+    "alternatives_considered": "A. Accept an srs-rust ADR: every DiskVfs single-file write goes to a temp file in the same directory, is fsynced, then renamed over the target (atomic on POSIX; on Windows the replace-rename), optionally fsyncing the directory; it supersedes the accepted-risk lines of ADR-007 and ADR-021 for single files only. Multi-file operations keep ADR-024's best-effort rollback. B. A journal or write-ahead log in the store that records an operation before its writes and repairs a half-applied one on load (crash-safe across files; the full fix ADR-024 deferred). C. Do nothing: keep the accepted risk of ADR-007 and ADR-021.",
+    "key_requirements": "No silent partial state (SP-06). Capability layering: the fix lives once, in the srs-repository Vfs seam, and every adapter gets it. Untouched files in a tree session still round-trip byte-identically (ADR-038). No CLI, payload or WASM contract change.",
+    "decision_statement": "Approve option A: an srs-rust ADR makes every single-file store write crash-safe (temp file in the same directory, fsync, rename over the target), superseding the accepted-risk lines of ADR-007 and ADR-021 for single files; multi-file atomicity stays with ADR-024 until a journal is asked for.",
+    "rationale": "A removes the truncated-file case with a few lines in one place, reusing a pattern already in vfs.rs, and changes no contract. B is the complete answer but is large new machinery nobody has asked for yet; A does not block it. C leaves a known way to break a repository that a third party cannot recover from without hand-editing, which the programme's own rules forbid.",
+    "revisit_when": "A crash between two writes of one operation is seen in use (the multi-file case), or a store that is not the plain filesystem needs the same guarantee.",
+    "next_steps": "Owner picks A, B or C. If A, the analyst files the ADR and its implementation as one srs-rust issue (or unparks srs-rust#1443 with the ADR named as its ruling), Answers SP-06, Part of semanticops.com#31. If B, the analyst files an exercise on the journal's scope first. If C, srs-rust#1443 closes as not planned with a pointer to this decision.",
+    "owner": "human:the-greenman",
+    "status": "proposed"
+  },
+  "lifecycleState": "proposed",
+  "tags": [
+    "boundary:store-writes"
+  ],
+  "createdAt": "2026-12-05T12:11:01.672163367+00:00",
+  "updatedAt": "2026-12-05T12:11:01.672172186+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
