@@ -1,0 +1,26 @@
+{
+  "instanceId": "d49160f7-98f8-4498-9345-774030d2ef09",
+  "title": "An SRS repo is not a git repo or an exact archive: a moment-in-time snapshot is an artefact, and our focus is semantic lineage, not content (2026-12-04)",
+  "tags": [
+    "vignette",
+    "topic:references",
+    "topic:versioning"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner, verbatim",
+      "content": "Yes. A moment in time snapshot should be an artefact of some kind. An srs repo is not attempting to be a git repo or exact archive. Our focus is semantic lineage not content"
+    },
+    {
+      "name": "occasion",
+      "content": "Agreeing that a Presentation shows the repository's current state, and that a document fixed at a moment is kept as a Projection or snapshot rather than by pinning a reference inside a Composition (D2, RFC-058 Open Question 1b)."
+    }
+  ],
+  "createdAt": "2026-12-04T09:09:38.247031359+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
