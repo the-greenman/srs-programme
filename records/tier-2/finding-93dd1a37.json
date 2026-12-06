@@ -1,0 +1,29 @@
+{
+  "instanceId": "93dd1a37-08aa-4669-b49b-0cec6ed80c0c",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "The registry save pass (srs-programme#727) is red: a principle written through the server lacks the tension and boundary the clerk check requires",
+    "summary": "srs-programme#727, the save pass that takes registry-server writes to master (opened 2026-12-04, auto-merge armed), fails validate. The repository validates with 0 errors, but clerk check refuses principle 7a97d3a5 \"Defining what the part is over deciding what to do with it\": it governs 0 tensions and is within 0 boundaries, where exactly 1 of each is expected. The server accepted the write; only the save pass gate sees the rule. Until the principle gets its two relations or is removed, no write through the server reaches master, and later writes pile onto the same PR.",
+    "evidence": [
+      "2026-12-06: srs-programme#727 mergeable_state blocked, check validate / validate = failure (run 47519116584)",
+      "log: repository validates: 3175 checked, 0 errors; then principle ... (7a97d3a5) governs 0 tensions, expected exactly 1; is within-boundary of 0 boundaries, expected exactly 1",
+      "master Validate green at 2026-12-05T12:16, so the failure is the PR content, not master"
+    ],
+    "body": "- The server enforces SRS validity but not the programme rules clerk check holds, so an editor or agent can write a record the save pass will refuse, and learns of it only when the save PR goes red.\n- Placing the principle (which tension it governs, which boundary it sits in) is a content decision for its author or the owner; not done here.\n- Suggested remedy: the registry server, or the editor that writes principles, runs the same clerk rules at write time, or the principle editor asks for the tension and boundary when the principle is created."
+  },
+  "tags": [
+    "flow-stop",
+    "boundary:registry-save"
+  ],
+  "createdAt": "2026-12-06T08:53:41.671840056+00:00",
+  "updatedAt": "2026-12-06T08:53:41.671853518+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:claude-code",
+    "name": "Claude Code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

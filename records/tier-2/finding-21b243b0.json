@@ -1,0 +1,29 @@
+{
+  "instanceId": "21b243b0-478b-465d-a72b-4ac7808d8899",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "Five srs PRs stopped on pr-classification: the TPR builder writes its classification in prose, not the Mode · Cell · Door line the check reads",
+    "summary": "On 2026-12-06 five open srs PRs (#1079, #1082, #1087, #1088, #1091; opened 2026-12-01 to 2026-12-03) were red on pr-classification only. Each stated its classification in its own words (\"Classification: mode clear, Door 3\", \"Non-normative. Decision mode: clear. Door: non-normative\", \"Classification: decision mode clear; non-normative\"), and none named a Cell, so scripts/check-pr-classification.mjs found no Mode · Cell · Door line. Four were written by agent:tpr-builder. #1087 and #1088 carry gate:auto-merge but auto-merge was never armed, and #1079 carries no gate label, so nothing told anyone they were stuck. Fixed for these five by adding the line to each body on 2026-12-06; the builder will repeat the defect until its brief or template carries the exact form.",
+    "evidence": [
+      "2026-12-06: srs#1079, #1082, #1087, #1088, #1091 check pr-classification = failure, log: No \"Mode: ... Cell: ... Door: ...\" classification line found in the PR body",
+      "srs#1089 (merged 2026-12-03) used the passing form: **Mode: clear · Cell: description · Door: non-normative**",
+      "2026-12-06: classification line added to the five bodies; each passed check-pr-classification.mjs locally before the edit"
+    ],
+    "body": "- Cause: the builder knows it must state mode and door but not the exact machine-read form, and it omits Cell; the check (srs#716) reads only that form. One concept, two vocabularies: the builder prose and the check.\n- Suggested remedy: the TPR builder brief (and any PR template agents copy) gives the literal line `**Mode: <mode> · Cell: <cell>[, <cell>] · Door: <1|2|3|non-normative>**` with the twelve cells from srs scripts/lib/pattern-grid-cells.json, and the builder runs check-pr-classification.mjs on its body before opening the PR.\n- Second gap: a PR labelled gate:auto-merge without auto-merge armed, or with no gate label, sits red with no one told."
+  },
+  "tags": [
+    "flow-stop",
+    "boundary:pr-landing"
+  ],
+  "createdAt": "2026-12-06T08:53:31.405356897+00:00",
+  "updatedAt": "2026-12-06T08:53:31.405362920+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:claude-code",
+    "name": "Claude Code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
