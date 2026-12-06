@@ -1,0 +1,23 @@
+{
+  "instanceId": "85044790-6126-42d8-85e1-de8f9a2b7832",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Agent-supported editor: cycle close 2026-12-05",
+    "run_date": "2026-12-05",
+    "chose": "WG Agent-supported editor: cycle 2026-12-04 11:30 to 2026-12-05 11:30 UTC\n1. Decisions for you: none new. Still waiting on you: (a) srs-web#854 (Document kinds, step 2, builder human:the-greenman): the reviewer's second verdict at head e0e4152 (2026-12-04 16:52) is an escalation, not a defect. Gates are green, the earlier E2E red is cleared. The PR makes a ruling-shaped choice (a document kind drives the essay shell, no second shell, ADR-033 sections 6 and 7) and moves the essay pin to 1.14.0, so it carries `gate:owner-merge` and no agent merges it. Its decision stays proposed for your session. Action needed: approve (merge or send back). Urgency: low, nothing else waits on it except #848/#849 (blocked). (b) srs-web#709 (P1 bug, `needs-input`, no reply since 2026-11-04) and srs-web#626 (`needs-input`), unchanged.\n2. Decided within mandate: none. No group session held: the group log holds no proposed decision (18 ratified, 1 superseded, 1 abandoned).\n3. Done: 0 delegated merges, 0 owner-merges this cycle.\n4. Stuck or lost: srs-web#854 waits on the owner (above); its reviewer quorum comment carries a verdict, findings and mandate, and notes the PR body lacks Ruling/Mandate/Builder lines. Needs-input: srs-web#709, #626. Blocked: srs-web#771, #824, #825, #826, #426, #848, #849, srs#1031, semanticops.com#14. No claims released, no red gates reported.\n5. Budget: 0 of 10 delegated merges this cycle; 1 open (srs-web#854, owner-merge). Pause state: ok.\n5b. Awaiting ratification: the srs-web#854 decision (not a record yet; proposed in the PR). None recorded as proposed in the logs.\n6. Next: ready group issues, not needs-input or blocked: srs-web#787, srs-web#601 (umbrella), srs#1030. Top 3 in the Builder's order: srs-web#787, #601, srs#1030. Open group PRs: srs-web#854. Budget left: 10. **Queue running dry: 3 ready, budget 10. Needs feeding.** Sources: unready P2 issues (srs-web#786, #788, #717, #718, #768; srs-rust#1527, #1706, #1628) and open exercises. Waits on you: #854, #709, #626. Local priorities: none set. Fed by the analyst: not needed.\n6b. Exercises: none open.\n7. What we learned: a quiet cycle; the one open PR went to the owner lane after the reviewer found a ruling in it, which is the boundary working as written. The queue has been at 3 ready for two cycles, so feeding is the standing gap. I1 (measurement-result 90cf2d2c-64c4-478b-8e95-07a7cf762f09): 0 of 0 merged delegated PRs in the tool's window, so n/a; the useful/noisy/misleading line is yours to give in a session. I2 to I4: pending.",
+    "rationale": "No escalations raised: srs-web#854 was already escalated to the owner by the reviewer (gate:owner-merge), and #709 and #626 were already the owner's; nothing new outside the mandate arose.",
+    "figures": "merged 0 delegated + 0 owner-merge this cycle; open 1 group PR (srs-web#854, owner-merge); running",
+    "landed_as": "PENDING"
+  },
+  "createdAt": "2026-12-05T11:38:06.091489809+00:00",
+  "updatedAt": "2026-12-05T11:38:06.091494331+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

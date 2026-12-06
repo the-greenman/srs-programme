@@ -1,0 +1,23 @@
+{
+  "instanceId": "2140be1c-182b-47c4-8409-a73a24d55011",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Third-party ready: cycle close 2026-12-06",
+    "run_date": "2026-12-06",
+    "chose": "WG Third-party ready: cycle 2026-12-05 11:30 to 2026-12-06 11:30 UTC\nPaused: 2 reports unacknowledged. Receive in a session or react 👍 to resume.\n\n1. Decisions for you: none new from the group. Still waiting on you: srs#1082 (RFC-001 Revision 14), srs#1091 (RFC-043 Revision 14), srs#1094 (CI render comparison, rollout unit 1) and srs#1086 (RFC-061, Draft), all `gate:owner-merge` and clean. Escalations still `proposed`: 298d26bd (should a store write leave the old file or the new one, never a truncated file; srs-rust#1443), b7ce7400 (is the primary package fixed at package/, C-017) and 85dedac1 (spec and engine disagree: which reading wins).\n\n2. Decided within mandate: none. No builder decision was ready, so no group session was held.\n\n3. Done: 0 group PRs merged this cycle (last group merges 2026-12-01: srs#1078, srs-rust#1761, srs-web#843). No quorum lines to report.\n\n4. Stuck or lost: 8 group PRs open, none merged for 5 days. srs#1087, #1088 (`gate:auto-merge`) and srs#1079 are clean but auto-merge is not armed; srs#1082, #1091, #1094, #1086 are clean and wait for you; srs-vscode#174 is \"unstable\" with no change since 2026-12-01. Same stall as the last days: the merge step, not building, is where work stops. The group is now paused by the missing acknowledgements.\n\n5. Budget: 0 of 10 delegated merges this cycle; 8 open (group-state counts 4, excluding owner-merge); room 6. Pause state: paused: 2 reports unacknowledged.\n5b. Awaiting ratification (all `proposed`): 7ee9eaf7 (huge unknown integers in a registry are refused, not rounded), 85dedac1, b7ce7400, 298d26bd, plus 76c38b0b and da1785d7 from earlier reports. Session to ratify: `clerk session --as owner --repo <srs-programme> --ratify all` (the-greenman/clerk; the TUI is `clerk --as owner`).\n\n6. Next: ready + `wg:third-party-ready` issues: srs 1, srs-rust 1 (also `blocked`), srs-vscode 0, srs-web 0. Queue running dry: 2 ready (1 blocked), budget 10. Needs feeding: the divergence diff, the spec-to-implementation drift list, open exercises. Group PRs in flight: 8. Local priorities: none set. What waits on you: merging or reviewing the four owner-merge PRs, ratifying the proposed decisions, and acknowledging reports. Fed by the analyst: 2026-12-05 (filed 0).\n6b. Exercises: none open in the group log.\n\n7. What we learned: I1 for this window: 0 merged PRs, 0/0 grounded (n/a), record 4a42960e; the useful/noisy/misleading line is yours to give in a session. I2 to I4: pending. The stall now trips the pause rule: reports go unacknowledged while work waits on the owner's merges, so the pause adds to the stall rather than relieving it.\n",
+    "rationale": "No new escalation: the open owner items are already on the owner list and a second record would duplicate. The report states the stall and that the pause now follows from unacknowledged reports.",
+    "figures": "merged 0 of 10; open 8 (group-state 4); room 6; ready 2 (1 blocked); proposed decisions 6",
+    "landed_as": "srs-programme branch wg-report-2026-12-06 (PR link follows)"
+  },
+  "createdAt": "2026-12-06T11:34:34.032414469+00:00",
+  "updatedAt": "2026-12-06T11:34:34.032419083+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
