@@ -1,0 +1,29 @@
+{
+  "instanceId": "86846a52-f23c-43b9-999b-f814e3a0e51e",
+  "typeId": "6f46d6ff-dd8b-4a7e-b957-d6be32bfa7d9",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "session",
+  "fieldValues": {
+    "title": "Session 2026-12-07 16:58 UTC: SemanticOps",
+    "held_at": "2026-12-07T16:58:38Z",
+    "convened": "ad-hoc",
+    "session_status": "ended",
+    "summary": "Session 2026-12-07 16:58 UTC: SemanticOps\nAttendees: Owner\n- Ratified: SRS is read and written through tooling, not by hand [76c38b0b]\n- Ratified: Spec and engine disagree: which reading wins [85dedac1]\n- Edited: Spec and engine disagree: which reading wins [85dedac1] (resolution)\n- Ratified: Stored references name definitions by id [da1785d7]\n- Ratified (escalation accepted): Escalation: should a store write leave either the old file or the new one, never a truncated file? (srs-rust#1443) [298d26bd]\n- Ratified (escalation accepted): Escalation: is the primary package fixed at package/, or does packageRef.path move it? (C-017) [b7ce7400]\n- Ratified (escalation accepted): Huge unknown integers in a registry are refused, not rounded [7ee9eaf7]\nActs in the order taken (UTC):\n- 16:58:39Z ratify: SRS is read and written through tooling, not by hand [76c38b0b]\n- 16:58:39Z ratify: Spec and engine disagree: which reading wins [85dedac1]\n- 16:58:39Z edit: Spec and engine disagree: which reading wins [85dedac1]\n- 16:58:39Z ratify: Stored references name definitions by id [da1785d7]\n- 16:58:39Z accept: Escalation: should a store write leave either the old file or the new one, never a truncated file? (srs-rust#1443) [298d26bd]\n- 16:58:39Z accept: Escalation: is the primary package fixed at package/, or does packageRef.path move it? (C-017) [b7ce7400]\n- 16:58:39Z accept: Huge unknown integers in a registry are refused, not rounded [7ee9eaf7]\nClerked by: Claude Code, on the owner's live instruction in a /session conversation"
+  },
+  "createdAt": "2026-12-07T16:58:41.920633470+00:00",
+  "updatedAt": "2026-12-07T16:58:41.920635191+00:00",
+  "createdBy": {
+    "kind": "human",
+    "id": "human:the-greenman",
+    "name": "Peter Brownell"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json",
+  "sourceRefs": [
+    {
+      "sourceType": "repository-document",
+      "sourceId": "15236162-1532-4484-a102-29c5f0e96a9e",
+      "sourceRole": "attaches"
+    }
+  ]
+}
