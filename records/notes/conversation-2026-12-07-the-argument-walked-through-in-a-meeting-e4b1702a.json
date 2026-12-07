@@ -1,0 +1,19 @@
+{
+  "instanceId": "e4b1702a-a07d-44d1-b91f-abdf04cd3ad7",
+  "title": "Conversation 2026-12-07: the argument walked through in a meeting",
+  "tags": [
+    "conversation"
+  ],
+  "sections": [
+    {
+      "name": "context",
+      "content": "Owner reviewing progress on the argument viewer (srs-web#845, PR #846) and the argument foundation epic (muDemocracy.org#544). The owner set a constraint on the argument's grammar: it must be simple enough to be walked through step by step in a meeting around a projected view."
+    }
+  ],
+  "createdAt": "2026-12-07T14:05:26.493292077+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

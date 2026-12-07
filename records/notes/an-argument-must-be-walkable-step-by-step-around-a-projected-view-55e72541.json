@@ -1,0 +1,23 @@
+{
+  "instanceId": "55e72541-2267-4882-b0b2-92c96f36c49f",
+  "title": "An argument must be walkable step by step around a projected view",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "content": "I also want to make sure that our grammar for actually explaining an argument and walking through it is not too complex. I need to be able to sit in a meeting, around a projected view, and for us to be able to see the argument and undertand it step by step"
+    },
+    {
+      "name": "context",
+      "content": "Owner, 2026-12-07, reviewing the argument viewer (srs-web#845) and the argument foundation (muDemocracy.org#544, Phase 0 rulings in muSrs 'Choices for the owner' af1af4fd)."
+    }
+  ],
+  "createdAt": "2026-12-07T14:05:38.240503918+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
