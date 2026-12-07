@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "38d70487-be32-4149-846b-4917e534c61a",
+  "relationType": "evidences",
+  "sourceInstanceId": "bc5e578e-bd19-4555-8ea1-6f581c70fee6",
+  "targetInstanceId": "0b643d1c-0470-4c31-81fb-ef4dc946d925",
+  "createdAt": "2026-12-07T06:11:48.324448051+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"where the meaning stays the same, we edit in place\""
+}

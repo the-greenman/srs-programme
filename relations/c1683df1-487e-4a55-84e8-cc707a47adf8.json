@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "c1683df1-487e-4a55-84e8-cc707a47adf8",
+  "relationType": "evidences",
+  "sourceInstanceId": "99ace09e-5beb-4586-a0f4-84fc4b7bf94f",
+  "targetInstanceId": "7446174c-caea-4136-bafc-e4a838e20d1e",
+  "createdAt": "2026-12-07T06:11:50.842437911+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · retells · \"we need to add an issue to update our standard decision record type with dissent and challenge\""
+}

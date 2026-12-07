@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "8f11c2b7-fae2-43bf-8e4d-4b1a6a6da0e9",
+  "relationType": "evidences",
+  "sourceInstanceId": "d215054f-4739-49c6-a4f7-fc86cd4c1fd3",
+  "targetInstanceId": "721ed08c-63a3-4c78-b023-c5d4efe215bc",
+  "createdAt": "2026-12-07T06:12:01.974226773+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"What can AI do and what does a human need to do?\""
+}

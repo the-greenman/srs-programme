@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "5a0e7d5e-3cde-4b2e-b439-8a01544c11f1",
+  "relationType": "evidences",
+  "sourceInstanceId": "b90dde68-b837-415d-b6e6-cc822d81f353",
+  "targetInstanceId": "54d9deb7-c537-4861-8ddb-09da53a01a49",
+  "createdAt": "2026-12-07T06:11:59.115882092+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"how we mangage arguments as a nested structure in srs, ideally I should be able to drill into an argument and build it from sections\""
+}

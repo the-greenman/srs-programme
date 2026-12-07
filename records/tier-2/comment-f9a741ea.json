@@ -1,0 +1,22 @@
+{
+  "instanceId": "f9a741ea-418f-4a10-9e39-f34e8f7b0b81",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-07 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-01 · touches · \"tailor minute, decision log and and action list for different contexts\" (2026-12-01 — Minutes, decision log and action list are tailored to the context; a financial context has its own rules (Greenman))",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-07T06:12:16.584070005+00:00",
+  "updatedAt": "2026-12-07T06:12:16.584080116+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

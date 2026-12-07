@@ -1,0 +1,22 @@
+{
+  "instanceId": "64f19d13-bac2-47b0-8e28-338cd852b3a8",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-07 linked 3 vignettes from 2 days to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-11-30 · retells · \"A decision needs to exist at the level where it matters and removes future options.\" (Vignette 2026-11-30: a decision exists at the level where it matters, removes future options, and is not a moment in time)\n- 2026-12-03 · touches · \"decisions should not be single moment in time choices\" (Vignette 2026-12-03: what is settled on principle just gets implemented; otherwise work to a principle that lasts)\n- 2026-12-03 · touches · \"We don't need implementation specific decisions in the log, we want the relevant strategic decisions\" (2026-12-03 · The decision log holds strategic decisions, not implementation ones)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-07T06:12:05.212013987+00:00",
+  "updatedAt": "2026-12-07T06:12:05.212027276+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "cbe20188-9df7-465e-91f0-c914cd6b1def",
+  "relationType": "evidences",
+  "sourceInstanceId": "ca47c978-3629-4161-bd5e-deb5338ed604",
+  "targetInstanceId": "e8aa12c2-ea49-4547-8e36-4cd58fa44b3f",
+  "createdAt": "2026-12-07T06:12:04.093095539+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · retells · \"A clerk not seeing the right branch, decisions created and then lost\""
+}

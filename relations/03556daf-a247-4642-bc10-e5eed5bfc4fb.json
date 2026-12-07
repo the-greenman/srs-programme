@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "03556daf-a247-4642-bc10-e5eed5bfc4fb",
+  "relationType": "evidences",
+  "sourceInstanceId": "83cc81ac-4b1d-444f-b934-3ed77aa0499d",
+  "targetInstanceId": "54d9deb7-c537-4861-8ddb-09da53a01a49",
+  "createdAt": "2026-12-07T06:11:55.959716303+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"a telling would probably need to use it's own words. Could we have smaller arguments as their own containers?\""
+}

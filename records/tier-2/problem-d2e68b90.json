@@ -1,0 +1,28 @@
+{
+  "instanceId": "d2e68b90-e6c1-4a65-adcb-161a395152b3",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-207",
+    "title": "Argument system has no single definition",
+    "statement": "I cannot rely on one agreed definition of the argument system's layers and components: it was built piecemeal, parts share names (a card is two things), and loose wording in conversation can read as a change to the layers.",
+    "kind": "condition",
+    "source_ref": [
+      "Dream 2026-12-07: recurs in vignettes on 2026-12-01, 2026-12-03"
+    ]
+  },
+  "tags": [
+    "suggested",
+    "dream"
+  ],
+  "createdAt": "2026-12-07T06:12:40.065448604+00:00",
+  "updatedAt": "2026-12-07T06:12:40.065454478+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

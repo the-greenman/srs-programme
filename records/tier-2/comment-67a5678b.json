@@ -1,0 +1,22 @@
+{
+  "instanceId": "67a5678b-ebc8-4a5f-a4a2-3da97b9c7c96",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-07 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-03 · touches · \"These should all become part of the same original argument graph.\" (2026-12-03 · One argument graph underneath, many tellings over it)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-07T06:12:29.241206199+00:00",
+  "updatedAt": "2026-12-07T06:12:29.241217849+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

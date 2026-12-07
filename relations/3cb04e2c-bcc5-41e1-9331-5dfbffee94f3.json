@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "3cb04e2c-bcc5-41e1-9331-5dfbffee94f3",
+  "relationType": "evidences",
+  "sourceInstanceId": "99ace09e-5beb-4586-a0f4-84fc4b7bf94f",
+  "targetInstanceId": "c72787fd-153a-422f-8c3c-06e977128014",
+  "createdAt": "2026-12-07T06:11:50.406865485+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · retells · \"Our rules for minutes should also include removing the transcript - we already just base our minutes on fragments\""
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "37ec831a-40d7-493c-859f-59ae011ab375",
+  "relationType": "evidences",
+  "sourceInstanceId": "b90dde68-b837-415d-b6e6-cc822d81f353",
+  "targetInstanceId": "cb0cec3f-b859-4f17-a8f9-0b41a9c0e21a",
+  "createdAt": "2026-12-07T06:11:59.594902268+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"I should be able to drill into an argument and build it from sections\""
+}

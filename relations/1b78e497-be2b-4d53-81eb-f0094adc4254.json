@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "1b78e497-be2b-4d53-81eb-f0094adc4254",
+  "relationType": "evidences",
+  "sourceInstanceId": "c7073f36-dd37-4d1e-bf65-94a2da0ab1f7",
+  "targetInstanceId": "54d9deb7-c537-4861-8ddb-09da53a01a49",
+  "createdAt": "2026-12-07T06:12:00.499164188+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"We have built this up piecemeal and now we need to define the system\""
+}

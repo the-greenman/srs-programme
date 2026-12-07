@@ -1,0 +1,22 @@
+{
+  "instanceId": "898f9a48-90d6-4104-a873-6498b3e5668f",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-07 suggests a refinement: sharpen.\n\n**What the vignettes add.** The record already holds one graph under many tellings, never finished, judged by strength, dead ends set aside, and the piecemeal build. The vignettes confirm each of these and add four things. (1) Walks are not clones: 'These are not clones of the argument, they are different walks' (be7593e0), and 'I dont really want to end up with copies of the argument everywhere' (d281e60b). (2) A telling may use its own words between claim references: 'a telling would probably need to use it's own words' (83cc81ac). (3) The argument is a nested structure one can drill into: 'ideally I should be able to drill into an argument and build it from sections' (b90dde68). (4) The argument system joins the rest of the evidence: 'This is all one system' with problems and claims (63184d99), and 'Products are also going to need to be able to be linked to arguments so that they are part of our whole evidenced ecosystem' (82f64e0f). The owner also asks for layers, components and a matrix to be defined ('We have built this up piecemeal and now we need to define the system', c7073f36), while questioning whether problems and claims are layers or elements of one layer (39ab7db9). Open, so not asserted in the statement: what an affirmation of an argument asserts (d215054f, 'Can an argument be settled?'). The owner's view so far is that an argument cannot be affirmed (888379a0).\n\n**Proposed.** I hold my argument as one graph of claims, nested so I can drill into it, with many tellings and walks over it that are never copies. It is never finished, judged by strength, and set aside at dead ends. But the records that carry it were built up piecemeal, in several forms and homes with overlapping words like 'card', so there is no single defined system that problems, claims and products can all join.\n\n**Depth.** 11 vignettes over 2026-12-01 to 2026-12-03, in two sittings (2 on 12-01, 9 on 12-03). Only 3 were already linked to the problem; the rest touch or retell it. The concern recurs in every vignette and the owner returns to it from several angles (form, nesting, lifecycle, vocabulary). Deep on the single-graph and tellings model; still open on affirmation and on whether problems and claims are layers or elements.\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-07T06:12:34.733375780+00:00",
+  "updatedAt": "2026-12-07T06:12:34.733386194+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

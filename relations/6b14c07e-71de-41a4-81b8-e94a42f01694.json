@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "6b14c07e-71de-41a4-81b8-e94a42f01694",
+  "relationType": "evidences",
+  "sourceInstanceId": "902daa3c-0484-429c-b378-13c91dd30012",
+  "targetInstanceId": "f9fef3c3-f5ea-458a-a288-ff6b8fdd5d83",
+  "createdAt": "2026-12-07T06:11:47.915625649+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"I want to build repos in a good strcture by default\""
+}
