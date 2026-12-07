@@ -1,0 +1,17 @@
+{
+  "instanceId": "89defb45-b196-4c46-b800-1e559425ea8e",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Owner, session 2026-12-07 (srs-programme#739): \"We need to see how this aligns with the argument taxonomy too\""
+  },
+  "createdAt": "2026-12-07T17:01:15.159474445+00:00",
+  "updatedAt": "2026-12-07T17:01:15.159476547+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

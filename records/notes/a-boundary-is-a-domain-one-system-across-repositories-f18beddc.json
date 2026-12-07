@@ -1,0 +1,23 @@
+{
+  "instanceId": "f18beddc-2cf9-4ba7-b08d-80de4f9d1517",
+  "title": "A boundary is a domain; one system across repositories",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "content": "a boundary is a domain. We should set up a task to review how we can implement the same system across different repo.  we will keep experimenting, we have a lot of gathered data here."
+    },
+    {
+      "name": "context",
+      "content": "Owner, governance session 2026-12-07 (srs-programme#739), answering exercise 451a23ba 'One chain of meaning for essays and the programme', question 1: is a muSrs boundary the same thing as a method domain?"
+    }
+  ],
+  "createdAt": "2026-12-07T17:02:47.850698422+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

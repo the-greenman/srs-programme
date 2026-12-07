@@ -1,0 +1,17 @@
+{
+  "instanceId": "a269687a-240b-4fae-84ad-84bc3cd60211",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Owner, session 2026-12-07 (srs-programme#739): \"Remedies will have domain specific applications. We wont always need to define them as separate records.\""
+  },
+  "createdAt": "2026-12-07T17:01:15.326013268+00:00",
+  "updatedAt": "2026-12-07T17:01:15.326015073+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

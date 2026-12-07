@@ -1,0 +1,17 @@
+{
+  "instanceId": "bc885a1e-6f5a-45c9-9ba8-eb245ed63ea2",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Owner, session 2026-12-07 (srs-programme#739): \"We are still getting what seems to be erratic decision crafting quality. When it's used, the decisions seem to be significantly better.\""
+  },
+  "createdAt": "2026-12-07T17:01:14.650539330+00:00",
+  "updatedAt": "2026-12-07T17:01:14.650541539+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

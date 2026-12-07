@@ -1,0 +1,26 @@
+{
+  "instanceId": "224457a3-0547-4d7f-910c-cb33bb3c9d4d",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-208",
+    "title": "One chain of meaning is modelled twice, once per repository",
+    "statement": "The programme (method package: domain, persona, problem, remedy) and muSrs (argument package: boundary, problem, claim, option) describe the same chain of meaning with two sets of types. A boundary is a domain, yet nothing lets one repository's records be read with the other's tools, so what we learn in one does not carry to the other.",
+    "kind": "condition",
+    "source_ref": [
+      "Owner, session 2026-12-07 (srs-programme#739), on exercise 451a23ba: 'a boundary is a domain. We should set up a task to review how we can implement the same system across different repo.'"
+    ]
+  },
+  "tags": [
+    "suggested"
+  ],
+  "createdAt": "2026-12-07T17:02:48.037017178+00:00",
+  "updatedAt": "2026-12-07T17:02:48.037019003+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
