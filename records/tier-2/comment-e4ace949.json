@@ -1,0 +1,18 @@
+{
+  "instanceId": "e4ace949-d5ea-4289-b9cd-63f215274848",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Owner, session 2026-12-07 (ratified with conditions; resolution extended in the session): \"A reading must align with principles. We don't ratify an error.\""
+  },
+  "createdAt": "2026-12-07T16:59:32.434877425+00:00",
+  "updatedAt": "2026-12-07T16:59:32.434883268+00:00",
+  "createdBy": {
+    "kind": "human",
+    "id": "human:the-greenman",
+    "name": "Peter Brownell"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
