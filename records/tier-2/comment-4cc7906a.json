@@ -1,0 +1,18 @@
+{
+  "instanceId": "4cc7906a-dff1-420a-a6b1-ceb41b081db3",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Owner, session 2026-12-07 (ratified): \"This has been needed for a while.\""
+  },
+  "createdAt": "2026-12-07T16:59:46.586849818+00:00",
+  "updatedAt": "2026-12-07T16:59:46.586853079+00:00",
+  "createdBy": {
+    "kind": "human",
+    "id": "human:the-greenman",
+    "name": "Peter Brownell"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
