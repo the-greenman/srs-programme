@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "19f7f71e-d2fe-41c8-9f7f-dfceee596d84",
+  "relationType": "evidences",
+  "sourceInstanceId": "9109dddb-591c-4785-92a0-e2c27873fa19",
+  "targetInstanceId": "54d9deb7-c537-4861-8ddb-09da53a01a49",
+  "createdAt": "2026-12-07T06:11:57.220785747+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · retells · \"an argument may not actually need to be a single linear narrative. We can create a narrative from it\""
+}

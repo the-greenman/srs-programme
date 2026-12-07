@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "66deaa19-41fc-46c6-98bc-149046df20fa",
+  "relationType": "evidences",
+  "sourceInstanceId": "fee5352d-ffbf-4183-b24b-91d9afa4986a",
+  "targetInstanceId": "7063a8d7-c51f-4777-a978-9b4c5d382448",
+  "createdAt": "2026-12-07T06:11:49.161264354+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"This is going to become the default view for repos\""
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "fb1d8032-2dec-43fb-880f-cc0a9a8a667c",
+  "relationType": "evidences",
+  "sourceInstanceId": "ca47c978-3629-4161-bd5e-deb5338ed604",
+  "targetInstanceId": "92eb1214-6f2f-4f25-bb33-01c556a28f78",
+  "createdAt": "2026-12-07T06:12:04.678070195+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"decisions that have two statuses... Proposed and ratified... These are all bugs\""
+}

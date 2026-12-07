@@ -1,0 +1,22 @@
+{
+  "instanceId": "8b0eae3d-02cb-4b5a-9138-5088828529c4",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-07 suggests a refinement: sharpen.\n\n**What the vignettes add.** Three vignettes (2026-11-30, 2026-12-03 x2) give the domain its test for what counts as a decision. 11619e36: \"A decision needs to exist at the level where it matters and removes future options. A decision is not a moment in time.\" 34aa85f5: \"decisions should not be single moment in time choices. If a decision is already settled on principle, then it just gets to be implemented. Otherwise we should generally be working with a principle that lasts.\" 959193e0: \"We don't need implementation specific decisions in the log, we want the relevant strategic decisions.\" The current description covers who decides, modes, doors, ratification and 'never asked again', but not the rule for what belongs in the log: a decision is lasting and strategic, sits at the level where it removes options, and a question an existing principle already answers is implementation, not a new decision.\n\n**Proposed.** Choices that govern later choices are made at the right level by the right owner, in a form they can judge, recorded once and cited, never asked again. A decision is not a moment in time: it exists at the level where it matters and removes future options, so the log holds the strategic, lasting ones. What a ratified principle already settles is simply implemented, and implementation-specific choices stay out of the log. Decisions and their kinds, modes, doors and cells; proposals, sessions and ratification; the affirmation layer; ADRs.\n\n**Depth.** Three vignettes over 2026-11-30 to 2026-12-03, one restating the other (34aa85f5 says it restates 11619e36), so the concern recurs within a week and is consistent; 959193e0 adds the separate strategic-vs-implementation filter. Good depth on this one concern (what belongs in the log), thin on the others in the domain.\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-07T06:12:35.905836418+00:00",
+  "updatedAt": "2026-12-07T06:12:35.905845275+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

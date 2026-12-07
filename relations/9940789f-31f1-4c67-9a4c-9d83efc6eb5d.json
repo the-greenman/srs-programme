@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "9940789f-31f1-4c67-9a4c-9d83efc6eb5d",
+  "relationType": "evidences",
+  "sourceInstanceId": "34aa85f5-d694-489f-a688-c442c28fec89",
+  "targetInstanceId": "c4425452-c131-44ba-ae8a-e7d20ddc8559",
+  "createdAt": "2026-12-07T06:11:55.125015284+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"decisions should not be single moment in time choices\""
+}

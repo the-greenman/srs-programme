@@ -1,0 +1,22 @@
+{
+  "instanceId": "dd5203ff-6e46-4d1b-9f18-edc746750b4f",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-07 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-11-30 · touches · \"For repos that are primarily shared information, automatic merging is default.\" (Vignette 2026-11-30: we work with PRs; for repos that are primarily shared information, automatic merging is default)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-07T06:12:09.342920387+00:00",
+  "updatedAt": "2026-12-07T06:12:09.342931037+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

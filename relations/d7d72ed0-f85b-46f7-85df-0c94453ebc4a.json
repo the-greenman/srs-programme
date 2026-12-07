@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "d7d72ed0-f85b-46f7-85df-0c94453ebc4a",
+  "relationType": "evidences",
+  "sourceInstanceId": "fee5352d-ffbf-4183-b24b-91d9afa4986a",
+  "targetInstanceId": "cb0cec3f-b859-4f17-a8f9-0b41a9c0e21a",
+  "createdAt": "2026-12-07T06:11:48.738424307+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"lets file the issue and build the tree mode. This is going to become the default view for repos\""
+}

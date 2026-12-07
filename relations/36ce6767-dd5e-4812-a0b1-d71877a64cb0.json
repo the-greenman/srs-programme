@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "36ce6767-dd5e-4812-a0b1-d71877a64cb0",
+  "relationType": "evidences",
+  "sourceInstanceId": "1e835594-5524-4f65-932f-fd46d7b058d6",
+  "targetInstanceId": "b1485b82-2f26-4085-b2e0-2b4c49147131",
+  "createdAt": "2026-12-07T06:11:47.061404645+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"a semantic architecture that feeds the website and all other content we build\""
+}

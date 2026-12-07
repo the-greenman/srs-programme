@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "033f2ae6-7db5-4794-b094-86d38ddf7b27",
+  "relationType": "evidences",
+  "sourceInstanceId": "39ab7db9-4fcd-46e4-8107-11ce8a92afe6",
+  "targetInstanceId": "54d9deb7-c537-4861-8ddb-09da53a01a49",
+  "createdAt": "2026-12-07T06:11:55.546571300+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"Are they actually layers though? Or would problems and claims be different elements of the same layer?\""
+}

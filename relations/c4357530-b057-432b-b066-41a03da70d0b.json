@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "c4357530-b057-432b-b066-41a03da70d0b",
+  "relationType": "evidences",
+  "sourceInstanceId": "55ab702c-31b5-4c9b-9faf-65800d8dfa33",
+  "targetInstanceId": "28ce90ed-e22f-485c-ad5d-be8f799252f1",
+  "createdAt": "2026-12-07T06:11:47.504140302+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"For repos that are primarily shared information, automatic merging is default.\""
+}
