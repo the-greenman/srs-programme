@@ -1,0 +1,56 @@
+{
+  "session": "86846a52-f23c-43b9-999b-f814e3a0e51e",
+  "acts": [
+    {
+      "at": "2026-12-07T16:58:39.964Z",
+      "kind": "ratify",
+      "id": "76c38b0b-a0cb-4c01-ae44-3ba14dab2501",
+      "title": "SRS is read and written through tooling, not by hand"
+    },
+    {
+      "at": "2026-12-07T16:58:39.964Z",
+      "kind": "ratify",
+      "id": "85dedac1-f5ae-4e41-a1d7-62a2ca9ca54d",
+      "title": "Spec and engine disagree: which reading wins"
+    },
+    {
+      "at": "2026-12-07T16:58:39.964Z",
+      "kind": "edit",
+      "id": "85dedac1-f5ae-4e41-a1d7-62a2ca9ca54d",
+      "title": "Spec and engine disagree: which reading wins"
+    },
+    {
+      "at": "2026-12-07T16:58:39.964Z",
+      "kind": "ratify",
+      "id": "da1785d7-a8cc-416b-ba82-c62b5bb613cb",
+      "title": "Stored references name definitions by id"
+    },
+    {
+      "at": "2026-12-07T16:58:39.964Z",
+      "kind": "accept",
+      "id": "298d26bd-fa76-44b6-99a9-11bef1da6ec9",
+      "title": "Escalation: should a store write leave either the old file or the new one, never a truncated file? (srs-rust#1443)"
+    },
+    {
+      "at": "2026-12-07T16:58:39.964Z",
+      "kind": "accept",
+      "id": "b7ce7400-616b-40de-adf9-f0f2544e2ef4",
+      "title": "Escalation: is the primary package fixed at package/, or does packageRef.path move it? (C-017)"
+    },
+    {
+      "at": "2026-12-07T16:58:39.964Z",
+      "kind": "accept",
+      "id": "7ee9eaf7-bfda-4152-92e0-b18afd6841f4",
+      "title": "Huge unknown integers in a registry are refused, not rounded"
+    }
+  ],
+  "words": [
+    {
+      "on": "85dedac1-f5ae-4e41-a1d7-62a2ca9ca54d",
+      "title": "Spec and engine disagree: which reading wins",
+      "kind": "edit",
+      "field": "resolution",
+      "text": "When the specification and the reference implementation disagree, the reading every existing repository already satisfies becomes the rule and the other reading is reported, unless a current user needs the wider reading, which then comes through an RFC. The reading must align with the principles: a reading that is an error is never ratified, however many repositories satisfy it."
+    }
+  ]
+}
