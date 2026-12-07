@@ -1,0 +1,22 @@
+{
+  "instanceId": "1c7a8642-0ee6-4871-b95f-c2bbc7ad91ef",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-07 linked 3 vignettes from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-01 · retells · \"We need to be able to tailor minute, decision log and and action list for different contexts.\" (2026-12-01 — Minutes, decision log and action list are tailored to the context; a financial context has its own rules (Greenman))\n- 2026-12-01 · retells · \"Our rules for minutes should also include removing the transcript - we already just base our minutes on fragments\" (2026-12-01 — Dissent and challenge ride in a decision's why for now; minutes rest on fragments, so the transcript goes (Greenman))\n- 2026-12-01 · touches · \"Getting people to sit on boards of assisications is a real problem.\" (Vignette 2026-12-01: getting people to sit on the boards of associations is a real problem)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-07T06:12:15.309947402+00:00",
+  "updatedAt": "2026-12-07T06:12:15.309957136+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

@@ -1,0 +1,22 @@
+{
+  "instanceId": "e80c3c89-bc9c-4413-9d34-afaef9e9fa52",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-07 linked 2 vignettes from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-03 · touches · \"We don't get to affirm an argument, it probably is never done.\" (2026-12-03 · Arguments are never done: assess their strength, mark the dead ends)\n- 2026-12-03 · touches · \"What does affirmation mean? What can AI do and what does a human need to do?\" (2026-12-03 · Can an argument be settled? What does affirmation mean, and what is AI's part and the human's?)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-07T06:12:26.805745839+00:00",
+  "updatedAt": "2026-12-07T06:12:26.805784028+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

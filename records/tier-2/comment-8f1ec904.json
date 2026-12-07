@@ -1,0 +1,22 @@
+{
+  "instanceId": "8f1ec904-63f4-4159-9786-7c44f3be3db3",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-07 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-03 · retells · \"build a generic srs-web editor that is a DRY sibling to the essay editor\" (The essay editor's pattern of structured paragraphs and drafts is valuable; a generic sibling is configurable guards and new paragraph types (2026-12-03))",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-07T06:12:21.545200823+00:00",
+  "updatedAt": "2026-12-07T06:12:21.545209946+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

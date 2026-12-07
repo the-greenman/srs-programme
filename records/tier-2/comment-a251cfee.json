@@ -1,0 +1,22 @@
+{
+  "instanceId": "a251cfee-f58d-4a19-acb9-d26f83317bab",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-07 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-04 · touches · \"SRS is not hand- readable or writable. This is a price inherent in uuids.\" (SRS is not hand-readable or writable: that is the price of uuids, and core tooling must present structures and filters readably (2026-12-04))",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-07T06:12:30.492501548+00:00",
+  "updatedAt": "2026-12-07T06:12:30.492510765+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

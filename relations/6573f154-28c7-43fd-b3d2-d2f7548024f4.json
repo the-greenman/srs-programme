@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "6573f154-28c7-43fd-b3d2-d2f7548024f4",
+  "relationType": "evidences",
+  "sourceInstanceId": "023ada65-d5aa-43cb-a139-bbc2db6f19f5",
+  "targetInstanceId": "18683193-e92e-40d5-9133-2986cd78bba9",
+  "createdAt": "2026-12-07T06:11:53.270876817+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · retells · \"build a generic srs-web editor that is a DRY sibling to the essay editor\""
+}

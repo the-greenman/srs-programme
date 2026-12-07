@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "65e01c5d-cbd9-48b2-9b8e-5519a31da309",
+  "relationType": "evidences",
+  "sourceInstanceId": "d215054f-4739-49c6-a4f7-fc86cd4c1fd3",
+  "targetInstanceId": "1e24b96d-5afc-45d5-8256-3321a99b6c27",
+  "createdAt": "2026-12-07T06:12:00.972198601+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"What does affirmation mean? What can AI do and what does a human need to do?\""
+}

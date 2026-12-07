@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "a44d3451-626b-4bdd-8a5c-8695962690bf",
+  "relationType": "evidences",
+  "sourceInstanceId": "178f5687-5756-47f6-b83e-cc28f04c299a",
+  "targetInstanceId": "fa798ef9-7017-46c2-ad3f-a055a19e33e2",
+  "createdAt": "2026-12-07T06:11:53.820124164+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · retells · \"I should be able to select and highlight elements and an agent can see my selection and work with me.\""
+}

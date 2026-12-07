@@ -1,0 +1,22 @@
+{
+  "instanceId": "eef034e9-829c-40f9-afbd-9877b7810d30",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-07 suggests a refinement: broaden.\n\n**What the vignettes add.** Three vignettes on 2026-12-01. (1) 'We need to be able to tailor minute, decision log and and action list for different contexts' after the minutes protocol's first run on an FCA-regulated broker's committee, which gave generic outputs: the domain must cover per-context shaping of all three outputs (a financial context has its own rules, tables for the decision log and actions). (2) 'Our rules for minutes should also include removing the transcript - we already just base our minutes on fragments': minutes rest on fragments and the transcript is removed once minutes are approved, so the record is the group's minutes and not the recording; dissent and challenge ride in a decision's 'why' for now, naming rules are gathered into one rule, and approval is the governance package's ratification process. (3) 'Getting people to sit on boards of assisications is a real problem': a touching concern about getting people to serve on a group's board; it sits at the edge of the domain (the group's own life) and does not by itself change the definition.\n\n**Proposed.** Help a group hold its meetings and keep its own record of what it decided and why, so every decision can be traced back to the conversation it came from and the record stays in the group's hands. Minutes, the decision log and the action list are tailored to the group's context (a regulated financial body has its own rules and tabular outputs). Minutes rest on fragments, so the transcript is removed once they are approved, and dissent and challenge are carried with the decision's why.\n\n**Depth.** Three new vignettes, all 2026-12-01, from one conversation: two are retells of the first minutes-protocol run on a second organisation (the DSGM Risk and Compliance Committee, FCA-regulated), one only touches the domain (board recruitment for associations). Context tailoring and transcript removal are new concerns, recurrence not yet shown; the board-seat remark is a single, thin touch that should not shape the statement until it recurs.\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-07T06:12:37.171714771+00:00",
+  "updatedAt": "2026-12-07T06:12:37.171724644+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

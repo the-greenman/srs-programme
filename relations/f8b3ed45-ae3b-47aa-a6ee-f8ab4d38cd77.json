@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "f8b3ed45-ae3b-47aa-a6ee-f8ab4d38cd77",
+  "relationType": "evidences",
+  "sourceInstanceId": "d281e60b-a91f-4e6b-8c4d-93f9513d589c",
+  "targetInstanceId": "aff8bc37-ca8d-4d03-99d6-a2fb36c699ab",
+  "createdAt": "2026-12-07T06:12:02.992176743+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"These should all become part of the same original argument graph.\""
+}

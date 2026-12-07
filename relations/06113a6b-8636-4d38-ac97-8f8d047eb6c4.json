@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "06113a6b-8636-4d38-ac97-8f8d047eb6c4",
+  "relationType": "evidences",
+  "sourceInstanceId": "178f5687-5756-47f6-b83e-cc28f04c299a",
+  "targetInstanceId": "1c40d304-ee03-4da7-bd87-d3c128fa83b1",
+  "createdAt": "2026-12-07T06:11:54.267616428+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"select and highlight elements and an agent can see my selection\""
+}
