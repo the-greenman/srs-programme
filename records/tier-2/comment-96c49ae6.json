@@ -1,0 +1,18 @@
+{
+  "instanceId": "96c49ae6-b99b-4ee9-a277-bee383860f95",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Owner, session 2026-12-07 (accepted): \"Our integers have a defined limit.\""
+  },
+  "createdAt": "2026-12-07T17:00:15.785336123+00:00",
+  "updatedAt": "2026-12-07T17:00:15.785339338+00:00",
+  "createdBy": {
+    "kind": "human",
+    "id": "human:the-greenman",
+    "name": "Peter Brownell"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
