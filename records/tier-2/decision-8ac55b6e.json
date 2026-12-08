@@ -1,0 +1,30 @@
+{
+  "instanceId": "8ac55b6e-fc03-484b-aa8d-f3abe947be18",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "May the WG Third-party ready queue take srs#1012 (uniqueness beyond the instance id), an exploration that ends in a recommended design shape, with no ruling behind it?",
+    "decision_question": "srs#1012 asks for a written exploration of whether a package may declare that a combination of fields is unique among a Type's records, and recommends a shape (an identity key on the Type, a rule kind, or a process rule). May the group's builder take it, or is choosing a shape new normative meaning that is the owner's?",
+    "context": "Problem: srs#1012 (Answers SP-163, a data design cannot be carried whole into SRS) is labelled ready and wg:third-party-ready, but it names no ruling (Ruling: none) and its acceptance is a recommended design shape, then an RFC request or a closing note. The builder's mandate is to execute a recorded ruling or do non-normative work; a recommendation on whether uniqueness is meaning or engine policy is Door 2 (new normative meaning), and it carries requires-spec-rfc and question labels.\nWhy it matters: a third party porting a schema cannot say a field combination must be unique, so the rule hides in the engine. Whether SRS owns that rule decides what packages can promise. It touches the compass's meaning-versus-policy line.\nOptions and consequences: (1) Owner rules the principle first (uniqueness is meaning, or is policy); the builder then writes the exploration against that ruling, and the RFC drafter takes any RFC. (2) Route srs#1012 to the RFC drafter as an RFC request, whose Charter Check is the exploration; the builder does nothing. (3) Let the builder write the exploration as a comment with no recommendation, only the evidence (which first-party Types would declare a key), leaving the choice open. (4) Do nothing: the issue stays ready and nobody takes it.\nRecommendation: option 2, with the evidence list from option 3 folded into the RFC's Charter Check.\nAction needed: decide.\nUrgency: low; the queue has no other ready item that is not blocked (srs-rust#1510 is blocked), so the group idles meanwhile.\nAnswers: SP-163",
+    "friction": "The queue's only unblocked ready item carries no ruling. The builder brief forbids taking work that makes or changes a ruling, so the run stopped. Without a decision the item keeps being picked by every merge event and skipped each time.",
+    "alternatives_considered": "1. Owner rules the principle, builder then explores against it. 2. Route to the RFC drafter as an RFC request. 3. Builder writes an evidence-only comment, no recommendation. 4. Do nothing.",
+    "key_requirements": "Builder never makes or changes a ruling; an exploration that recommends a shape is Door 2; the group's queue should not hold an item no member may take.",
+    "decision_statement": "Route srs#1012 to the RFC drafter as an RFC request (drop wg:third-party-ready from it, label it rfc-request), carrying the evidence list into the Charter Check. The builder takes no part until a ruling exists.",
+    "rationale": "Choosing between an identity key, a rule kind and a process rule is new normative meaning (Door 2), which the RFC process handles with its Charter Check; the builder executes rulings, it does not make them.",
+    "revisit_when": "An RFC on uniqueness is accepted, or the group's charter widens to explorations.",
+    "next_steps": "If approved: relabel srs#1012 rfc-request and remove wg:third-party-ready; the RFC drafter drafts. If option 1: owner states the principle in a session, builder takes the issue after.",
+    "owner": "human:the-greenman",
+    "status": "proposed"
+  },
+  "lifecycleState": "proposed",
+  "createdAt": "2026-12-08T05:12:52.912382217+00:00",
+  "updatedAt": "2026-12-08T05:12:58.946391543+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
