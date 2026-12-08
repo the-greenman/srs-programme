@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "545b1bb8-2bee-49ee-b6ff-fefea0b6dada",
+  "relationType": "evidences",
+  "sourceInstanceId": "d215054f-4739-49c6-a4f7-fc86cd4c1fd3",
+  "targetInstanceId": "54d9deb7-c537-4861-8ddb-09da53a01a49",
+  "createdAt": "2026-12-07T06:12:01.499878340+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"Can an argument be settled? Is an argument just a hypothesis that can be countered at any time?\""
+}

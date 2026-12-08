@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "ca506efc-361a-4381-bcab-f9d508b9029b",
+  "relationType": "evidences",
+  "sourceInstanceId": "d281e60b-a91f-4e6b-8c4d-93f9513d589c",
+  "targetInstanceId": "54d9deb7-c537-4861-8ddb-09da53a01a49",
+  "createdAt": "2026-12-07T06:12:02.422312730+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"I dont really want to end up with copies of the argument everywhere\""
+}

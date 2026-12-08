@@ -1,0 +1,18 @@
+{
+  "instanceId": "d4d9685e-27f8-4f6c-af1c-83724d09e15e",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Owner, session 2026-12-07 (ratified): \"This means that we need to provide the tools to effectively review changes.\""
+  },
+  "createdAt": "2026-12-07T16:59:18.498817039+00:00",
+  "updatedAt": "2026-12-07T16:59:18.498820021+00:00",
+  "createdBy": {
+    "kind": "human",
+    "id": "human:the-greenman",
+    "name": "Peter Brownell"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

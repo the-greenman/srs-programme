@@ -11,7 +11,7 @@
     "friction": "Each divergence stops at the owner as its own escalation, so the Third-party-ready group cannot file the fix until a session rules, and the session is asked an operational question it has already answered twice in substance (SP-113: the owner is the single sink). C-017 waited from 2026-12-01 to be recorded, and was then commented back as the wrong kind of decision. Meanwhile a third party who follows the spec's wider wording gets behaviour the engine silently ignores.",
     "alternatives_considered": "A. Existing data decides (proposed): the reading that every existing repository already satisfies becomes the rule; the spec is revised (Door 3) to say only that, and the engine reports the other reading with a named diagnostic instead of ignoring it. A wider reading returns only through an RFC with a current user. Takes off the table: any affordance the spec promised but no implementation or corpus used (packageRef.path to elsewhere, numeric cardinalities), until someone needs it and writes the RFC. Keeps: no data migration, no new engine capability, each case filed by the group without an owner stop.\nB. The text decides: the engine is brought up to whatever the spec says. Takes off the table: using the spec to shrink; every over-promise in the text becomes implementation debt that every client and third-party engine must also carry; two ways to do one thing survive wherever the text offered two (against one way over many). Keeps: the spec never moves backwards.\nC. The engine decides: whatever srs-rust does is written into the spec. Takes off the table: spec independence, the foundational constraint; a third-party implementation then follows a moving target defined by one codebase's accidents, including bugs (C-013 is a bug, not a design).\nD. Case by case (status quo): each divergence is escalated and ruled alone. Takes off the table: nothing structural; it keeps the owner as the stop for every case in the inventory, and leaves no rule a group or third party can apply without asking.",
     "key_requirements": "The spec stays valid without any implementation (foundational constraint). One way over many (Conformance cell). Nothing is silently ignored: the losing reading is reported, never dropped (89d74184). Decisions are settled by principle before they reach the owner (f940e488). Scope: what the specification defines (definitions, manifest, formats, engine behaviour); the instance layer keeps ba478783. Trade-off accepted: a reader who built on the wider wording, if any exists, gets a diagnostic rather than support; none is known.",
-    "decision_statement": "When the specification and the reference implementation disagree, the reading every existing repository already satisfies becomes the rule and the other reading is reported, unless a current user needs the wider reading, which then comes through an RFC.",
+    "decision_statement": "When the specification and the reference implementation disagree, the reading every existing repository already satisfies becomes the rule and the other reading is reported, unless a current user needs the wider reading, which then comes through an RFC. The reading must align with the principles: a reading that is an error is never ratified, however many repositories satisfy it.",
     "rationale": "A over B and C because it is the only option that keeps both the spec's independence and one way per goal without new engine work or data migration; it is what the two earlier cases chose in substance, so it codifies practice rather than inventing it. A over D because the inventory holds more cases of the same shape and each one costs an owner stop for an answer that is already known. The 'unless' clause keeps the door open: a wider reading is not refused for ever, only until someone needs it.",
     "revisit_when": "A divergence arises where existing repositories satisfy different readings, so 'what existing data meets' names no single reading; or a third party reports having built on a wider reading this rule removed; or, after five cases decided under it, one is reversed.",
     "next_steps": "On ratification: b7ce7400 (C-017) is set aside as the result of applying this rule, and the group files the srs Door 3 revision of the PackageRef shape and the srs-rust diagnostic, citing this decision (de6b88c5). Other inventory items of this shape (C-013, C-018) are filed the same way.",
@@ -19,13 +19,13 @@
     "status": "proposed",
     "decision_kind": "preference"
   },
-  "lifecycleState": "proposed",
+  "lifecycleState": "ratified",
   "tags": [
     "boundary:spec-conformance",
     "topic:third-party-ready"
   ],
   "createdAt": "2026-12-04T08:33:59.592392346+00:00",
-  "updatedAt": "2026-12-04T08:33:59.592393905+00:00",
+  "updatedAt": "2026-12-07T16:58:43.942601171+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"

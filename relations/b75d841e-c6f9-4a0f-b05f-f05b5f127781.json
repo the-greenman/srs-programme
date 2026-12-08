@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "b75d841e-c6f9-4a0f-b05f-f05b5f127781",
+  "relationType": "evidences",
+  "sourceInstanceId": "11619e36-9d39-4159-bf41-be09358dc73e",
+  "targetInstanceId": "588c14ba-0820-484e-87c7-ca75dbb913ff",
+  "createdAt": "2026-12-07T06:11:46.598238561+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · retells · \"A decision needs to exist at the level where it matters and removes future options.\""
+}

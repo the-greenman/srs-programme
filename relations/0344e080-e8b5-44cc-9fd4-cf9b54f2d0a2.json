@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "0344e080-e8b5-44cc-9fd4-cf9b54f2d0a2",
+  "relationType": "evidences",
+  "sourceInstanceId": "888379a0-2a7e-4eb3-b209-daa4bd3eb828",
+  "targetInstanceId": "1e24b96d-5afc-45d5-8256-3321a99b6c27",
+  "createdAt": "2026-12-07T06:11:56.796995798+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-07 · touches · \"We don't get to affirm an argument, it probably is never done.\""
+}
