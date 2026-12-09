@@ -1,0 +1,29 @@
+{
+  "instanceId": "99817e83-982c-41b1-be8f-9351f1edcbb7",
+  "typeId": "6f46d6ff-dd8b-4a7e-b957-d6be32bfa7d9",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "session",
+  "fieldValues": {
+    "title": "Session 2026-12-09 17:30 UTC: SemanticOps",
+    "held_at": "2026-12-09T17:30:25Z",
+    "convened": "ad-hoc",
+    "session_status": "ended",
+    "summary": "Session 2026-12-09 17:30 UTC: SemanticOps\nAttendees: Owner\n- Ratified: Any instance may be an anchor [50f4761d]\n- Ratified: A repository keeps semantic lineage, not content history [64fab326]\n- Ratified: A Presentation shows the current state [67748880]\n- Ratified: A record for each of the six capacities [69d86ea5]\n- Ratified: A property nothing has used is retired [74e9dd36]\n- Ratified: A ratified decision that calls for work has its issue before the session closes [7939044c]\n- Ratified: A container's anchor is the context of its meaning; its home is where it is placed [a361e33d]\n- Ratified: The owner is asked only what the owner can review [d1aa198b]\nActs in the order taken (UTC):\n- 17:49:42Z ratify: Any instance may be an anchor [50f4761d] (Decisions since the last session 1 of 8, record updated 2026-12-04T14:37:52.725045735+00:00)\n- 17:49:57Z ratify: A repository keeps semantic lineage, not content history [64fab326] (Decisions since the last session 2 of 8, record updated 2026-12-04T09:10:11.607946347+00:00)\n- 17:50:09Z ratify: A Presentation shows the current state [67748880] (Decisions since the last session 3 of 8, record updated 2026-12-04T09:10:27.186906994+00:00)\n- 17:50:26Z ratify: A record for each of the six capacities [69d86ea5] (Decisions since the last session 4 of 8, record updated 2026-12-09T17:19:37.945214780+00:00)\n- 17:50:30Z ratify: A property nothing has used is retired [74e9dd36] (Decisions since the last session 5 of 8, record updated 2026-12-04T09:53:44.101338411+00:00)\n- 17:50:37Z ratify: A ratified decision that calls for work has its issue before the session closes [7939044c] (Decisions since the last session 6 of 8, record updated 2026-12-09T17:14:34.799584450+00:00)\n- 17:50:39Z ratify: A container's anchor is the context of its meaning; its home is where it is placed [a361e33d] (Decisions since the last session 7 of 8, record updated 2026-12-04T14:38:20.791453686+00:00)\n- 17:50:40Z ratify: The owner is asked only what the owner can review [d1aa198b] (Decisions since the last session 8 of 8, record updated 2026-12-09T17:14:34.609276660+00:00)"
+  },
+  "createdAt": "2026-12-09T17:50:48.320420644+00:00",
+  "updatedAt": "2026-12-09T17:50:48.320422172+00:00",
+  "createdBy": {
+    "kind": "human",
+    "id": "human:the-greenman",
+    "name": "Peter Brownell"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json",
+  "sourceRefs": [
+    {
+      "sourceType": "repository-document",
+      "sourceId": "5e0392b4-c47d-4469-b902-af1cf5e0342f",
+      "sourceRole": "attaches"
+    }
+  ]
+}
