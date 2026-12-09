@@ -1,0 +1,29 @@
+{
+  "instanceId": "16c22d8c-a516-4e55-a9ee-db57a3d3ae63",
+  "typeId": "6f46d6ff-dd8b-4a7e-b957-d6be32bfa7d9",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "session",
+  "fieldValues": {
+    "title": "Session 2026-12-09 17:13 UTC: SemanticOps",
+    "held_at": "2026-12-09T17:13:46Z",
+    "convened": "ad-hoc",
+    "session_status": "ended",
+    "summary": "Session 2026-12-09 17:13 UTC: SemanticOps\nAttendees: Owner\n- Received: WG Agent-supported editor report 2026-12-04\n- Received: WG Agent-supported editor report 2026-12-05\n- Received: WG Agent-supported editor report 2026-12-06\n- Received: WG Agent-supported editor report 2026-12-08\n- Received: WG Agent-supported editor report 2026-12-09\n- Received: WG Third-party ready report 2026-12-04\n- Received: WG Third-party ready report 2026-12-05\n- Received: WG Third-party ready report 2026-12-06\n- Received: WG Third-party ready report 2026-12-07\n- Received: WG Third-party ready report 2026-12-08\n- Received: WG Third-party ready report 2026-12-09\n- Ratified (escalation accepted): May the WG Third-party ready queue take srs#1012 (uniqueness beyond the instance id), an exploration that ends in a recommended design shape, with no ruling behind it? [8ac55b6e]\nActs in the order taken (UTC):\n- 17:14:39Z receive: WG Agent-supported editor report 2026-12-04 [4ef85de8] (Reports 1 of 11)\n- 17:14:40Z receive: WG Agent-supported editor report 2026-12-05 [85044790] (Reports 2 of 11)\n- 17:14:40Z receive: WG Agent-supported editor report 2026-12-06 [f47ee49f] (Reports 3 of 11)\n- 17:14:40Z receive: WG Agent-supported editor report 2026-12-08 [4f33d061] (Reports 4 of 11)\n- 17:14:41Z receive: WG Agent-supported editor report 2026-12-09 [7703d3e9] (Reports 5 of 11)\n- 17:14:42Z receive: WG Third-party ready report 2026-12-04 [4f5e6ba7] (Reports 6 of 11)\n- 17:14:42Z receive: WG Third-party ready report 2026-12-05 [9eff6ef4] (Reports 7 of 11)\n- 17:14:43Z receive: WG Third-party ready report 2026-12-06 [2140be1c] (Reports 8 of 11)\n- 17:14:43Z receive: WG Third-party ready report 2026-12-07 [5e7ecd92] (Reports 9 of 11)\n- 17:14:43Z receive: WG Third-party ready report 2026-12-08 [2de471c6] (Reports 10 of 11)\n- 17:14:45Z receive: WG Third-party ready report 2026-12-09 [41244c9e] (Reports 11 of 11)\n- 17:15:18Z accept: May the WG Third-party ready queue take srs#1012 (uniqueness beyond the instance id), an exploration that ends in a recommended design shape, with no ruling behind it? [8ac55b6e] (Decisions for this session 1 of 1, record updated 2026-12-08T05:12:58.946391543+00:00)"
+  },
+  "createdAt": "2026-12-09T17:15:27.733732492+00:00",
+  "updatedAt": "2026-12-09T17:15:27.733736370+00:00",
+  "createdBy": {
+    "kind": "human",
+    "id": "human:the-greenman",
+    "name": "Peter Brownell"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json",
+  "sourceRefs": [
+    {
+      "sourceType": "repository-document",
+      "sourceId": "73018a2b-08b5-46a5-aafb-1f172d5acc3c",
+      "sourceRole": "attaches"
+    }
+  ]
+}
