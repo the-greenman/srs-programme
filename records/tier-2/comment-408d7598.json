@@ -1,0 +1,17 @@
+{
+  "instanceId": "408d7598-3e6b-4465-97f2-3575c4225561",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Owner, session 2026-12-07 (srs-programme#739): \"a boundary is a domain. We should set up a task to review how we can implement the same system across different repo. we will keep experimenting, we have a lot of gathered data here.\""
+  },
+  "createdAt": "2026-12-07T17:01:14.815754519+00:00",
+  "updatedAt": "2026-12-07T17:01:14.815756858+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

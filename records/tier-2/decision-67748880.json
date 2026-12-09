@@ -1,0 +1,34 @@
+{
+  "instanceId": "67748880-ee6d-4933-a943-4057c02a1e26",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "A Presentation shows the current state",
+    "decision_question": "Does a Presentation promise a consistent, reproducible document, which would need pinned references, or does it show the repository's current state?",
+    "context": "The owner agreed on 2026-12-04 (vignette d49160f7, conversation container 602be94f), answering D2: RFC-058 Open Question 1b, which blocks the sections RFC of Revision 13 (srs#1066). Part L1 of the approved design says a filter names a Type 'pinned where an exact version is meant'. RFC-058 gives the uses as 'a migration or an audit'. rfc-decision-92d2da05 defines the chain: a Composition defines how records compose; a Presentation is the repository's declared commitment to render a Composition in a format; a Projection is the produced artefact. A Presentation already names its Composition by bare id, which resolves to the highest installed version (RFC-055), so the chain is current-state end to end. A pinned Type reference in a filter cannot make a document reproducible, because the records it selects are live: state mutates and successors arrive. The migration and audit uses are questions about the present ('which records are still bound to version 2?'), answered by testing the record's own typeVersion.\n\nPrecedent consulted: rfc-decision-92d2da05 (Composition, Presentation, Projection); rfc-decision-c8704763 (corollary: instances pin; presentation and dispatch follow lineage or keyed; nothing else absorbs a version bump); rfc-decision-024d3515 (lineage resolves to the highest installed version); premise 64fab326 (a repository keeps semantic lineage, not content history); da1785d7 (stored references name definitions by id).",
+    "friction": "The sections RFC cannot be drafted while the approved design and c8704763's corollary disagree on whether a Composition may pin. Allowing it would promise a reproducibility the live repository cannot deliver, and make Compositions break on every Type bump.",
+    "alternatives_considered": "A. A Presentation shows current state; moments are kept as Projections (agreed by the owner). A Type in a stored filter is a lineage reference; selecting records by version is a test on the record's typeVersion. Takes off the table: pinned references inside Compositions; and reproducibility as a property of a Presentation. Keeps: c8704763's corollary unchanged; the migration and audit uses, as tests.\nB. Pinned Type references allowed in stored filters, as part L1 is worded. Takes off the table: c8704763's guarantee that only instances absorb a version bump (Compositions start breaking on Type bumps); and it promises a reproducibility it cannot provide while records stay live.\nC. Reproducible Presentations: pin the Composition and the Types, and freeze the record set. Takes off the table: the live view; every Presentation becomes an edition, which is the job Projections and archives already do.",
+    "key_requirements": "The Reference taxonomy's corollary (c8704763). One home per job: moments are artefacts (premise 64fab326). The migration and audit uses stay expressible.",
+    "decision_statement": "A Presentation shows the repository as it is now; selecting records by version is a test on the record, and a document fixed at a moment is kept as an artefact, never by pinning a reference inside a Composition.",
+    "rationale": "The chain is already current-state end to end, and a pinned filter over live records cannot be exact. Treating 'this exact version' as a test on the record keeps both what the approved design wanted and the taxonomy's corollary, with no new reference strength.",
+    "revisit_when": "A real case needs a Presentation to stay fixed while its repository changes and an artefact cannot serve it; or the version test proves unable to express a migration or audit query.",
+    "next_steps": "RFC-058 drops the pinned form from Type references in filters and adds a version test on the record. The sections RFC (RFC 3) is drafted on this basis. If published editions are needed, how a Projection keeps its provenance is a separate decision.",
+    "owner": "Owner role (SemanticOps)",
+    "status": "proposed",
+    "decision_kind": "design"
+  },
+  "lifecycleState": "proposed",
+  "tags": [
+    "boundary:spec-references",
+    "topic:third-party-ready"
+  ],
+  "createdAt": "2026-12-04T09:10:11.797338732+00:00",
+  "updatedAt": "2026-12-04T09:10:27.186906994+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

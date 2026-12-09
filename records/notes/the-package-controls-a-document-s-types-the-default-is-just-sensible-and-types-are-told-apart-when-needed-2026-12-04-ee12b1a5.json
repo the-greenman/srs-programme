@@ -1,0 +1,20 @@
+{
+  "instanceId": "ee12b1a5-f656-4e18-8bc8-6ecdfa447a38",
+  "title": "The package controls a document's types; the default is just sensible, and types are told apart when needed (2026-12-04)",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Owner's words",
+      "content": "Its ok if this is package controlled. We will need to be able to define what kind of document we are actually creating. So we just communicate the default clearly. (It needs to just be sensible. most people wont need to know it in detail. They just need to be able to tell what the different types are when they need them.\n\nread only records are a good idea for unknown types."
+    }
+  ],
+  "createdAt": "2026-12-04T14:51:38.090612419+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

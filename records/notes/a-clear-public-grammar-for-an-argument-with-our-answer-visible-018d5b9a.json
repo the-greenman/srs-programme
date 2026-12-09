@@ -1,0 +1,23 @@
+{
+  "instanceId": "018d5b9a-0a47-450b-9312-7054c231d72d",
+  "title": "A clear public grammar for an argument, with our answer visible",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "content": "yes. lets make a clear public grammar... and allow us to see our answer."
+    },
+    {
+      "name": "context",
+      "content": "Owner, 2026-12-07, agreeing to a five-word reader grammar for walking an argument in a meeting (step, because, but, our answer, strength) and to the lab argument view srs-web#846 not being merged but succeeded by a view built on the argument 2.0 form. 'Our answer' was missing from the lab view because the reply has two carriers in The argument system (the challenges link and answers)."
+    }
+  ],
+  "createdAt": "2026-12-07T14:09:56.474953421+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

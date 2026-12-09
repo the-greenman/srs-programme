@@ -1,0 +1,24 @@
+{
+  "instanceId": "0cffbcf6-3922-4e91-a8e6-2d62edbfbdab",
+  "title": "2026-12-04 · One system, to explain the methodology; the one-line rule began with the spec",
+  "tags": [
+    "vignette",
+    "argument-foundation"
+  ],
+  "sections": [
+    {
+      "name": "verbatim",
+      "content": "1. yes. We need to cleanly explain and communicate the methodology. One system is essential.\n5. yes. I need each to have a summary that we can refine to ensure that it's easy to understand.\n6. retire and rewrite. The one line rule has been applied universally when it began as a rule for the srs spec."
+    },
+    {
+      "name": "context",
+      "content": "The owner's rulings on muDemocracy.org#545: (1) one claim type with a role field for every causal step; (5) summary as a length-limited field on each claim; (6) retire 'Reading order is one line' and rewrite 'Outline shape'."
+    }
+  ],
+  "createdAt": "2026-12-04T14:36:25.354718787+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

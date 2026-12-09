@@ -1,0 +1,34 @@
+{
+  "instanceId": "d1aa198b-816f-4203-b674-4a42edc19ffc",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "The owner is asked only what the owner can review",
+    "decision_question": "What may the programme ask the owner to review, merge, answer or acknowledge?",
+    "context": "Merge rights follow decision mode and door (decision 949ae72d), and a working group pauses when its cycle reports go unacknowledged. On 2026-12-09 the desk held, for one owner: 11 unreceived cycle reports pausing both groups, 5 owner-merge pull requests, 24 needs-input issues (oldest 139 days), 14 assigned issues and 5 exercises. In the 14 days before, 46 of 280 merged pull requests needed the owner. Of the 5 open owner merges the desk itself called 2 misclassified (they ask nothing), and one asked whether directory removal should be a new Vfs method. The bug fixer's 15 stopped claims are each a question to the owner; clerk#305 asked which of two code designs to take and waited 15 days. The owner's words, 2026-12-09 (vignette d5a3512e): 'If I am not able to actually review a thing, I cannot be asked to review a thing.'",
+    "friction": "Every stop defaults to the owner, including questions the owner has no way to judge from where they are: a code design, a diff, a daily report with nothing in it for them. The ask cannot be met, so it waits, and the work behind it waits with it. Nothing gets done unless the owner sits at a keyboard driving a process meant to run without them.",
+    "alternatives_considered": "(a) Ask the owner only what the owner can judge from the ask itself; a role that can review the rest decides it and reports (recommended): leads to a short desk of questions about meaning, product, policy and one-way doors, with code and routine acknowledgement settled by reviewer quorum.\n(b) Keep every ask, and let silence count as consent after a set time: leads to work moving, and to reviews recorded under the owner's name that never happened.\n(c) Keep every ask and give the owner better tools to answer faster (phone, one tap): leads to faster answers to questions the owner still cannot judge.\n(d) Do nothing: leads to both groups pausing whenever the owner is away, and to a desk that grows faster than it is cleared.",
+    "key_requirements": "An ask reaches the owner only if all hold: it is about meaning, product, policy, priority, money, a new dependency or a one-way door; it states the question, the options and a recommendation; and it can be answered without reading a diff. An ask that fails this goes to the role that can review it, and the owner sees the outcome in a report. A report that carries nothing for the owner asks for no receipt. The owner keeps the power to call anything in. This narrows the pause of decision 1f65883b: a group still stops new work when reports that do carry something for the owner go unread.",
+    "decision_statement": "The owner is asked to review only what the owner can judge from the ask itself; anything else is decided by a role that can review it, and reported.",
+    "rationale": "A review that cannot happen protects nothing and stops everything behind it. Option (b) keeps work moving by pretending the review took place, which is worse than not asking. Sending each question to a role able to answer it keeps a real check on every change and leaves the owner the questions only the owner can answer.",
+    "revisit_when": "A change decided without the owner has to be reverted because it carried a question of meaning or policy that nobody raised; or the desk still holds asks older than seven days after two cycles under this rule.",
+    "owner": "Programme owner",
+    "status": "proposed",
+    "decision_kind": "policy"
+  },
+  "lifecycleState": "proposed",
+  "tags": [
+    "suggestion",
+    "topic:flow",
+    "topic:decision-practice"
+  ],
+  "createdAt": "2026-12-09T17:14:34.609274641+00:00",
+  "updatedAt": "2026-12-09T17:14:34.609276660+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

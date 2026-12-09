@@ -1,0 +1,34 @@
+{
+  "instanceId": "74e9dd36-bc39-4d0e-9073-522ca460210d",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "A property nothing has used is retired",
+    "decision_question": "When the standard has a property that nothing reads and whose stored values say nothing new, does it keep the property or retire it?",
+    "context": "The owner, 2026-12-04 (vignette aa9e86bf, conversation container 602be94f), on D4 (RFC-059 Open Question 2: does a container keep `namespace`?): \"if we have never used the namespace, then we can retire\". RFC-059 recommended keeping it, optional and with no behaviour, because removing it 'is a loss of data' and 'keeping it forecloses nothing'.\n\nThe owner's condition, tested the same day:\n- Stored values. 68 container namespaces across every served repository, and every one equals its repository's own manifest namespace. They say nothing the manifest does not.\n- Readers. No code reads a container's namespace to decide anything. srs-rust passes it through create and update (container_service.rs). The clerk's charter command writes 'com.semanticops.programme' (lib/adapters/charter.mjs:41). srs-web does not read it.\n- Meaning. Under a361e33d, a container's identity is its anchor and its purpose record, and its `name` is its place in a path. A namespace, which says whose definition something is, has no job on a container.\n\nPrecedent consulted: 2e627ab1 (several features for one goal become one way); ff8d06ee (same form at every level); 85dedac1 (a field the engine ignores is not kept silently); 2e0cd70a (carry meaning you do not recognise: here the values are recognised and repeat the manifest, so nothing is lost); principle 7a97d3a5 (define the part first); a361e33d (anchor and home).",
+    "friction": "An optional property with no behaviour invites meaning it does not have. Tools and agents keep writing it (the charter command does), and a third party reading the schema must guess what it is for. This is the 'several forms per capability' drift the consistency programme (srs#1060) is removing.",
+    "alternatives_considered": "A. Retire a property once it is shown unused: no reader acts on it, and its stored values add nothing (chosen). For the container namespace: removed at revision 13; the migration drops the 68 values, which the manifest already holds; writers stop setting it. Takes off the table: container namespaces as data that means something, until a need is shown and an RFC brings one back.\nB. Keep unused optional properties (RFC-059's recommendation). Takes off the table: one form per job; the property keeps inviting meaning, and every reader of the schema meets it.\nC. Give the property a job (for example, scope for name uniqueness). Takes off the table: a single path model for naming containers; and it invents a requirement no user has asked for.",
+    "key_requirements": "The test must be checkable: no code path reads the property for behaviour, and its stored values carry no information beyond what another property already holds. Nothing meaningful is lost: the values are recoverable from the manifest. Retirement goes through a data revision and a migration, never silently.",
+    "decision_statement": "A property that no reader acts on, and whose stored values add nothing, is retired at the next data revision rather than kept as optional.",
+    "rationale": "An optional property with no behaviour is not harmless: it is a second form that invites meaning, and writers keep filling it. Retiring it once the test shows it unused costs nothing, because its values add nothing, and it removes a question every reader of the standard would otherwise ask. If a real need appears, an RFC brings the property back with a job.",
+    "revisit_when": "A retired property is asked for again with a concrete use; or the unused test retires something that a third-party tool turns out to have relied on.",
+    "next_steps": "RFC-059 Open Question 2 is answered: `namespace` is removed from container.json at revision 13, and the migration drops it. The clerk's charter command stops writing it. The same test can be applied to other optional properties in the revision-14 forms work.",
+    "owner": "Owner role (SemanticOps)",
+    "status": "proposed",
+    "decision_kind": "policy"
+  },
+  "lifecycleState": "proposed",
+  "tags": [
+    "boundary:spec-containers",
+    "topic:third-party-ready"
+  ],
+  "createdAt": "2026-12-04T09:53:44.101336793+00:00",
+  "updatedAt": "2026-12-04T09:53:44.101338411+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

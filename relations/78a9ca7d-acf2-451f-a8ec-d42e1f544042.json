@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "78a9ca7d-acf2-451f-a8ec-d42e1f544042",
+  "relationType": "com.semanticops.method/governs",
+  "sourceInstanceId": "7a97d3a5-1ab9-44e6-adc9-95fd2c9e9be1",
+  "targetInstanceId": "668bd945-d5b3-40c7-8fba-3678fcffee4b",
+  "createdAt": "2026-12-09T17:24:49.381566990+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "notes": "Suggested 2026-12-09 to complete a suggested principle: its context says the decision is then recorded as a standing rule rather than a point-in-time choice."
+}

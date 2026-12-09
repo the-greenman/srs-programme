@@ -1,0 +1,26 @@
+{
+  "instanceId": "6a946940-cb6c-473e-a04c-0b9231e68481",
+  "title": "Many answers come from defining the meaning of a thing: we can't decide while the meaning of the part is not fixed; a principle for SemanticOps in general (2026-12-04)",
+  "tags": [
+    "vignette",
+    "topic:decisions",
+    "topic:meaning"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner, verbatim",
+      "content": "So this is something we should probably keep track of in our programme. \n\nMany of these answers come from defining the meaning of a thing. We can't make a decision because the meaning of the part is not properly fixed. \n\nThis is something that we should pay attention to in the spec... Or at least in our semantic later beneath the spec. \n\nIt's a good principle for semanticops in general"
+    },
+    {
+      "name": "occasion",
+      "content": "Said after D2 was settled by first fixing what a Presentation is (rfc-decision-92d2da05: a declared commitment to render, current state), and D1 by fixing what SRS's stored form is for (premise 76c38b0b). In both, the open question dissolved once the meaning of the part was stated. D3 (may an anchor be added later) waits on the same thing: what an anchor means to a container's identity."
+    }
+  ],
+  "createdAt": "2026-12-04T09:11:56.242688195+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

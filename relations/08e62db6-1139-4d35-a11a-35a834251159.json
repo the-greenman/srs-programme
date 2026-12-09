@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "08e62db6-1139-4d35-a11a-35a834251159",
+  "relationType": "depends-on",
+  "sourceInstanceId": "67748880-ee6d-4933-a943-4057c02a1e26",
+  "targetInstanceId": "64fab326-ae6a-4c71-a562-174f742c5dd1",
+  "createdAt": "2026-12-04T09:10:27.681797588+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "notes": "D2 rests on the premise that moments are artefacts outside the live repository."
+}

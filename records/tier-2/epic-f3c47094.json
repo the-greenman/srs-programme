@@ -1,0 +1,23 @@
+{
+  "instanceId": "f3c47094-08d2-4b07-901a-a86af0c28006",
+  "typeId": "c2ec9c8a-b36b-4b19-940f-374b338e30a6",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "epic",
+  "fieldValues": {
+    "title": "One argument foundation for muSrs",
+    "issue_ref": [
+      "muDemocracy.org#544"
+    ]
+  },
+  "tags": [
+    "topic:argument"
+  ],
+  "createdAt": "2026-12-04T14:28:35.160520276+00:00",
+  "updatedAt": "2026-12-04T14:28:35.160522021+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

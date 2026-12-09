@@ -1,0 +1,28 @@
+{
+  "instanceId": "a14fb3ea-eab2-44ef-a16a-ebf0301dee83",
+  "title": "2026-12-09 · Conversation: the muDemocracy site editor's state, and local opinionated editors on a core",
+  "tags": [
+    "conversation",
+    "topic:site-editor",
+    "topic:editor-layers",
+    "topic:mudemocracy-website"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "label": "Narrative",
+      "content": "The owner needs to update the muDemocracy website and asked for a review of the site editor's state after the abstraction into srs-web (muDemocracy.org#413/#418, srs-web#694). In reviewing it, they proposed that a pattern may emerge: a local, opinionated editor built on top of a core codebase."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "Opened by Claude Code, 2026-12-09."
+    }
+  ],
+  "createdAt": "2026-12-09T15:24:45.268770013+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

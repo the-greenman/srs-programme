@@ -1,0 +1,34 @@
+{
+  "instanceId": "7939044c-1b02-40f6-9192-6d686c23795b",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "A ratified decision that calls for work has its issue before the session closes",
+    "decision_question": "How does a ratified decision reach the work that carries it out?",
+    "context": "A session ratifies decisions and writes minutes. Follow-up work is meant to be a linked issue (owner ruling D3), but nothing creates or checks that issue. Decision 1f65883b (a paused group finishes work in flight) was ratified on 2026-11-24 with next steps naming the charters, group-state, claim and upkeep. No issue cited it. On 2026-12-09 both groups were paused under the old rule, and clerk#326 was filed 15 days late, by hand. Problems SP-02 (rulings are made but never executed) and SP-104 (a ratified rule and the practice say opposite things, and nothing notices) already name this.",
+    "friction": "The owner spends a session deciding, and the decision changes nothing. The same stall returns, and the owner is asked again about something already settled.",
+    "alternatives_considered": "(a) Ratifying a decision that calls for work files its issue in the same act, and a check reports any ratified decision with no issue citing it (recommended): leads to every ruling having a place in the queue the moment it is made.\n(b) A periodic audit finds ratified decisions with no issue and files them: leads to rulings waiting up to one audit period, and to an agent guessing the work from the decision text.\n(c) The agent clerking the session is told to file issues by its brief: leads to what happens now, where it depends on the agent remembering.\n(d) Do nothing: leads to rulings that sit until the owner notices the stall they were meant to end.",
+    "key_requirements": "The issue is filed by the tool, not by memory. A decision that calls for no work says so, and that is recorded. The issue cites the decision id, so the check is a search. The owner is not asked to write or review the issue.",
+    "decision_statement": "Every ratified decision that calls for work has an open issue citing it before its session closes.",
+    "rationale": "A ruling with no issue is invisible to every agent that builds. Filing at ratification costs one step at the moment the work is clearest; an audit afterwards has to reconstruct it. The check makes a miss visible within a day.",
+    "revisit_when": "Issues filed at ratification are closed unbuilt because the decision text was not enough to act on; or the check still finds ratified decisions with no issue after two cycles.",
+    "owner": "Programme owner",
+    "status": "proposed",
+    "decision_kind": "policy"
+  },
+  "lifecycleState": "proposed",
+  "tags": [
+    "suggestion",
+    "topic:flow",
+    "topic:decision-practice"
+  ],
+  "createdAt": "2026-12-09T17:14:34.799582866+00:00",
+  "updatedAt": "2026-12-09T17:14:34.799584450+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

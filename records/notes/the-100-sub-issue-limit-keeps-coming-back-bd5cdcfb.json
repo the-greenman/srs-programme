@@ -1,0 +1,23 @@
+{
+  "instanceId": "bd5cdcfb-2eaf-4016-88d5-69fb3e99b122",
+  "title": "The 100 sub-issue limit keeps coming back",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "content": "We have made multiple attempts to address the 100 issue limit - i thought we had moved almoat all the issues before."
+    },
+    {
+      "name": "context",
+      "content": "Owner, 2026-12-07, on hearing that srs-web#845 could not be linked under semanticops.com#29 because #29 had reached GitHub's 100 sub-issue cap (58 closed)."
+    }
+  ],
+  "createdAt": "2026-12-07T14:09:56.655532696+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
