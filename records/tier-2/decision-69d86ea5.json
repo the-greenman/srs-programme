@@ -16,7 +16,7 @@
     "revisit_when": "If a capacity record starts to carry prose that competes with its canonical text or indicator; if the six are ever split, merged or joined by a seventh (which would also overturn C-254); or if, two months after the records exist, story-marks, practice texts or dataset keys still drift from their capacity, which would show the relations are not being maintained.",
     "next_steps": "If ratified: (1) add the capacity type and the of-capacity relation type to the argument package and publish the minor version; (2) create the six capacity records and their relations once the 2026-12-07 records (claims, indicators, remedies) are on main; (3) change scripts/lib/marker-attributions.mjs so a grade's fingerprint is the capacity's indicator (marker and measurement method), and unblock PR 554; (4) re-grade the dataset rows and story attributions against the indicators, writer and independent checker, per note 2f828f1c; (5) update the start-here index (055e2b24) and note 2f828f1c to name the capacity records as the identity.",
     "owner": "Programme owner",
-    "status": "proposed",
+    "status": "active",
     "decision_kind": "policy"
   },
   "lifecycleState": "ratified",
@@ -26,7 +26,7 @@
     "repo:muDemocracy"
   ],
   "createdAt": "2026-12-09T17:19:37.945213207+00:00",
-  "updatedAt": "2026-12-09T17:50:50.914978305+00:00",
+  "updatedAt": "2026-12-09T17:55:51.607742165+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"
