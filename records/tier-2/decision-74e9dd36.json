@@ -19,13 +19,13 @@
     "status": "proposed",
     "decision_kind": "policy"
   },
-  "lifecycleState": "proposed",
+  "lifecycleState": "ratified",
   "tags": [
     "boundary:spec-containers",
     "topic:third-party-ready"
   ],
   "createdAt": "2026-12-04T09:53:44.101336793+00:00",
-  "updatedAt": "2026-12-04T09:53:44.101338411+00:00",
+  "updatedAt": "2026-12-09T17:50:51.392560790+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"

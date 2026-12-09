@@ -19,13 +19,13 @@
     "status": "proposed",
     "decision_kind": "premise"
   },
-  "lifecycleState": "proposed",
+  "lifecycleState": "ratified",
   "tags": [
     "boundary:spec-versioning",
     "topic:third-party-ready"
   ],
   "createdAt": "2026-12-04T09:10:11.607944940+00:00",
-  "updatedAt": "2026-12-04T09:10:11.607946347+00:00",
+  "updatedAt": "2026-12-09T17:50:49.972765242+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"
