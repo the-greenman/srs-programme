@@ -1,0 +1,27 @@
+{
+  "instanceId": "443351e2-96ce-4645-ab64-8e8733952288",
+  "title": "Vignette 2026-12-09: a local \"opinionated\" editor builds on top of a core codebase",
+  "tags": [
+    "vignette",
+    "topic:site-editor",
+    "topic:editor-layers"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words",
+      "content": "I suspect that we will probably establish a pattern where a local \"opinionated\" editor builds on top of a core codebase"
+    },
+    {
+      "name": "context",
+      "label": "Context",
+      "content": "Said while asking for a review of the muDemocracy site editor's state. The site editor's generic core is in srs-web (ADR-029). muDemocracy's own rules (evidence, guide references) were ruled out of srs-web on 2026-11-12 (vignette 5aab4a38) and have no editor home yet. ADR-029 rejected the earlier separate local app (prototype D1) for drifting at each pin."
+    }
+  ],
+  "createdAt": "2026-12-09T15:24:49.220858186+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
