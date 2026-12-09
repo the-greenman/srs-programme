@@ -1,0 +1,35 @@
+{
+  "instanceId": "69d86ea5-4f01-4e97-96da-dea988e3a9fb",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "A record for each of the six capacities",
+    "decision_question": "Should each of the six capacities of small democracy be a record of its own type, which every record about that capacity points at, so that the capacity has one identity apart from its wording, its claim and its measure?",
+    "context": "On 2026-12-07 the six markers became six capacities (kratos), each with an ownership face (demos) and a marker redefined as a declared indicator, SD-MK-1 to 6 (start-here index 055e2b24; claim C-203). What a capacity is, and how it is tested, is now spread over separate records: the public canonical text, the capacity claim (C-206 to C-211), the indicator, the remedy, the leader's-challenge question, the working name and tagline (capability-taglines), the website story-mark, the two ADG practice texts and the markers dataset's marker column. Collected side by side on 2026-12-09 (muDemocracy.org temp/capacities-collected.md), a capacity has up to eight descriptions in four generations: story-marks (November), practice texts (2026-12-02), the canonical texts before 2026-12-07, and the 2026-12-07 set. The capacities have been renumbered four times and renamed twice since 2026-11-08. The owner has ruled that there are six and only six (2026-11-26, 2026-12-02, 2026-12-07: 'no new layers'; C-254). Recorded in muSrs as decision 481cb29a (muDemocracy.org PR 559); this record carries it to the SemanticOps decision log so a session can take it. On ratification, ratify both.",
+    "friction": "Nothing in the repository is a capacity. Identity lives in a tag (capacity-N, whose number has moved) and in keys from earlier generations: Mandate's canonical text is still keyed marker-officers-answer, and its story-mark and dataset rows are keyed officers, although officers answering to members now belongs to Rule. The start-here index has to warn 'go by claim ID or canonical text key, never by number or name'. The marker-attribution check finds a mark's meaning by parsing the '*The member's test:*' paragraph out of the canonical text's prose; the 2026-12-07 rewrite replaced that paragraph with '*Marker:*', so every save through the server since 2026-12-07 (PR 554) is blocked, and about 50 story attributions and the dataset rows were graded against meanings that no longer hold, with no record of which capacity each now belongs to. Left as it is, each future rename or restructure repeats this: a sweep through six records, tags and code, with drift found only when a check breaks.",
+    "alternatives_considered": "(A) Leave it: capacities stay tags, the start-here table and canonical-text keys; the check is taught the new paragraph form. Cheapest, but identity keeps drifting with names and numbers, and grading stays a prose-parsing rule. (B) A vocabulary of six terms used as a field value. Closed and simple, but nothing can point at a vocabulary term with a relation, so claims, indicators and story-marks still cannot say which capacity they belong to. (C) The capacity claim (C-206 to C-211) is the identity. It already holds the fullest definition, but a claim is an assertion with a warrant and a falsifier: it is revised and superseded as the argument moves, and identity should not move with it. (D) A capacity type holding identity and position only, one record per capacity, every related record pointing at it (recommended). (E) As D, but the capacity record also carries the wording and the test. Rejected: it would be a ninth description, and public wording is changed only in the canonical text (start-here rule 3).",
+    "key_requirements": "One identity per capacity that survives renaming and renumbering. Exactly six, never a seventh (owner rule). No new place where the capacity is described in prose. What a grade is read against is reachable by relation, not found by parsing prose. Existing keys keep resolving, because site code, the markers dataset and the story attributions use them. Charter: identifier over label; one way per goal. Trade-off accepted: a package change (new type, minor version) and about thirty relations to add and keep.",
+    "decision_statement": "We will add a capacity type to the argument package and create one capacity record for each of the six capacities, holding only their identity and position (number, name, gloss, layer, pole, ownership face, working name, tagline, and the earlier keys that resolve to it); every record about a capacity points at it (the indicator by measures, the canonical text by the capacity's uses, and the claim, remedy, ADG practice texts and website story-mark by a new relation of-capacity), and grading reads what a grade is made against from the capacity's indicator, not from the canonical text's prose.",
+    "rationale": "It separates the three things now tangled together: who a capacity is (the capacity record), what we say about it (the canonical text and the claim), and how its ownership is measured (the indicator). Renames and renumbering become one field edit instead of a sweep, old keys resolve explicitly instead of silently meaning something else, and the grading check follows a relation instead of a paragraph heading. A vocabulary cannot be pointed at, and a claim changes as the argument changes, so neither can carry identity.",
+    "revisit_when": "If a capacity record starts to carry prose that competes with its canonical text or indicator; if the six are ever split, merged or joined by a seventh (which would also overturn C-254); or if, two months after the records exist, story-marks, practice texts or dataset keys still drift from their capacity, which would show the relations are not being maintained.",
+    "next_steps": "If ratified: (1) add the capacity type and the of-capacity relation type to the argument package and publish the minor version; (2) create the six capacity records and their relations once the 2026-12-07 records (claims, indicators, remedies) are on main; (3) change scripts/lib/marker-attributions.mjs so a grade's fingerprint is the capacity's indicator (marker and measurement method), and unblock PR 554; (4) re-grade the dataset rows and story attributions against the indicators, writer and independent checker, per note 2f828f1c; (5) update the start-here index (055e2b24) and note 2f828f1c to name the capacity records as the identity.",
+    "owner": "Programme owner",
+    "status": "proposed",
+    "decision_kind": "policy"
+  },
+  "lifecycleState": "proposed",
+  "tags": [
+    "suggestion",
+    "topic:capacities",
+    "repo:muDemocracy"
+  ],
+  "createdAt": "2026-12-09T17:19:37.945213207+00:00",
+  "updatedAt": "2026-12-09T17:19:37.945214780+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

@@ -1,0 +1,24 @@
+{
+  "instanceId": "b5a75e68-a4a4-4351-be05-6049739ffe58",
+  "title": "Vignette 2026-12-09: the whole system is probably broken; we have a foundational flaw",
+  "tags": [
+    "vignette",
+    "topic:decision-practice"
+  ],
+  "sections": [
+    {
+      "name": "verbatim",
+      "content": "I think the whole system is probably broken. It does not align with the principles that we have worked out for where deicison need to live. Decisions are rarely formulated correctly. The affirmations are close to impossible. \n\nWe have a foundational flaw"
+    },
+    {
+      "name": "context",
+      "content": "Said after the agent reported patches to the existing process (clerk#327, #328, #329, #330) and two proposed decisions (d1aa198b, 7939044c). The owner is pointing below those patches."
+    }
+  ],
+  "createdAt": "2026-12-09T17:19:25.107641937+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

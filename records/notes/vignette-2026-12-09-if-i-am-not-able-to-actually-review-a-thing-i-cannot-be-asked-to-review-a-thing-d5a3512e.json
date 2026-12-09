@@ -1,0 +1,24 @@
+{
+  "instanceId": "d5a3512e-818f-402f-8ecc-2189f688bd81",
+  "title": "Vignette 2026-12-09: if I am not able to actually review a thing, I cannot be asked to review a thing",
+  "tags": [
+    "vignette",
+    "topic:decision-practice"
+  ],
+  "sections": [
+    {
+      "name": "verbatim",
+      "content": "If I am not able to actually review a thing, I cannot be asked to review a thing"
+    },
+    {
+      "name": "context",
+      "content": "Said in reply to the agent's diagnosis of 2026-12-09 (both groups paused on 11 unreceived reports; 46 of 280 merges in 14 days needed the owner; ratified decision 1f65883b never built, clerk#326) and its three proposed practices: a ratified decision files its own issue, silence stops being a stop for low-stakes acts, claims expire. The owner's go-ahead was 'ok. lets try these things.'"
+    }
+  ],
+  "createdAt": "2026-12-09T17:12:05.811860767+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
