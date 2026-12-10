@@ -1,0 +1,23 @@
+{
+  "instanceId": "52befd03-9a76-46f5-96e7-191ed6454ce5",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Agent-supported editor: cycle 2026-12-10",
+    "run_date": "2026-12-10",
+    "chose": "<!-- wg-report cycle=2026-12-10 group=wg:agent-editor -->\nWG Agent-supported editor: cycle 2026-12-09 11:30 to 2026-12-10 11:30 UTC\n1. Decisions for you: none new. Still waiting on you, unchanged: srs-web#709 (P1 bug, `needs-input`) and srs-web#626 (`needs-input`). Action needed: decide. Urgency: low.\n2. Decided within mandate: none. No group session held: the group log holds no proposed decision.\n3. Done: 0 delegated merges; no group PR merged this cycle.\n4. Stuck or lost: needs-input: srs-web#709, #626. Blocked: srs-web#848, #849 (and the others listed last cycle). No open group PRs, no claims released, no red gates reported.\n5. Budget: 0 of 10 delegated merges this cycle; 0 open. Pause state: running (the 2026-12-09 report is acknowledged).\n5b. Awaiting ratification: none recorded as proposed in the logs.\n6. Next: ready group issues: srs-web#847, #787, #634, #601, #514 and srs#1030 (6). Top 3 in the Builder's order: srs-web#787, #601, #634 (oldest first among priority: P2; local priorities: none set). Open group PRs: none. Budget left: 10. Queue fed for about 1 cycle at budget 10 if each ready issue is one PR; the Builder has taken none of the six, so the constraint is Builder throughput, not feed. Waits on you: #709, #626. Fed by the analyst: not needed.\n6b. Exercises: none open.\n7. What we learned: a quiet cycle with six ready issues and zero Builder PRs: the group's idle time is no longer the queue (it was 3 ready yesterday, 6 today after srs-web#847, #634 and #514 were re-marked ready at about 11:01 UTC). I1 (measurement-result 9d5a3973-5bad-4bda-9d2a-7a6b4c716e7c): 0 of 0 merged delegated PRs in the window (the window opens at the 11:30 cycleStart, so it is short), so n/a; the useful/noisy/misleading line is yours to give in a session. I2 to I4: pending.",
+    "rationale": "No escalation was raised: nothing this cycle fell outside the role's boundary or budget. The only open owner waits (srs-web#709, #626) were already escalated and are unchanged.",
+    "figures": "merged delegated 0 of 10; owner-merges 0; open group PRs 0; ready issues 6; needs-input 2; proposed decisions 0",
+    "landed_as": "pending"
+  },
+  "createdAt": "2026-12-10T11:38:27.640667600+00:00",
+  "updatedAt": "2026-12-10T11:38:27.640672748+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
