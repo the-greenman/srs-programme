@@ -1,0 +1,30 @@
+{
+  "instanceId": "b67d003c-731d-44f6-a8df-447c71dc8098",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "Escalation: does an exclusion in a filter name one filter or a list (RFC-058 Open Question 2)?",
+    "decision_question": "In the common filter that every query, section and stored Composition will use from revision 13, does `not` hold one filter (the approved design's wording) or a list of filters meaning 'none of these' (RFC-058's draft)?",
+    "context": "Problem: RFC 3 (sections), and so unit 2 of the Revision 13 rollout (srs#1066), waits on the two drafts it builds on. After the owner's session of 2026-12-09 (decisions 67748880, 50f4761d, 74e9dd36, a361e33d, now filed as srs#1100 and srs#1101), the one question still blocking RFC-058 is its Open Question 2: does `not` take a list?\nWhy it matters: the filter is the one way every tool, agent and third party will say which records they mean. If an exclusion cannot be stated, people work around it in client code, which is the drift SP-05 names. If the form is wider than needed, every implementation carries it.\nOptions and consequences: (A) `not` takes a list and excludes anything matching any one of them; 'not of Type T and not tagged x' is two entries, 'not (T and tagged x)' is one entry holding both tests. Every combination of the tests can be written. (B) `not` holds one filter, as the approved design (part L) words it; 'not superseded and not closed' still works (one filter listing both states), but two independent exclusions across different tests ('not of Type T and not tagged x') cannot be written. (C) Do nothing: RFC 3 is not drafted and unit 2 of the rollout stays open.\nRecommendation: A.\nAction needed: decide.\nUrgency: medium; it is the last owner question in front of RFC 3.\nAnswers: SP-02\nSource: rfcs/rfc-058-common-capabilities.md (srs master b78dd75b), Change B5 item 5, lines 182-191, and Open Question 2; srs#1066 comment of 2026-11-29 (item 2 of the three owner questions).",
+    "friction": "This is the last open owner question in front of the sections RFC. It has been listed as waiting on the owner in every analyst report since 2026-12-08, but it has never been on an agenda, because no proposal carried it, so the owner was never actually asked.",
+    "alternatives_considered": "A. `not` takes a list of filters of the same kind, matching anything that matches none of them (RFC-058 draft, B5). Leads to: every combination of tests can be written ('and' plus 'none of'); the approved design's wording changes from 'the record filter given here' to a list; a list of one is the design's form.\nB. `not` holds one filter (approved design, part L). Leads to: the design's wording kept; exclusions across two different tests cannot be written, so callers filter in client code or the form is widened later by a revision.\nC. Do nothing. Leads to: RFC 3 stays undrafted, unit 2 of srs#1066 stays open, and the Revision 13 rollout does not move.",
+    "key_requirements": "One way to say each exclusion (one way per goal, 2e627ab1); no semantics pushed into clients (SP-05); the same form in record, relation and container filters; answerable from this record without reading the RFC.",
+    "decision_statement": "In the common filter, `not` takes a list of filters of the same kind and matches anything that matches none of them (RFC-058 Change B5 as drafted).",
+    "rationale": "One filter cannot state two independent exclusions, so option B leaves a gap a third party meets at once ('not a draft and not tagged archive'). A list costs nothing for the single case, since a list of one is the design's form, and keeps one way to write each exclusion.",
+    "revisit_when": "Implementations or stored Compositions show `not` lists confusing authors (for example 'any' read as 'all'), or the double negation for 'all of these tags' proves common enough to need its own test (RFC-058 Open Question 5).",
+    "next_steps": "If A: RFC-058 records Open Question 2 as answered (with srs#1100's revision or the next one), and RFC 3 (sections) is drafted. If B: RFC-058 B5 and the three filter tables return to one filter, and the gap is listed. If C: nothing.",
+    "owner": "human:the-greenman",
+    "status": "proposed"
+  },
+  "lifecycleState": "proposed",
+  "createdAt": "2026-12-10T12:13:02.238552150+00:00",
+  "updatedAt": "2026-12-10T12:13:10.747817315+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
