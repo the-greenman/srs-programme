@@ -1,0 +1,25 @@
+{
+  "instanceId": "8bcc63ee-6309-41e9-b123-093b52c7b33c",
+  "title": "Vignette 2026-12-11: introduce SRS with an animation that starts with what it makes possible; visual communication is valuable",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words",
+      "content": "I've shifted the direction of how we communicate it, but the homepage is pretty dense now.\n\nI need to simplify what it communicated, and move some content around.\n\nI also now want to introduce the concept with an animation that shows how srs works in practice. This will be built on the musrs experience . It needs to start with what it makes possible, but then show a tiny piece of the technical layering. Maybe look at the vidualisation attempts in srs-labs but also stick with our styleguide first approach.\n\nVisual communication is valuable\n\nI need to make sure that we can edit any text and explanations used in the animation.\nWe may do more of this, so i want DRY code that can be reused"
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "Typed by the owner in a Claude Code session, 2026-12-11, verbatim. Two messages, joined in order."
+    }
+  ],
+  "createdAt": "2026-12-11T13:21:10.993943062+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
