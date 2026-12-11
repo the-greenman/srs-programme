@@ -1,0 +1,23 @@
+{
+  "instanceId": "2fd3444d-47f7-425e-ba9c-5879e759b24a",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-209",
+    "title": "A home page that says everything leaves a first-time reader without the point",
+    "statement": "As the way a project is communicated shifts, new sections are added to its home page beside the old ones. The page grows dense, and a first-time reader cannot see what the system makes possible before being asked to read how it works.",
+    "kind": "condition",
+    "source_ref": [
+      "srs-programme vignette 8bcc63ee (2026-12-11)"
+    ]
+  },
+  "createdAt": "2026-12-11T13:30:22.398577132+00:00",
+  "updatedAt": "2026-12-11T13:30:22.398578991+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

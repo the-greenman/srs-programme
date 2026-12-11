@@ -1,0 +1,25 @@
+{
+  "instanceId": "e496dad6-e66b-474c-943d-32edf529e874",
+  "title": "Vignette 2026-12-11: the essay editor is a general SemanticOps tool for writing with agent support while retaining some control",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words",
+      "content": "This is the semanticops essay editor. https://essay.semanticops.com. Its a general tool to show how we can use srs to write with agent support - and retain some control"
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "Typed by the owner in a Claude Code session, 2026-12-11, verbatim. Said to correct the patterns page of semanticops.com, which attributed agent comments on paragraphs to the μ.democracy essays."
+    }
+  ],
+  "createdAt": "2026-12-11T13:37:02.949517384+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
