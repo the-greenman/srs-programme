@@ -1,0 +1,23 @@
+{
+  "instanceId": "ec8d0523-2f66-4cae-bdfb-7953ad15878c",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Agent-supported editor: cycle close 2026-12-11",
+    "run_date": "2026-12-11",
+    "chose": "<!-- wg-report cycle=2026-12-11 group=wg:agent-editor -->\nWG Agent-supported editor: cycle 2026-12-10 11:30 to 2026-12-11 11:30 UTC\n1. Decisions for you: none new. Still waiting on you, unchanged: srs-web#709 (P1 bug, `needs-input`) and srs-web#626 (`needs-input`). Action needed: decide. Urgency: low.\n2. Decided within mandate: none. No group session held: the group log holds no proposed decision, and the two merged PRs executed already ratified decisions (c4acef1a, 384a704a).\n3. Done: 0 delegated merges. 2 group PRs merged by you (both `gate:owner-merge`, both with a quorum line, no empty findings): srs-web#864 \"set the writer's attention from paragraph focus\" (builder editor-builder / reviewer editor-reviewer / mandate 384a704a, no ruling, executes srs-rust#1344) and srs-web#867 \"an essay is exported whole\" (editor-builder / editor-reviewer / mandate 384a704a+c4acef1a). Thank you.\n4. Stuck or lost: srs-rust#1773 (core read of a comment's current state, `gate:auto-merge`, reviewer approved, quorum line present) is red on `Schema Drift` / `check-schema-drift` (composition.json), not from this PR: the `srs` default branch is ahead of the mirror, and the fix is the open mirror PR srs-rust#1772. It will merge itself once the mirror lands. needs-input: srs-web#709, #626. Housekeeping: srs-web#634 is still open and `ready` although srs-web#867 merged for it (the PR title says \"(#634)\" with no Closes line); close it if its acceptance is met. No claims released.\n5. Budget: 0 of 10 delegated merges this cycle; 1 open (srs-rust#1773). Pause state: running (only the 2026-12-10 report is unacknowledged).\n5b. Awaiting ratification: none recorded as proposed in the logs.\n6. Next: ready group issues: srs-web#847, #787, #601 (and #634, see 4), srs#1030, srs#387 (5 to 6). Top 3 in the Builder's order (local priorities: none set; priority P2, then oldest): srs-web#787, #601, #634 or #847. Open group PRs: 1. Budget left: 9. Queue fed for about 1 cycle at budget 10 if each issue is one PR; the constraint is Builder throughput, not feed. Waits on you: #709, #626. Fed by the analyst: not needed.\n6b. Exercises: none open.\n7. What we learned: both merges needed you (owner-merge) because they touched normative or cross-repo surface, so delegated budget stayed at 0 for another cycle; the group works, but its PRs keep landing on the owner-merge side of the door. I1 (measurement-result e0acd312-a0ed-43d8-94ef-872548088bd8): 0 of 0 merged delegated PRs in the window (it opens at the 11:30 cycleStart, so it is short), n/a; the useful/noisy/misleading line is yours to give in a session. I2 to I4: pending. Build triggers: not assessed beyond the log (ratified decisions are well past 10; srs-web#560 may be ready to unpark, see the decision log).\n",
+    "rationale": "No escalations were raised: nothing outside the role's boundary or budget stopped a run; the open items are needs-input issues already listed and a PR waiting on a mirror PR.",
+    "figures": "merged in window 2 (0 delegated, 2 owner-merge); open 1; delegated budget used 0 of 10; ready issues 5 to 6",
+    "landed_as": "PENDING"
+  },
+  "createdAt": "2026-12-11T11:38:36.324425507+00:00",
+  "updatedAt": "2026-12-11T11:38:36.324429583+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
