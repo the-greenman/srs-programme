@@ -1,0 +1,25 @@
+{
+  "instanceId": "ae6c6bdd-c932-4fcd-be98-83c7c6c6b830",
+  "title": "Vignette 2026-12-11: SRS does not enforce that agents never edit; it is a pattern we choose for essays",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words",
+      "content": "This is not quite right. SRS does not enforce this, it's a pattern that we use for essays. Lets just say that we choose this in some cases"
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "Typed by the owner in a Claude Code session, 2026-12-11, verbatim. Said of the pattern \"An agent annotates and never edits\" on the patterns page of semanticops.com."
+    }
+  ],
+  "createdAt": "2026-12-11T13:40:59.030985778+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
