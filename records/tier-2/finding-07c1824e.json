@@ -1,0 +1,31 @@
+{
+  "instanceId": "07c1824e-834e-47b7-9249-5ea6db7697bb",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "The flow keeper's lane rule re-labelled srs#1012 wg:third-party-ready, undoing ratified decision 8ac55b6e",
+    "summary": "Decision 8ac55b6e (ratified in the owner's session of 2026-12-09 17:13 UTC, srs-programme#751) routed srs#1012 to the RFC drafter and dropped wg:third-party-ready: 'The builder takes no part until a ruling exists.' The analyst carried it out on 2026-12-10 12:12 UTC. At 23:01 UTC the flow keeper re-joined the label by the lane dot's auto rule ('the group that holds the problem's domain takes it', D4, D5, D15). The lane dot in lib/practice/flow.mjs treats an issue with no lane or group label as unrouted; it does not read a ratified decision about that issue, nor know that a requires-spec-rfc issue is routed to the RFC drafter's central queue. So a rule undid a ruling that governs later work, and srs#1012 sits in both the group's build queue and the RFC queue.",
+    "evidence": [
+      "srs#1012 comment 2026-12-10T12:12:12Z (agent:tpr-analyst, carrying out 8ac55b6e)",
+      "srs#1012 comment 2026-12-10T23:01:31Z (agent:flow-keeper, label wg:third-party-ready, D4, D5, D15)",
+      "srs#1012 RFC drafter run report 2026-12-11T00:27:35Z (first noted, not recorded)",
+      "2026-12-11 RFC drafter run: the label is still on srs#1012 and clerk queue --rfcs lists it in lane wg:third-party-ready",
+      "clerk lib/practice/flow.mjs lane dot: auto fix 'label it <holder>' with no check of decisions or the rfc-request work label"
+    ],
+    "body": "Stage D6 (cite and revisit): an automated join rule is later work that the decision governs, and it did not cite it. Obvious remedy: the lane dot counts an issue carrying the label bound to work_label rfc-request as routed (to the central RFC queue), as it counts an epic as holding work; more generally an auto fix should not reverse a label change that a comment cites as carrying out a ratified decision. Until then only the owner ends the loop: rule on RFC-061 (srs#1085), or remove the label again."
+  },
+  "tags": [
+    "decision-stop",
+    "boundary:flow-routing"
+  ],
+  "createdAt": "2026-12-11T06:28:53.470215859+00:00",
+  "updatedAt": "2026-12-11T06:28:53.470231424+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:rfc-drafter",
+    "name": "RFC drafter"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
