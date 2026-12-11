@@ -1,0 +1,31 @@
+{
+  "instanceId": "a6c21291-5b6c-47be-96fb-481be4c23bf1",
+  "title": "The capability names are simpler to understand than the marker names",
+  "tags": [
+    "vignette",
+    "topic:website-copy"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words",
+      "content": "hmm. maybe we just need to use the new names across the board on this page? They are simpler to understand."
+    },
+    {
+      "name": "context",
+      "label": "Context",
+      "content": "After the small democracy page showed each marker beside its capability (Resolution · Decide, Council · Deliberate, Mandate · Roles, Rule · Rules, Purpose, Solidarity · Promise), and the owner noted the difference is explained nowhere."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner to Claude Code, 2026-12-11."
+    }
+  ],
+  "createdAt": "2026-12-11T15:53:30.035234528+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
