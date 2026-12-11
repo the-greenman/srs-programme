@@ -1,0 +1,31 @@
+{
+  "instanceId": "dfc9f8a0-5fce-43ba-b7dd-25e81291b1bf",
+  "title": "A small democracy has all six; most of us experience none",
+  "tags": [
+    "vignette",
+    "topic:website-copy"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words",
+      "content": "Below these 6 questions I need a bit of context. \n\nA small democracy has all six. Most of us experience none of them. Why, if democracy is so important, is it so rare?"
+    },
+    {
+      "name": "context",
+      "label": "Context",
+      "content": "For the self-check on the muDemocracy.org home page: the text that follows the six statements."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner to Claude Code, 2026-12-11."
+    }
+  ],
+  "createdAt": "2026-12-11T17:00:57.665072789+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
