@@ -1,0 +1,31 @@
+{
+  "instanceId": "66028e7a-1f89-49a5-a111-436685a74ffa",
+  "title": "The difference between a marker and a capability is never explained",
+  "tags": [
+    "vignette",
+    "topic:website-copy"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words",
+      "content": "yes, lets show both. We don't actually explain the difference anywhere"
+    },
+    {
+      "name": "context",
+      "label": "Context",
+      "content": "Answering whether each marker on the small democracy page should also carry its capability's name (e.g. '1 Resolution · Decide'). The site names the six capabilities (home page) and the six markers (small democracy page) without saying how they differ."
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner to Claude Code, 2026-12-11."
+    }
+  ],
+  "createdAt": "2026-12-11T15:50:11.255320795+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
