@@ -1,0 +1,31 @@
+{
+  "instanceId": "b41e3006-0b82-4b22-a5a3-932b3d929660",
+  "title": "The rules statement: how we work and what good looks like",
+  "tags": [
+    "vignette",
+    "topic:website-copy"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words",
+      "content": "3. has three different parts. This is currently a short self test, so perhaps it does not need to cover every possible base. \n\nI know the rules for  how we work and what good looks like, and we, the members, are in charge of them"
+    },
+    {
+      "name": "context",
+      "label": "Context",
+      "content": "On the self-check's Rules statement (number 4; the owner wrote '3.'), which then read: 'I can read our rules for how we work and how we judge what is done, and we, the members, are in charge of them.'"
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "The owner to Claude Code, 2026-12-11."
+    }
+  ],
+  "createdAt": "2026-12-11T16:54:37.682582812+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
