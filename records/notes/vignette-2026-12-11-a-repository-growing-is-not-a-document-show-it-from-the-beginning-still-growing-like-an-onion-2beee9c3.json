@@ -1,0 +1,25 @@
+{
+  "instanceId": "2beee9c3-4cda-40cc-8aa8-6cc76b09ea5d",
+  "title": "Vignette 2026-12-11: a repository growing is not a document; show it from the beginning, still growing, like an onion",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words",
+      "content": "I think that this diagram may work best upside down. But it's also showing the wrong thing. It's a single document. (We should keep it, but i don';t think its for here)\n\nWe are talking about a repository growing, lets start at the beginning... and show that it will keep growing. Also the desitnation here is not a document, it's the repository itself evolving.\n\nSo, maybe this needs to actually be nore like a circle, like an onion. Or a sequence of onions"
+    },
+    {
+      "name": "source",
+      "label": "Source",
+      "content": "Typed by the owner in a Claude Code session, 2026-12-11, verbatim. Said of a draft strata figure for the home section \"How one repository grew\" on semanticops.com, which drew six layers ending in a published page."
+    }
+  ],
+  "createdAt": "2026-12-11T14:16:31.776970579+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
