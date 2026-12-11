@@ -10,7 +10,8 @@
     "evidence": [
       "srs#965 opened 2026-10-25 with options; proposed decision f0c64ba4 recorded 2026-11-25 (srs-programme#621)",
       "srs-rust#1100: analyst reports on semanticops.com#31 2026-10-19, 2026-10-20, 2026-10-30 and 2026-11-04 each say 'parked, needs a ruling'; proposed decision 3a43fd0f recorded 2026-11-26",
-      "2026-11-26: srs-rust master e1a1642 still parses ranges (blueprint_schema_service.rs:275) and srs master b3d292b blueprint.json still holds the four-value enum"
+      "2026-11-26: srs-rust master e1a1642 still parses ranges (blueprint_schema_service.rs:275) and srs master b3d292b blueprint.json still holds the four-value enum",
+      "2026-12-11: the I-115 tension on the twelve `i120_exclude_*` discovery scenarios was written as the owner's call in conformance/discovery/README.md (srs#317, closed 2026-08-18) and again as Q7 in the srs#726 research of 2026-11-21 (needs the owner's call); no proposal carried it until the analyst recorded escalation 38b627c5 on 2026-12-11 (srs master b78dd75b)"
     ],
     "body": "Stage: D1 Arise. The decision appeared inside an issue, was labelled parked or needs-input, and the report that noticed it said 'needs a ruling' without recording the ask. Obvious remedy (suggestion only): when an analyst or reviewer writes 'needs a ruling' on a group issue, the same run records the proposed escalation decision in the group container (the brief already says so for drift rows; it was not done for row 2 until today)."
   },
@@ -19,7 +20,7 @@
     "boundary:decision-flow"
   ],
   "createdAt": "2026-11-26T12:14:51.608434681+00:00",
-  "updatedAt": "2026-11-26T12:14:51.608445046+00:00",
+  "updatedAt": "2026-12-11T12:13:07.964526245+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:tpr-analyst",
