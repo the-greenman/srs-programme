@@ -1,0 +1,29 @@
+{
+  "instanceId": "495cd46e-87ba-444d-a70f-230f6f6a2da2",
+  "typeId": "159cd6bd-813a-484e-b089-aa727df6772c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "finding",
+  "fieldValues": {
+    "title": "An issue filed with ready but no promote:ready loses ready within minutes and drops out of every queue",
+    "summary": "srs-rust#1536 and #1537 were filed in the group shape on 2026-10-30 with the ready label set directly. 13 minutes later ready was removed (the board mirror follows Status, and nothing had set Status to Ready), and without promote:ready nothing nominated them again. Both stayed ruling-backed and real at master for six weeks, while the group report said the queue was running dry.",
+    "evidence": [
+      "srs-rust#1536 timeline: labeled ready 2026-10-30 17:50:06Z, unlabeled ready 18:04:10Z; never promote:ready until 2026-12-12",
+      "srs-rust#1537 timeline: labeled ready 2026-10-30 17:50:07Z, unlabeled ready 18:04:13Z; never promote:ready until 2026-12-12",
+      "semanticops.com#31 wg-report 2026-12-12: Queue running dry, 1 workable of 3 ready",
+      "analyst run 2026-12-12: both verified real at srs-rust e501ec3 and nominated with promote:ready"
+    ],
+    "body": "- The board mirror is the right writer of ready (tools.md: promote:ready is the intent, board promote sets Status and the ready mirror). The stop is that a filer who sets ready directly gets no error and no nomination, and the issue goes quiet.\n- Possible remedy: clerk flow --chain (or the steward check) flags an open group issue with a ruling, a plan and no blockers that carries neither ready nor promote:ready, so it is nominated or explained.\n- Recorded under the flow-stop rule (proposed decision fbba3d5e)."
+  },
+  "tags": [
+    "flow-stop"
+  ],
+  "createdAt": "2026-12-12T12:13:43.564262754+00:00",
+  "updatedAt": "2026-12-12T12:13:43.564270838+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-analyst",
+    "name": "Third-party-ready analyst"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

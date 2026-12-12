@@ -10,7 +10,9 @@
     "evidence": [
       "srs-programme#189 labels, 2026-10-28 21:50 UTC",
       "clerk flow --chain srs-programme#189 (held: blocked) until the label was removed",
-      "srs-context#112, 2026-10-30: the blocked label added while #111 was open stayed after #111 closed; clerk claim refused (held: blocked) until the driver removed it by hand"
+      "srs-context#112, 2026-10-30: the blocked label added while #111 was open stayed after #111 closed; clerk claim refused (held: blocked) until the driver removed it by hand",
+      "srs#1041, 2026-12-12: its blocker srs-rust#1708 (attachment update) closed 2026-11-27 and shipped in build.729, the build srs pins; srs#1041 kept its blocked label for 15 days and clerk flow --chain showed held: blocked until the analyst removed it by hand (this run)",
+      "srs-rust#1496 and srs-web#742, 2026-12-12: every blocker closed (srs-rust#1339, #1491, srs-vscode#155, srs-web#632; srs-rust#1581, #1592), yet neither was nominated for Ready; the analyst reports of 12-10 and 12-11 still listed them as waiting"
     ],
     "body": "- In an unattended chain, this is a silent stop between every pair of links.\n- Recorded under the proposed flow-stop rule fbba3d5e."
   },
@@ -18,7 +20,7 @@
     "flow-stop"
   ],
   "createdAt": "2026-10-28T22:02:02.600387770+00:00",
-  "updatedAt": "2026-10-30T10:44:41.567931848+00:00",
+  "updatedAt": "2026-12-12T12:13:36.204780813+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:claude-code",
