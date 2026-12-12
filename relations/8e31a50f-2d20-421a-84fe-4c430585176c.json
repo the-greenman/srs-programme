@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "8e31a50f-2d20-421a-84fe-4c430585176c",
+  "relationType": "evidences",
+  "sourceInstanceId": "495cd46e-87ba-444d-a70f-230f6f6a2da2",
+  "targetInstanceId": "3bddf4e9-cc02-439b-bc23-b27f64f2f838",
+  "createdAt": "2026-12-12T12:13:49.910190861+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-analyst",
+    "name": "Third-party-ready analyst"
+  }
+}
