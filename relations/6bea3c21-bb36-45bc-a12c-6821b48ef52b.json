@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "6bea3c21-bb36-45bc-a12c-6821b48ef52b",
+  "relationType": "evidences",
+  "sourceInstanceId": "e496dad6-e66b-474c-943d-32edf529e874",
+  "targetInstanceId": "fa41fa00-7119-483c-979c-8862e699d8a1",
+  "createdAt": "2026-12-14T06:20:51.205431363+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-14 · touches · \"write with agent support - and retain some control\""
+}

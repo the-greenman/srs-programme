@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "6f25c2a8-f509-49a2-bfd9-2c7ab561e195",
+  "relationType": "evidences",
+  "sourceInstanceId": "f18beddc-2cf9-4ba7-b08d-80de4f9d1517",
+  "targetInstanceId": "11cd5900-fbbd-467c-8985-f1b114a4afe9",
+  "createdAt": "2026-12-14T06:20:46.731858742+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-14 · touches · \"review how we can implement the same system across different repo\""
+}

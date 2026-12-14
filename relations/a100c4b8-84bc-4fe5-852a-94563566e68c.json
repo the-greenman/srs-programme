@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "a100c4b8-84bc-4fe5-852a-94563566e68c",
+  "relationType": "evidences",
+  "sourceInstanceId": "b5a75e68-a4a4-4351-be05-6049739ffe58",
+  "targetInstanceId": "7446174c-caea-4136-bafc-e4a838e20d1e",
+  "createdAt": "2026-12-14T06:20:43.556733863+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-14 · retells · \"Decisions are rarely formulated correctly. The affirmations are close to impossible.\""
+}

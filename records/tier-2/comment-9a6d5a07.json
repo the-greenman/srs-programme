@@ -1,0 +1,22 @@
+{
+  "instanceId": "9a6d5a07-3ded-4c7c-8e95-90393eadaa40",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-14 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-11 · touches · \"write with agent support - and retain some control\" (Vignette 2026-12-11: the essay editor is a general SemanticOps tool for writing with agent support while retaining some control)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-14T06:21:07.551106131+00:00",
+  "updatedAt": "2026-12-14T06:21:07.551114109+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

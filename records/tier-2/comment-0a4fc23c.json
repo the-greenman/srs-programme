@@ -1,0 +1,22 @@
+{
+  "instanceId": "0a4fc23c-aa32-4e80-9fc9-57d8f7c1490c",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-14 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-09 · touches · \"If I am not able to actually review a thing, I cannot be asked to review a thing\" (Vignette 2026-12-09: if I am not able to actually review a thing, I cannot be asked to review a thing)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-14T06:20:56.299651780+00:00",
+  "updatedAt": "2026-12-14T06:20:56.299662595+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

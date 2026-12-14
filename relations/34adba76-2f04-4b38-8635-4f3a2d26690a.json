@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "34adba76-2f04-4b38-8635-4f3a2d26690a",
+  "relationType": "evidences",
+  "sourceInstanceId": "d5a3512e-818f-402f-8ecc-2189f688bd81",
+  "targetInstanceId": "506203b7-7cf0-4bc9-a82e-27fe47fcec61",
+  "createdAt": "2026-12-14T06:20:44.874776795+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-14 · touches · \"If I am not able to actually review a thing, I cannot be asked to review a thing\""
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "9785243d-8489-4749-b4f2-ad376dd70b0f",
+  "relationType": "evidences",
+  "sourceInstanceId": "ae6c6bdd-c932-4fcd-be98-83c7c6c6b830",
+  "targetInstanceId": "7d094006-5380-4ff3-9f6e-4d64333b107c",
+  "createdAt": "2026-12-14T06:20:49.058223946+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-14 · touches · \"An agent annotates and never edits\""
+}
