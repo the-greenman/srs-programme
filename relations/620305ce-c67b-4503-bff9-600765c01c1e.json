@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "620305ce-c67b-4503-bff9-600765c01c1e",
+  "relationType": "evidences",
+  "sourceInstanceId": "bd5cdcfb-2eaf-4016-88d5-69fb3e99b122",
+  "targetInstanceId": "b3987acc-d633-4155-b6c1-5d6d7dd209ff",
+  "createdAt": "2026-12-14T06:20:45.450773113+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-14 · retells · \"We have made multiple attempts to address the 100 issue limit\""
+}

@@ -1,0 +1,22 @@
+{
+  "instanceId": "29725b83-7540-4036-8e0c-fd5efdd137af",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-14 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-09 · touches · \"it's close to impossible to actually get anything done unless I sit full time at a keyboard driving a process that is supposed to be automatic\" (Vignette 2026-12-09: the decision process is not fit for purpose; nothing gets done unless I drive it full time)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-14T06:20:51.753818225+00:00",
+  "updatedAt": "2026-12-14T06:20:51.753831372+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

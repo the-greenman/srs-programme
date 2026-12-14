@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "9bcfd0ab-503f-40fe-a700-639b569a7fb8",
+  "relationType": "evidences",
+  "sourceInstanceId": "55e72541-2267-4882-b0b2-92c96f36c49f",
+  "targetInstanceId": "54d9deb7-c537-4861-8ddb-09da53a01a49",
+  "createdAt": "2026-12-14T06:20:47.919779010+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-14 · touches · \"I need to be able to sit in a meeting, around a projected view, and for us to be able to see the argument and undertand it step by step\""
+}

@@ -1,0 +1,22 @@
+{
+  "instanceId": "6a1e3696-7e7c-4ee6-84cf-62eef1714604",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-14 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-11 · touches · \"An agent annotates and never edits\" (Vignette 2026-12-11: SRS does not enforce that agents never edit; it is a pattern we choose for essays)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-14T06:21:04.773062013+00:00",
+  "updatedAt": "2026-12-14T06:21:04.773072009+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

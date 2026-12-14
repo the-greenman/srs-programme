@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "37b533cf-fb2d-4713-9db7-8ff10bd68f6a",
+  "relationType": "evidences",
+  "sourceInstanceId": "3a0214df-78d6-4e08-9c3c-7f4d3f756128",
+  "targetInstanceId": "c5729f43-46e0-4119-89f8-83a565d24c87",
+  "createdAt": "2026-12-14T06:20:42.948315450+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-14 · touches · \"it's close to impossible to actually get anything done unless I sit full time at a keyboard driving a process that is supposed to be automatic\""
+}
