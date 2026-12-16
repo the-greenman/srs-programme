@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "e48a097a-0bef-4a6f-9d04-dd72c445c247",
+  "relationType": "com.mudemocracy.stewardship/authored-by",
+  "sourceInstanceId": "ebb551f5-21a7-40f9-a564-75710001904a",
+  "targetInstanceId": "7f34b620-88e7-4981-a937-6a44f47f9096",
+  "createdAt": "2026-12-16T11:35:18.372307214+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "db220f87-be3c-4494-ba83-e43364be09ec",
+  "relationType": "evidences",
+  "sourceInstanceId": "ebb551f5-21a7-40f9-a564-75710001904a",
+  "targetInstanceId": "d926bee8-a51e-469a-8190-72241bb30900",
+  "createdAt": "2026-12-16T11:35:17.745106364+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  }
+}
