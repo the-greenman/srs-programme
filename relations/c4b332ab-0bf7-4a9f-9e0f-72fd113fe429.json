@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "c4b332ab-0bf7-4a9f-9e0f-72fd113fe429",
+  "relationType": "com.mudemocracy.stewardship/authored-by",
+  "sourceInstanceId": "15dc9290-9021-48c6-a51b-8b9c0fcd8b1b",
+  "targetInstanceId": "0d6c5d30-ad15-47f4-8a49-83d281bbb112",
+  "createdAt": "2026-12-16T11:33:46.340390168+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  }
+}
