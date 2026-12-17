@@ -1,0 +1,29 @@
+{
+  "instanceId": "1e9ca342-49b1-4fda-a70f-b5db92c9f21c",
+  "typeId": "6f46d6ff-dd8b-4a7e-b957-d6be32bfa7d9",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.programme",
+  "typeName": "session",
+  "fieldValues": {
+    "title": "Session 2026-12-17 11:44 UTC: SemanticOps",
+    "held_at": "2026-12-17T11:44:04Z",
+    "convened": "ad-hoc",
+    "session_status": "ended",
+    "summary": "Session 2026-12-17 11:44 UTC: SemanticOps\nAttendees: Owner\n- Received: WG Agent-supported editor report 2026-12-07\n- Received: WG Agent-supported editor report 2026-12-10\n- Received: WG Agent-supported editor report 2026-12-11\n- Received: WG Agent-supported editor report 2026-12-12\n- Received: WG Agent-supported editor report 2026-12-13\n- Received: WG Agent-supported editor report 2026-12-14\n- Received: WG Agent-supported editor report 2026-12-15\n- Received: WG Agent-supported editor report 2026-12-16\n- Received: WG Agent-supported editor report 2026-12-17 (comment only)\n- Received: WG Third-party ready report 2026-12-10\n- Received: WG Third-party ready report 2026-12-11\n- Received: WG Third-party ready report 2026-12-12\n- Received: WG Third-party ready report 2026-12-13\n- Received: WG Third-party ready report 2026-12-14\n- Received: WG Third-party ready report 2026-12-15\n- Received: WG Third-party ready report 2026-12-16\n- Received: WG Third-party ready report 2026-12-17\nActs in the order taken (UTC):\n- 11:44:12Z receive: WG Agent-supported editor report 2026-12-07 [eb36488c] (Reports 1 of 17)\n- 11:44:12Z receive: WG Agent-supported editor report 2026-12-10 [52befd03] (Reports 2 of 17)\n- 11:44:13Z receive: WG Agent-supported editor report 2026-12-11 [ec8d0523] (Reports 3 of 17)\n- 11:44:13Z receive: WG Agent-supported editor report 2026-12-12 [b7c0aa2a] (Reports 4 of 17)\n- 11:44:13Z receive: WG Agent-supported editor report 2026-12-13 [67b7fe15] (Reports 5 of 17)\n- 11:44:13Z receive: WG Agent-supported editor report 2026-12-14 [513cd686] (Reports 6 of 17)\n- 11:44:13Z receive: WG Agent-supported editor report 2026-12-15 [afd77e3e] (Reports 7 of 17)\n- 11:44:13Z receive: WG Agent-supported editor report 2026-12-16 [15dc9290] (Reports 8 of 17)\n- 11:44:14Z receive: WG Agent-supported editor report 2026-12-17 [comment:] (Reports 9 of 17)\n- 11:44:14Z receive: WG Third-party ready report 2026-12-10 [a13cd600] (Reports 10 of 17)\n- 11:44:15Z receive: WG Third-party ready report 2026-12-11 [6bd251f1] (Reports 11 of 17)\n- 11:44:16Z receive: WG Third-party ready report 2026-12-12 [3175689a] (Reports 12 of 17)\n- 11:44:16Z receive: WG Third-party ready report 2026-12-13 [710d92e0] (Reports 13 of 17)\n- 11:44:16Z receive: WG Third-party ready report 2026-12-14 [0ce55c30] (Reports 14 of 17)\n- 11:44:16Z receive: WG Third-party ready report 2026-12-15 [e5888c26] (Reports 15 of 17)\n- 11:44:17Z receive: WG Third-party ready report 2026-12-16 [ebb551f5] (Reports 16 of 17)\n- 11:44:18Z receive: WG Third-party ready report 2026-12-17 [516498fc] (Reports 17 of 17)"
+  },
+  "createdAt": "2026-12-17T11:44:31.261783169+00:00",
+  "updatedAt": "2026-12-17T11:44:31.261787725+00:00",
+  "createdBy": {
+    "kind": "human",
+    "id": "human:the-greenman",
+    "name": "Peter Brownell"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json",
+  "sourceRefs": [
+    {
+      "sourceType": "repository-document",
+      "sourceId": "18180013-ade1-4365-a3c3-678b5ac58336",
+      "sourceRole": "attaches"
+    }
+  ]
+}

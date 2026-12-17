@@ -1,0 +1,23 @@
+{
+  "instanceId": "516498fc-7964-48ee-b506-43a97b7122d6",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Third-party ready: run report 2026-12-17",
+    "run_date": "2026-12-17",
+    "chose": "WG Third-party ready: cycle 2026-12-16 11:30 to 2026-12-17 11:30 UTC\nPaused: 2 reports unacknowledged. Receive in a session or react 👍 to resume. (The reports of 12-10 to 12-16 have no 👍.)\n\n1. Decisions for you: nothing new; the same asks wait on you, unchanged.\n- srs-rust#1772 (schema mirror sync, `gate:owner-merge`, open since 12-08, nine days). Why it matters: srs-rust#1770 and #1771 (the render fix and crash-safe writes, carrying your 12-07 rulings) stay red on `Schema Drift` and cannot be reviewed. Options: merge it (both can go green) or hold it (they stay stuck). Recommendation: merge. Action needed: approve. Urgency: now.\n- Proposed 38b627c5: do the twelve discovery exclusion scenarios test the result set or the Text Projection (srs#726 Q7)? Action needed: decide.\n- Proposed b67d003c: does an exclusion in a filter name one filter or a list (RFC-058 Open Question 2)? Action needed: decide. It holds srs#1102.\n- srs#1082 (RFC-001 Revision 14, Door 3, `gate:owner-merge`, reviewer verdict reject since 12-01) is still open.\n\n2. Decided within mandate: none. No PR merged, so no builder decision was ready and no group session was held.\n\n3. Done: 0 delegated merges this cycle. The last group PR to merge was srs-web#859 on 2026-12-09. No quorum lines to report.\n\n4. Stuck or lost: 7 open group PRs, none changed since 12-10 at the latest (srs-vscode#174 since 12-01).\n- srs#1103, #1102, #1096, #1079: red on `pr-classification` only (no `Mode · Cell · Door` line in the body), 7 to 11 days since last push.\n- srs-rust#1770, #1771: red on `Schema Drift` until #1772 merges; nothing wrong in their diffs.\n- srs-vscode#174: red on `check-payload-schema-drift`, sixteen days.\n- srs#1082: owner-merge (above).\nNo review exists on any of them. No merged PR, so no quorum line to check. Needs-input: srs-rust#731 and #728 (older typed-persistence migrations). Escalation-log check: no owner-ruled escalation is missing from a log.\n\n5. Budget: 0 of 10 delegated merges this cycle; 7 open (srs#1082 is owner-merge and does not count), room 3. Pause state: paused: 2 reports unacknowledged.\n5b. Awaiting ratification: none beyond the proposed escalations above.\n\n6. Next: ready + `wg:third-party-ready` open issues: srs 3 (#1041, #1012, #851), srs-rust 5 (#1774, #1769 blocked, #1537, #1536, #1496), srs-web 1 (#742), srs-vscode 0. Top 3 in Builder order: #1041, #1012, #851. Local priorities: none set. Group PRs in flight: 7; budget left 3. Queue fed for about 0.9 cycles, but the group is paused and the red PRs are the choke point. What waits on you: srs-rust#1772, the two decisions, srs#1082 and the 👍 on the reports. Fed by the analyst: not needed.\n6b. Exercises: none open in the group log.\n\n7. What we learned: the loop did not move for a second day. Nothing merges because the PRs are red (four missing classification lines, one schema mirror, one payload drift), and nothing new is built because the unacknowledged reports pause the group, so no one fixes the red PRs. The fastest way out is one merge (srs-rust#1772) and a 👍 on any report. I1 (88ef247c-6f2b-48d0-9f51-9099b6e61031): 0/0 (n/a); whether it is useful, noisy or misleading is yours to give in a session. I2 to I4: pending. Build triggers: not reached (srs-web#560 stays parked).",
+    "rationale": "No new escalation was raised: the open owner waits (srs-rust#1772, decisions 38b627c5 and b67d003c, srs#1082) are unchanged. The pause is reported, not acted on.",
+    "figures": "0 of 10 delegated merges; 7 open; paused: 2 reports unacknowledged; I1 n/a (0 of 0).",
+    "landed_as": "pending"
+  },
+  "createdAt": "2026-12-17T11:34:49.605843417+00:00",
+  "updatedAt": "2026-12-17T11:34:49.605848389+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
