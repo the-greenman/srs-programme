@@ -15,7 +15,8 @@
       "srs#1012 RFC drafter run report 2026-12-02T06:58:49Z: landed_as srs#1086 (Draft RFC-061, Revision 5, 0 blocking)",
       "srs#1012 auto-reclaim comment 2026-12-02T14:09:54Z; srs#1086 merged 2026-12-08T07:59:33Z",
       "srs#1012 agent:tpr-analyst comment 2026-12-10T12:12:12Z: carrying out decision 8ac55b6e, kept requires-spec-rfc and ready although RFC-061 is drafted",
-      "clerk queue --rfcs, 2026-12-10: srs#1012 the only queued row; RFC drafter run stopped on reading the thread, label left in place because 8ac55b6e names it"
+      "clerk queue --rfcs, 2026-12-10: srs#1012 the only queued row; RFC drafter run stopped on reading the thread, label left in place because 8ac55b6e names it",
+      "srs#1012 RFC drafter runs 2026-12-11 to 2026-12-18 (srs#1012 run reports 2026-12-17T12:28Z, 2026-12-17T18:26Z, 2026-12-18T12:28Z; this run 2026-12-18T18:25Z): srs#1012 still the only queued row of clerk queue --rfcs; with group room the drafter claims and releases it, without room (wg:third-party-ready 10 open of 10, cycle 2026-12-18T11:30Z) it stops; RFC-061 still Draft Revision 5, srs#1085 open, waiting on the owner since 2026-12-08"
     ],
     "body": "- Cost: one drafter run read the whole thread before taking the next row. A run that trusted the queue would have numbered a second RFC for the same question.\n- Two things are missing. The drafter's brief has no step that takes the RFC-request label off an issue once its Draft exists. Stale-claims does not see that a merged PR references the issue.\n- Obvious remedy: when the Draft PR opens, the drafter removes the RFC-request label (or clerk queue --rfcs drops an issue that a merged or open rfc PR references). Either way the RFC issue then carries the work.\n- Second occurrence, 2026-12-10 (srs#1012, RFC-061). This time the label was put back deliberately: ratified decision 8ac55b6e says to label the issue rfc-request, written after the Draft already existed. So the label alone cannot tell \"draft this\" from \"this awaits a ruling on its Draft\", and the drafter cannot remove a label a ratified decision placed. The queue-side remedy (clerk queue --rfcs drops an issue a merged or open RFC PR references, or an issue whose RFC issue is open at Draft) is the one that holds."
   },
@@ -23,7 +24,7 @@
     "flow-stop"
   ],
   "createdAt": "2026-12-01T18:33:14.634661743+00:00",
-  "updatedAt": "2026-12-10T12:27:21.294517633+00:00",
+  "updatedAt": "2026-12-18T18:27:27.715756638+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:rfc-drafter",
