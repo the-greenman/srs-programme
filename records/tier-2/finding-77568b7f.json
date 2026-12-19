@@ -28,7 +28,8 @@
       "rfc-drafter run session_01LP2XeEVPQcKjXweeaQAQdS (2026-12-16 00:25 UTC): wg:third-party-ready still paused ('paused: 2 reports unacknowledged', cycle 2026-12-15T11:30Z, room 3, 7 PRs open); the only queued RFC request, srs#1012, sits in that lane, so no RFC was drafted for a thirteenth recorded run",
       "rfc-drafter run session_01LP2XeGvDxAHVTT7KWSj3Uq (2026-12-16 12:25 UTC): wg:third-party-ready still paused ('paused: 2 reports unacknowledged', new cycle 2026-12-16T11:30Z, room 3, 7 PRs open); the only queued RFC request, srs#1012, sits in that lane, so no RFC was drafted for a fourteenth recorded run",
       "rfc-drafter run session_01LP2XeHKGnFnn1rSim6yWsx (2026-12-16 18:25 UTC): wg:third-party-ready still paused ('paused: 2 reports unacknowledged', cycle 2026-12-16T11:30Z, room 3, 7 PRs open); the only queued RFC request, srs#1012, sits in that lane, so no RFC was drafted for a fifteenth recorded run",
-      "rfc-drafter run session_01LP2XeFt1yCM85MAhCU6Q9N (2026-12-17 00:25 UTC): wg:third-party-ready still paused ('paused: 2 reports unacknowledged', cycle 2026-12-16T11:30Z, room 3, 7 PRs open); the only queued RFC request, srs#1012, sits in that lane, so no RFC was drafted for a sixteenth recorded run"
+      "rfc-drafter run session_01LP2XeFt1yCM85MAhCU6Q9N (2026-12-17 00:25 UTC): wg:third-party-ready still paused ('paused: 2 reports unacknowledged', cycle 2026-12-16T11:30Z, room 3, 7 PRs open); the only queued RFC request, srs#1012, sits in that lane, so no RFC was drafted for a sixteenth recorded run",
+      "rfc-drafter run session_01LP2XeFEcgzsKugCMc4qFPC (2026-12-19 12:25 UTC): wg:third-party-ready still paused ('paused: 2 reports unacknowledged', new cycle 2026-12-19T11:30Z, room 0, 10 PRs open of a budget of 10); the only queued RFC request, srs#1012, sits in that lane, so no RFC was drafted"
     ],
     "body": "The pause is a deliberate safety stop: the owner must be seeing the reports. But it cannot tell 'the owner is away for the weekend' from 'the owner is ignoring the group', and it stops on calendar time, not on what was built. Remedies to weigh: count unacknowledged reports only on working days, let a report with no merges and no decisions count as acknowledged, or acknowledge from the phone in one tap."
   },
@@ -36,7 +37,7 @@
     "flow-stop"
   ],
   "createdAt": "2026-11-02T11:55:29.610999956+00:00",
-  "updatedAt": "2026-12-17T00:27:09.683311830+00:00",
+  "updatedAt": "2026-12-19T12:27:49.547196429+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:claude-code",
