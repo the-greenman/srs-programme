@@ -1,0 +1,23 @@
+{
+  "instanceId": "2d89f6a7-b773-4847-b50f-ea825efaeb7f",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Third-party ready: cycle close 2026-12-19",
+    "run_date": "2026-12-19",
+    "chose": "WG Third-party ready: cycle 2026-12-18 11:30 to 2026-12-19 11:30 UTC\nPause state: running (clerk group-state: ok). The 12-18 reports carry no 👍 yet; it takes two unacknowledged reports in a row to pause, so this is a watch, not a pause.\n\n1. Decisions for you: the same asks wait, unchanged. Nothing new was escalated this cycle.\n- srs-rust#1772 (schema mirror sync, gate:owner-merge, open since 12-08, eleven days). Why it matters: srs-rust#1770, #1771, #1776 and #1777 all fail Schema Drift and cannot be reviewed or merged until it lands. Options: merge it (all four can go green) or hold it (they stay stuck). Recommendation: merge. Action needed: approve. Urgency: now.\n- Proposed 38b627c5: do the twelve discovery exclusion scenarios test the result set or the Text Projection (srs#726 Q7)? Action needed: decide.\n- Proposed b67d003c: does an exclusion in a filter name one filter or a list (RFC-058 Open Question 2)? Action needed: decide. It holds srs#1102.\n- srs#1082 (RFC-001 Revision 14, Door 3, gate:owner-merge, last push 12-17) is still open.\n\n2. Decided within mandate: none. No PR merged this cycle, so no builder decision was ready and no group session was held.\n\n3. Done: 0 delegated merges this cycle. The last group merge was srs#1105 on 12-17 19:39 UTC (reported yesterday). No quorum lines to report.\n\n4. Stuck or lost: 11 open group PRs, 10 counted by clerk group-state (srs#1082 is owner-merge).\n- srs#1103, #1102, #1096, #1079: red on pr-classification only (no Mode, Cell, Door line in the body); last push 12-06 to 12-10, unchanged this cycle.\n- srs-rust#1770, #1771, #1776, #1777: red on Schema Drift until srs-rust#1772 merges; nothing wrong in their diffs.\n- srs-vscode#174: red on check-payload-schema-drift, since 12-01.\n- srs-web#874 (new, opened 12-18 14:20): red on E2E (Playwright) 2/3; the reviewer's quorum comment says verdict reject (gates red, main is green). It needs a fix from the Builder.\nEvery open group PR has a reviewer comment; none can merge. Needs-input: srs-rust#1536, #731, #728. Escalation-log check: not re-read this cycle (no owner ruling was reported).\n\n5. Budget: 0 of 10 delegated merges this cycle; 10 open counted by clerk group-state, so room 0: the Builder opens nothing new until some of the 10 close. Pause state: running.\n5b. Awaiting ratification: none beyond the two proposed escalations above (38b627c5, b67d003c).\n\n6. Next: ready + wg:third-party-ready open issues: srs 2 (#1012, #851), srs-rust 2 (#1496, and #1769 blocked), srs-web 0, srs-vscode 0. Top 3 in Builder order: #1012, #851, #1496. Local priorities: none set. Group PRs in flight: 11; budget left 0. Queue fed for about 0.3 cycles by count, but budget is the limit now: ten PRs sit open and six of them need one merge (srs-rust#1772) or one body line to go green. What waits on you: srs-rust#1772, the two decisions, srs#1082, and a 👍 on the 12-18 reports. Fed by the analyst: not needed.\n6b. Exercises: none open in the group log.\n\n7. What we learned: the budget counts open PRs, so ten red PRs shut the Builder out of new work even with the pause lifted. The unblockers are small and known: one owner merge (srs-rust#1772) clears four PRs, and a classification line clears four more. I1 (ba998e54-073b-49ae-8b01-d84068de1fd8): 0/0 (n/a) for the window since the group-state cycleStart, which is the close itself; whether it is useful, noisy or misleading is yours to give in a session. I2 to I4: pending. Build triggers: not reached (srs-web#560 stays parked).",
+    "rationale": "No new escalation raised: the two proposed decisions and srs-rust#1772 are already open and unchanged; srs-web#874 is a build failure for the Builder, not an out-of-boundary item.",
+    "figures": "merged 0 delegated + 0 owner-merge; open 11 (10 counted); budget 0 of 10, room 0; pause running",
+    "landed_as": "PENDING"
+  },
+  "createdAt": "2026-12-19T11:35:11.718362402+00:00",
+  "updatedAt": "2026-12-19T11:35:11.718366651+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
