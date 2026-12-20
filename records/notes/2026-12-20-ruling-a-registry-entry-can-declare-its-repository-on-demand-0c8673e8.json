@@ -1,0 +1,24 @@
+{
+  "instanceId": "0c8673e8-d585-47e8-8b69-5c37aba58dba",
+  "title": "2026-12-20 · Ruling: a registry entry can declare its repository on-demand",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "owner",
+      "content": "We should add it."
+    },
+    {
+      "name": "context",
+      "label": "What was asked (Claude)",
+      "content": "The question put to the owner: should \"not here now\" be distinguishable from \"broken\"? Today both are `locator-unusable`. Telling them apart means a registry entry declares that its repository is on-demand, a small RFC-049 amendment, and the place where \"how to ask for it\" would attach."
+    }
+  ],
+  "createdAt": "2026-12-20T20:40:07.370148786+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
