@@ -1,0 +1,27 @@
+{
+  "instanceId": "292fff13-da5a-4d51-903e-c6c07bf76494",
+  "title": "2026-12-20 · Identity standards research, and the examples it led to",
+  "tags": [
+    "identity",
+    "exploration",
+    "research"
+  ],
+  "sections": [
+    {
+      "name": "research",
+      "label": "What the standards research found",
+      "content": "Research into existing identity standards (DIDs, Verifiable Credentials, OIDC, OAuth Token Exchange and the agent drafts, SCIM, OpenID Federation, SPIFFE, Sigstore, git SSH signing, PROV, C2PA, ActivityPub, AT Protocol, Matrix, Keyoxide). No standard is worth adopting whole, and none contradicts the core of the draft identity model: testimony-only stamps, one-way recognition and agents as identities of their own all match where the field is going.\n\nWorth adopting as meaning: RFC 8693's delegation (the agent names itself, never only the person) as the meaning of acts-for; OIDC's (iss, sub) as the key of a login binding (GitHub's numeric id, not the login); OpenSSH allowed_signers generated from key bindings for the first signing profile; revocation is final, suspension reversible (W3C status lists, the rule not the mechanism).\n\nWorth learning from: AT Protocol (an id that points at its home instead of containing it; control keys separate from signing keys; verifications held in the verifier's own repository); OpenID Federation and SPIFFE (trust is chosen by the verifier, one-way); Entra's human sponsor for every agent; C2PA's separation of signer, named actor and role.\n\nWhere the model strains: the home steward effectively owns the identity; RFC-046 has no slot for the principal of a write; a signed commit covers a snapshot, not a record; revocation needs a trusted time; kind has no value for an organisation or plain bot.\n\nFull report: reports/Identity standards for SRS.md in the owner's workspace (not in a repository); notes in research_notes/Identity standards for SRS/."
+    },
+    {
+      "name": "examples",
+      "label": "Examples worked into the identity spec (srs#1108)",
+      "content": "Owner asked to work the strained points as examples before fixing any implementation. Four examples added to the identity spec, with the notes they changed:\n\n- A personal domain is lost (Portability): cached copies keep stamps resolving; restore from any clone, or a new identity made successor in each domain on evidence the person still holds.\n- A home steward acts against a member (Portability): the person moves home; the move needs evidence the person controls, not the old home's cooperation. Exposed: a binding on the steward's word alone lets a steward put words in a member's mouth; the person holds nothing the steward cannot override (open: a person-held control key).\n- Two people ask the agent to work on one record (Reference): edits are recorded nowhere in the repository, since RFC-046 stamps creation only; the agent must never stamp a member's own id.\n- A signed change through the save pass (Conformance): clerk save keeps signatures (merge commits) but one commit holds several actors' writes, so the signature proves the snapshot, not any stamp. Corrects the research: our own save pass does not drop signatures. Open: commit per actor, or a per-instance signing profile.\n\nPortability now states that an identity's id never names its home, so moving home keeps it."
+    }
+  ],
+  "createdAt": "2026-12-20T17:31:46.854978779+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
