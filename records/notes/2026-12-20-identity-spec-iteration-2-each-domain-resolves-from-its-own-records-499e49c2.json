@@ -1,0 +1,27 @@
+{
+  "instanceId": "499e49c2-7ad3-42be-8264-7cd696149eca",
+  "title": "2026-12-20 · Identity spec iteration 2: each domain resolves from its own records",
+  "tags": [
+    "identity",
+    "exploration",
+    "prototype"
+  ],
+  "sections": [
+    {
+      "name": "change",
+      "label": "What changed",
+      "content": "The first draft had a membership point at the home identity and resolve through it. The model showed that design going dark when the home is offline and handing every recognising domain's attribution to the home's steward. Iteration 2: every domain keeps its own record of each actor it knows and resolves from those alone. A record may name a home, which issues the id and proposes changes; this domain's steward accepts or declines them. A lost home needs no succession; an agent needs its own record and a local acts-for in each domain; a resolution always belongs to a domain. Spec commit 70f2c5e (srs PR #1109)."
+    },
+    {
+      "name": "check",
+      "label": "What the second check found",
+      "content": "16 scenarios, all consistent. New findings: (1) applying a home's removals at once, as first written in this iteration, erases a member's past attribution, so a binding must be revoked and never removed, which requires bindings to be records with a state and a time (corrected in the spec the same day); (2) 'made before revocation' rests on createdAt, which the writer sets, so it is a claim until a signing profile gives a trusted time; (3) a repository in two domains has two correct readings of one stamp, never merged; (4) local records mean a person's sign-in ids sit in every domain they join; (5) a host needs read access to the domain to stamp a pseudonymous principal. Not yet modelled: bindings as records."
+    }
+  ],
+  "createdAt": "2026-12-20T18:17:05.989925662+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
