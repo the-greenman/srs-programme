@@ -1,0 +1,19 @@
+{
+  "instanceId": "1e01e80a-a671-40c4-bb75-acacf851348f",
+  "title": "2026-12-20 · Federation: what it takes to link repositories",
+  "tags": [
+    "conversation"
+  ],
+  "sections": [
+    {
+      "name": "About",
+      "content": "Owner and Claude Code, 2026-12-20. The conversation surveyed how far SRS planning has reached for cross-repository references (decision 31e9fd27: steps 1 and 3 done, step 2 open), filed the step-2 RFC seed srs#1106 under the new federation epic semanticops.com#88, and then the owner set out what federation needs: registration, read/write, identity, merging copies, slicing, caching."
+    }
+  ],
+  "createdAt": "2026-12-20T13:44:25.755984986+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
