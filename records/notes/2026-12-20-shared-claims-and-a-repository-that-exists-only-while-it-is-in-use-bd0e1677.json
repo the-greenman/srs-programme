@@ -1,0 +1,19 @@
+{
+  "instanceId": "bd0e1677-1acc-4e89-8eda-9157fc0145d4",
+  "title": "2026-12-20 · Shared claims, and a repository that exists only while it is in use",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "owner",
+      "content": "But we cal also share the claims? In my lth setup, I'd want us to build up a shared set of trust relationships rather than having to do this repeatedly?\nAnd a remote repo may only exist when it's being used.\nThis may be worth checking. I want to be able to load my repos into a browser via the relay. It's the safest way to protect my personal data... It's essentially airgapped and not available online if I'm not using it"
+    }
+  ],
+  "createdAt": "2026-12-20T20:28:06.436496073+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
