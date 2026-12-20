@@ -1,0 +1,24 @@
+{
+  "instanceId": "1966752d-7e0d-43ad-a0e9-518b618e634a",
+  "title": "2026-12-20 · On-demand is registry; a trimmed home; a repository that splits into a domain",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "context",
+      "label": "What was asked (Claude)",
+      "content": "Two decisions were put: (1) move the on-demand rule out of RFC-062 into a revision of RFC-049; (2) when a different repository answers at an on-demand locator, report `repository-absent` instead of `id-mismatch`."
+    },
+    {
+      "name": "owner",
+      "content": "1. Yes. This is registry\n2. Yes. Once we get multi-repo srs-web will probably need to handle the multiple live repos directly.\n\nA home repo will be a standard repo, but there should probably be some advisory guardrails that keep it trimmed. It would not be recommended to turn it into its own giant data store.\n\nNow, a little thought experiment that may want to have it's own little bit of prototyping.\n\nA domain as a meta-repo.\nA repo is main of containers.\nA repo can be sliced.\nA slice can be edited and then merged again.\nWhat if we establish a general concept of one repo that splits? It grows until we discover that it makes sense to divide itself into domains that could be hosted independently... But the identity between the whole repo and the root container maybe blurs a little?"
+    }
+  ],
+  "createdAt": "2026-12-20T20:52:29.285309715+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
