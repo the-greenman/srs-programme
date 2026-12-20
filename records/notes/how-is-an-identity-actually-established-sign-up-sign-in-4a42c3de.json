@@ -1,0 +1,20 @@
+{
+  "instanceId": "4a42c3de-b958-4a16-8ab9-2014a4044a65",
+  "title": "How is an identity actually established: sign up, sign in",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner's words (2026-12-20)",
+      "content": "I also need to model how we would actually establish the identity. How would we sign up or sign in? Let's walk through some scenarios"
+    }
+  ],
+  "createdAt": "2026-12-20T16:12:25.425195506+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
