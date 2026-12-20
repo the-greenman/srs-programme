@@ -1,0 +1,20 @@
+{
+  "instanceId": "d1bfe8d5-deab-4d0d-8c81-a5339189a927",
+  "title": "Limehouse Town Hall: shared repos, Hexium acting for several people, one identity in several domains",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner's words (2026-12-20)",
+      "content": "Now, let's walk through what would happen if I set up a set of sts records for the Limehouse town hall. You should be able to find an lth folder and hexium share. It may even have its own repo available. A few other people will need to register. We will have some shared repos. Hexium is an OpenClaw agent. We interact via telegram. But hex will work on behalf of a few people. \n\nI may set myself up in my own personal domain for personal repos. I'll also act on repos in the lth domain, and also in the-organization's domain. So my same identity should ideally be capable of joining multiple domains. It will need to be affirmed by a domain admin"
+    }
+  ],
+  "createdAt": "2026-12-20T16:47:06.897392956+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
