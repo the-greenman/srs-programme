@@ -1,0 +1,25 @@
+{
+  "instanceId": "db1b0141-8cd9-4aab-b2ba-37d6761473a1",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-212",
+    "title": "A repository kept offline on purpose reads as a broken registry entry",
+    "statement": "I keep a personal repository offline and load it into a browser, served through the relay, only while I am using it. A registry has one answer for a repository it cannot reach, `locator-unusable`, the same answer it gives for a wrong path or a dead address. So every link into my repository shows a fault for most of the day, and nobody reading it can tell a repository that is away from an entry that is broken. A browser may also hold a different repository at another time, which reads as a mismatch.",
+    "kind": "condition",
+    "source_ref": [
+      "srs-programme vignettes bd0e1677, 441f5550, 0c8673e8 and 1966752d (the owner, 2026-12-20, conversation 88900fb7)",
+      "RFC-049 [R5] (`locator-unusable`), [R6] (`id-mismatch`)",
+      "Related: SP-143 (a registry server can only be reached from its own machine); SP-210 (no shared domain)"
+    ]
+  },
+  "createdAt": "2026-12-20T20:53:48.211817232+00:00",
+  "updatedAt": "2026-12-20T20:53:48.211818985+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
