@@ -1,0 +1,32 @@
+{
+  "instanceId": "d51bfa78-5a72-468e-bda4-00b38260a059",
+  "title": "2026-12-20 · Identity iteration 3: bindings as records, and whether an update log helps signing",
+  "tags": [
+    "identity",
+    "exploration",
+    "prototype"
+  ],
+  "sections": [
+    {
+      "name": "question",
+      "label": "The owner's question",
+      "content": "\"We scrapped a change log plan from early work. Does an update log with a hash make any kind of signing of changes easier?\""
+    },
+    {
+      "name": "answer",
+      "label": "What the model showed",
+      "content": "Yes for most of it. A log with one signed entry per change (instance id, hash of the state after the change, previous entry, actor, signature by the session's key) gives: a signature per writer per change whatever the commit pattern (the save-pass problem); every writer of an instance, not only the last; detection of a hand-edited record or stamp; and verification in an archive or slice, where git history does not travel. No for time: the chain proves order, and a backdated entry signed with a stolen key verifies. Telling it apart needs a witness who saw the entries before the revocation (a pushed remote, a steward's countersignature). It is not the changelog removed by rfc-decision-2a1e1590: it holds hashes, never old values. Costs: the implementation must write an entry with each change; two clones changing one instance fork the chain and the merger must sign an entry naming both heads, which today's save pass cannot do; actor ids are kept for good."
+    },
+    {
+      "name": "iteration",
+      "label": "Iteration 3",
+      "content": "Package: binding type (bound_id, issuer, evidence, revoked_at), binds and homed-at relation types, identity_state; aliases removed. A binding is revoked, never deleted. RFC-063 Revision 11: a per-instance signature names the instance id and its state, not its Address. Model: 18 scenarios, all consistent. Spec commit on srs PR #1109; findings on srs#1107 and srs#1108."
+    }
+  ],
+  "createdAt": "2026-12-20T18:40:50.689202613+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
