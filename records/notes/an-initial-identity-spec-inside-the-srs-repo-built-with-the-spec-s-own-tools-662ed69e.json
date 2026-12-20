@@ -1,0 +1,20 @@
+{
+  "instanceId": "662ed69e-2981-432a-9f67-643ea420c303",
+  "title": "An initial identity spec inside the SRS repo, built with the spec's own tools",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner's words (2026-12-20)",
+      "content": "We create an initial identity spec inside the SRS repo. We can then build this using the same kinds of tools that we have done for the main spec.\n\nWe can then allow srs-web to support it as standard. And it can handle our initial identity needs while not getting too theoretical"
+    }
+  ],
+  "createdAt": "2026-12-20T14:40:32.120821112+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
