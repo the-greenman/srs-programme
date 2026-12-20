@@ -1,0 +1,27 @@
+{
+  "instanceId": "41ed2096-0ad0-442c-995e-81d649648dd9",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-210",
+    "title": "Repositories and identities belong to no shared domain",
+    "statement": "Once records link across repositories, the repository a link points into and the actor who made it must mean the same thing on every side. Today nothing names the domain they exist within. A repositoryId means something only to the registry that lists it, and each machine or relay keeps its own. An actor id is whatever string a session stamps, listed separately by each repository that cares (muSrs keeps agent and role records and coherence rule 12; the same agent is claude-code here and agent:234bcc6a through the relay). Unattributed relay writes had to be repaired after the fact. So who wrote a cross-repository link, and which repository it really means, cannot be stated once for the whole federation, and there is nothing to sign changes against later.",
+    "kind": "condition",
+    "source_ref": [
+      "srs-programme vignettes 53534220 and 3e7befaf (the owner, 2026-12-20, conversation 88900fb7)",
+      "muSrs run reports f5296fcf (relay actor listed under OWNER) and 22c0d221 (late attribution of 25 relay records)",
+      "RFC-046 (createdBy: testimony, never authority); RFC-049 (registry boundary)",
+      "Related: SP-161 'A claimed author cannot be checked' (signatures); srs#376 (hashes, signatures, namespace authority, parked)",
+      "Name collision: 'domain' here is a federation/trust domain, not the method's problem domain"
+    ]
+  },
+  "createdAt": "2026-12-20T13:53:51.398058357+00:00",
+  "updatedAt": "2026-12-20T13:53:51.398059928+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

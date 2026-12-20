@@ -1,0 +1,21 @@
+{
+  "instanceId": "53534220-0812-4627-ba9a-0d4f569bc338",
+  "title": "Owner: federation identity sits at the heart; repositories and identities exist within a domain; signed changes",
+  "tags": [
+    "vignette",
+    "federation",
+    "identity"
+  ],
+  "sections": [
+    {
+      "name": "Owner, verbatim (2026-12-20)",
+      "content": "The federation identity is going to sit at the heart of lots of this. We need a domain that we exist within. A repo exists within a domain, and an identity too. We have never looked at the identity layer before. But it's starting to be important. We will need to be able to support signed changes at some point."
+    }
+  ],
+  "createdAt": "2026-12-20T13:52:41.574636605+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
