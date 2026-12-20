@@ -1,0 +1,20 @@
+{
+  "instanceId": "a50390cf-fd79-41b2-965d-fc02f571b9d4",
+  "title": "The identity layer may be a different spec; SRS provides the anchors",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner's words (2026-12-20)",
+      "content": "I fear that we might be crossing a boundary into a different spec. Should the identity layer be able to evolve on its own?\n\nI feel that there may need to be different implementations of how signed changes could work. And different ways that roles and agency can be mapped.\n\nMaybe SRS just needs to be providing the anchors"
+    }
+  ],
+  "createdAt": "2026-12-20T14:34:55.652981774+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
