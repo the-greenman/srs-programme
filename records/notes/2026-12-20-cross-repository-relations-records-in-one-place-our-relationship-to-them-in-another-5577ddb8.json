@@ -1,0 +1,19 @@
+{
+  "instanceId": "5577ddb8-6f32-49eb-8d9e-331a3b4c0896",
+  "title": "2026-12-20 · Cross-repository relations: records in one place, our relationship to them in another",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "owner",
+      "content": "Ah. So, when we have cross repo relations, we are able to maintain different parts of a system in different places.\n\nThis essentially allows us to maintain a set of data records in one repo, and all our data about our relationship with them In another?\n\nSo multiple users each have separate claims about the relevance of each item?\n\nCould a relationship in one repo hold a relationship between objects in two different repos? Feels hard to manage ?"
+    }
+  ],
+  "createdAt": "2026-12-20T20:23:13.257267912+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
