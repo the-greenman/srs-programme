@@ -1,0 +1,23 @@
+{
+  "instanceId": "ddd4133e-cab6-4345-8c4a-6c51d7901cbe",
+  "title": "2026-12-20 · Rulings on RFC-062's open questions; a moved record as a forward; split prerequisites; hostile home",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "context",
+      "content": "Asked: RFC-062 open questions 1 (must a cross-repository relation carry an actor; A = no requirement), 2 (may contains and precedes cross repositories; the draft allows), 3 (which revision step; 14 recommended), and item 4, the identity spec's proposed rule that write access is not stewardship. Then the open findings from the split experiment and the hostile home."
+    },
+    {
+      "name": "owner",
+      "content": "1. A is fine. \n2. Yes. \n3. 14\n 4. Write access is not stewardship \n\nLet's continue the prototyping and exploring to allow for a moved record. This could also work as a forward? Like a multi level graph query. A relay host could choose to proxy the relation transparently, or return the moved. Both are possible I suppose.\n\nA split should only be possible if no record is shared. This can be a prerequisite. Not every container can be a split. \n\nA split package can adopt the same packages by default... But this is a tooling choice for how a valid repo is formed. The resulting repo should just be valid.\n\nHostile home is a potential problem in a federation. Can we research or experiment with options?"
+    }
+  ],
+  "createdAt": "2026-12-20T23:36:56.336596196+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
