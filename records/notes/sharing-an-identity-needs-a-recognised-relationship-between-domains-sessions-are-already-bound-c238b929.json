@@ -1,0 +1,20 @@
+{
+  "instanceId": "c238b929-cb81-406f-8317-4b0998680cf9",
+  "title": "Sharing an identity needs a recognised relationship between domains; sessions are already bound",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "Owner's words (2026-12-20)",
+      "content": "An identity can only be shared if we have a recognised relationship between the domains. The federation must exist so that we can reach the home repo. \n\nHexium knows who is talking to it. Each telegram session is already bound. We should adopt some of that"
+    }
+  ],
+  "createdAt": "2026-12-20T17:01:43.533144767+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
