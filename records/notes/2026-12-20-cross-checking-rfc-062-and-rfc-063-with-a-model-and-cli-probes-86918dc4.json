@@ -1,0 +1,32 @@
+{
+  "instanceId": "86918dc4-7ff4-4693-bf1f-81ca1c7ece8b",
+  "title": "2026-12-20 · Cross-checking RFC-062 and RFC-063 with a model and CLI probes",
+  "tags": [
+    "identity",
+    "exploration",
+    "prototype"
+  ],
+  "sections": [
+    {
+      "name": "method",
+      "label": "What was done",
+      "content": "An executable model (one file, rfcs/prototypes/rfc-062-063/model.mjs in the RFC worktree, uncommitted with the Draft RFCs) implements the rules of RFC-062, RFC-063 and the identity layer's resolution as written, and runs 13 scenarios. The reference CLI (build 729) was probed for which operations already count as an update. All scenarios are consistent with the texts; 10 findings came from writing the model. Full findings: srs#1107 and srs#1108 comments."
+    },
+    {
+      "name": "rfc",
+      "label": "Against RFC-063 (folded as Revision 10)",
+      "content": "1. Build 729 stores any unknown top-level key sent in a request, so an `updatedBy` can be planted before the revision; the migration must refuse such a corpus, not re-stamp it. Fixed.\n2. Tag changes do not set `updatedAt` and Note updates never write it, so `updatedBy` and `updatedAt` could describe different changes; [R6] now requires both in one write. Fixed.\n3. In a corpus not yet migrated, an actor session cannot update but an actor-less one can. Left to the owner as Open Question 3 (recommended: keep the refusal, migrate promptly)."
+    },
+    {
+      "name": "identity",
+      "label": "Against the identity layer (not yet folded)",
+      "content": "4. No outcome is named for a stamp that claims a delegation the domain's acts-for does not back.\n5. A host that knows only a chat sender must look up the identity id in the domain before it can stamp a pseudonymous principal; before pairing it should stamp none.\n6. A membership that only points at the home identity resolves nothing when the home is offline. Prototype answer: the membership carries a snapshot of what its steward affirmed.\n7. With live resolution through the home, a home steward's rebinding takes effect in every recognising domain at once. With a snapshot, each domain keeps what its own steward affirmed and sees a change at home as something to affirm or decline.\n8. 'New identity supersedes old identity', held by a third domain, has two foreign ends, which RFC-062 [R2] refuses. Succession across domains works as succession of memberships.\n9. Attribution after the fact does not follow a copy: a slice's instance is a different Address.\n10. An agent's acts-for in the home domain does not hold elsewhere by itself; the agent needs its own membership and a local acts-for, affirmed by that domain's steward."
+    }
+  ],
+  "createdAt": "2026-12-20T18:10:58.656151759+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
