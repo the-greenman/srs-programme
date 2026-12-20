@@ -1,0 +1,26 @@
+{
+  "instanceId": "2bda7f73-6508-4072-aea6-486f8fbd0dd8",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-211",
+    "title": "An agent's action cannot be traced to the person or role it acts for",
+    "statement": "An agent sometimes acts under a person's direct instruction and sometimes as a role in the system, but a stamp records only who typed: kind human or ai and an id. Nothing says on whose instruction an agent wrote, or which role it held when it wrote. muSrs works around this in application data: the relay's actor ids are listed under OWNER (instruction), and a role record 'MuSRS relay' gets authored-by relations after the fact (role). Each repository that cares invents its own mapping, so agency and office cannot be read the same way across repositories, and cannot be signed against later.",
+    "kind": "condition",
+    "source_ref": [
+      "srs-programme vignettes e8ea7d06, a50390cf and 662ed69e (the owner, 2026-12-20, conversation 88900fb7)",
+      "muSrs run reports f5296fcf (relay actor listed under OWNER) and 22c0d221 (role record and late authored-by attribution)",
+      "RFC-046 (createdBy is testimony only); rfc-decision-16b20c56 (promotion into office only by verification)",
+      "Related: SP-210 (no shared domain); SP-161 (a claimed author cannot be checked)"
+    ]
+  },
+  "createdAt": "2026-12-20T14:42:23.077017693+00:00",
+  "updatedAt": "2026-12-20T14:42:23.077019351+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
