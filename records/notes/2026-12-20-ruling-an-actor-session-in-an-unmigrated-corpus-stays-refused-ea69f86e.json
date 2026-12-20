@@ -1,0 +1,29 @@
+{
+  "instanceId": "ea69f86e-6575-4444-835c-11215b86f453",
+  "title": "2026-12-20 · Ruling: an actor session in an unmigrated corpus stays refused",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "context",
+      "label": "What was asked (Claude)",
+      "content": "Two items were put. (1) The signed update log in the identity spec: defer it (recommended), leave it as a candidate, or remove it. (2) RFC-063 Open Question 3, an actor session updating a corpus not yet migrated: (a) keep the refusal and migrate every repository the day the release lands (recommended), or (b) let the update through without stamping `updatedBy`."
+    },
+    {
+      "name": "owner",
+      "content": "A is fine"
+    },
+    {
+      "name": "reading",
+      "label": "How it was read (Claude)",
+      "content": "Read as option (a) of item 2, the only lettered option. Item 1's options were not lettered; its first, recommended option (defer) was applied as well, and the owner was told so."
+    }
+  ],
+  "createdAt": "2026-12-20T21:17:10.932016108+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
