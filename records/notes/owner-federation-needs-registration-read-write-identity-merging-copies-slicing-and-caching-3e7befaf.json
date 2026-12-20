@@ -1,0 +1,20 @@
+{
+  "instanceId": "3e7befaf-1220-470f-a5d5-fa528e105b14",
+  "title": "Owner: federation needs registration, read/write, identity, merging copies, slicing and caching",
+  "tags": [
+    "vignette",
+    "federation"
+  ],
+  "sections": [
+    {
+      "name": "Owner, verbatim (2026-12-20)",
+      "content": "So, my first federation question is how we register a repo. Every repo has a uuid so that should generally be a matter of holding the registry of locations.\n\nThen some will be writable and some read only. We already have that covered.\n\nOur muSrs already has some challenges with agent and user identity. We may need to understand that a bit.\n\nAnd then we need the merging of changes from copies of repos.\n\nAnd then it will cross to repo slicing.\nAnd also repo caching."
+    }
+  ],
+  "createdAt": "2026-12-20T13:44:31.850168727+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
