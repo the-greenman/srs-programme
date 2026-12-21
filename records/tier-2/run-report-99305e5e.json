@@ -1,0 +1,23 @@
+{
+  "instanceId": "99305e5e-21df-4d6b-8866-2d2bc7a2cd23",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "Programme dream 2026-12-21",
+    "run_date": "2026-12-21",
+    "chose": "Dreamed over 27 vignettes since 2026-12-14 in 2 batches: 30 links proposed, 24 kept (24 written, 11 records), 11 evidence comments, 3 refinement suggestions, 0 new problems.",
+    "rationale": "Weekly programme dream (clerk routines/programme-dream.md). Suggests only; nothing affirmed, ranked or decided. Readers proposed, a checker per batch rejected 6 links. No concern recurred on two days as a new problem.",
+    "figures": "vignettes 27; links proposed 30, kept 24; evidence comments 11; refinements 3; new problems 0; domains with problems 8 -> 8",
+    "landed_as": "PR (dream-2026-12-21)"
+  },
+  "createdAt": "2026-12-21T06:14:49.667859180+00:00",
+  "updatedAt": "2026-12-21T06:14:49.667867041+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

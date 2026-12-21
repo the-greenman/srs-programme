@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "36c2d18d-3d3c-424e-88a0-0cc89a1e2197",
+  "relationType": "evidences",
+  "sourceInstanceId": "53e637fd-0b0f-44bc-8095-de00b485faea",
+  "targetInstanceId": "4db9bde2-998c-489b-84f2-77730a7220c8",
+  "createdAt": "2026-12-21T06:12:59.886254278+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · touches · \"We can create a brain folder there with inbox and outputs\""
+}

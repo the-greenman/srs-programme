@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "a2f504cb-8842-44af-929b-e943ec07293b",
+  "relationType": "evidences",
+  "sourceInstanceId": "1966752d-7e0d-43ad-a0e9-518b618e634a",
+  "targetInstanceId": "db1b0141-8cd9-4aab-b2ba-37d6761473a1",
+  "createdAt": "2026-12-21T06:13:07.248551811+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · retells · \"report `repository-absent` instead of `id-mismatch`. 1. Yes. This is registry\""
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "522e24ef-0bae-452c-b038-8ccce3c30fcb",
+  "relationType": "evidences",
+  "sourceInstanceId": "441f5550-321e-4d8b-a785-2a729af40214",
+  "targetInstanceId": "db1b0141-8cd9-4aab-b2ba-37d6761473a1",
+  "createdAt": "2026-12-21T06:13:08.593655540+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · retells · \"If I really had a personal repo that I kept offline, I'd also need to be able to have a way for it to be requested.\""
+}

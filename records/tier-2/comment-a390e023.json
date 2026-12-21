@@ -1,0 +1,22 @@
+{
+  "instanceId": "a390e023-27b5-4499-a1fb-156d325e04d3",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-21 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-20 · retells · \"we need the merging of changes from copies of repos.\" (Owner: federation needs registration, read/write, identity, merging copies, slicing and caching)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-21T06:13:17.848422860+00:00",
+  "updatedAt": "2026-12-21T06:13:17.848434275+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

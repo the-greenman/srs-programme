@@ -1,0 +1,22 @@
+{
+  "instanceId": "5bc495e3-d7dc-4259-b054-6c4a51de5f3d",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-21 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-20 · touches · \"hex will work on behalf of a few people\" (Limehouse Town Hall: shared repos, Hexium acting for several people, one identity in several domains)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-21T06:13:15.599098465+00:00",
+  "updatedAt": "2026-12-21T06:13:15.599106898+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

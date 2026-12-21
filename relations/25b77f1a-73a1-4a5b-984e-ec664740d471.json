@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "25b77f1a-73a1-4a5b-984e-ec664740d471",
+  "relationType": "evidences",
+  "sourceInstanceId": "5577ddb8-6f32-49eb-8d9e-331a3b4c0896",
+  "targetInstanceId": "c8167ce7-9fbd-4891-b09a-721e33d20398",
+  "createdAt": "2026-12-21T06:13:05.449302705+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · retells · \"when we have cross repo relations, we are able to maintain different parts of a system in different places.\""
+}

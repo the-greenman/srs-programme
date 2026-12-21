@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "8d2c240a-d072-4229-99bc-02e5359f20d7",
+  "relationType": "evidences",
+  "sourceInstanceId": "3e7befaf-1220-470f-a5d5-fa528e105b14",
+  "targetInstanceId": "c8167ce7-9fbd-4891-b09a-721e33d20398",
+  "createdAt": "2026-12-21T06:13:04.084429975+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · touches · \"how we register a repo. Every repo has a uuid so that should generally be a matter of holding the registry of locations.\""
+}

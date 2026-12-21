@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "ace55b90-8641-47c1-ac0b-03d53f107649",
+  "relationType": "evidences",
+  "sourceInstanceId": "0c8673e8-d585-47e8-8b69-5c37aba58dba",
+  "targetInstanceId": "db1b0141-8cd9-4aab-b2ba-37d6761473a1",
+  "createdAt": "2026-12-21T06:13:08.128140977+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · retells · \"should \"not here now\" be distinguishable from \"broken\"? Today both are `locator-unusable`.\""
+}

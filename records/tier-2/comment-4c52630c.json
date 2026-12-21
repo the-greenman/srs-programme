@@ -1,0 +1,22 @@
+{
+  "instanceId": "4c52630c-a588-4f95-a220-829cda7c5d2b",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-21 linked 4 vignettes from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-20 · touches · \"it will cross to repo slicing. And also repo caching.\" (Owner: federation needs registration, read/write, identity, merging copies, slicing and caching)\n- 2026-12-20 · touches · \"A split should only be possible if no record is shared. This can be a prerequisite.\" (2026-12-20 · Rulings on RFC-062's open questions; a moved record as a forward; split prerequisites; hostile home)\n- 2026-12-20 · touches · \"If a repo is to split, it's ok to require the construction of a splittable seam. This is a mitosis process perhaps\" (2026-12-20 · Rulings: home revocations marked as the home's word; the anchor exception; a split as mitosis)\n- 2026-12-20 · touches · \"What if we establish a general concept of one repo that splits?\" (2026-12-20 · On-demand is registry; a trimmed home; a repository that splits into a domain)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-21T06:13:18.987244938+00:00",
+  "updatedAt": "2026-12-21T06:13:18.987254967+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

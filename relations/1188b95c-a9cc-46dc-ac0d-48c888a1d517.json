@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "1188b95c-a9cc-46dc-ac0d-48c888a1d517",
+  "relationType": "evidences",
+  "sourceInstanceId": "ddd4133e-cab6-4345-8c4a-6c51d7901cbe",
+  "targetInstanceId": "639f8f3d-c051-4170-8c0c-6395c00d7e99",
+  "createdAt": "2026-12-21T06:13:06.341785841+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · touches · \"A split should only be possible if no record is shared. This can be a prerequisite.\""
+}
