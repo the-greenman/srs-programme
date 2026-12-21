@@ -1,0 +1,23 @@
+{
+  "instanceId": "ee80cf21-ad5d-41db-b953-ed54a7927e0d",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Agent-supported editor: cycle close 2026-12-21",
+    "run_date": "2026-12-21",
+    "chose": "WG Agent-supported editor: cycle 2026-12-20 11:30 to 2026-12-21 11:30 UTC\n1. Decisions for you: none new. Still waiting on you, unchanged: merge srs-rust#1772 (schema mirror sync, `gate:owner-merge`, open since 2026-12-08), which keeps srs-rust#1773 red; srs-web#709 (P1 bug, `needs-input`, untouched since 2026-11-04) and srs-web#626 (`needs-input`, since 2026-11-30). Action needed: approve (#1772), decide (#709, #626). Urgency: medium. The group has merged nothing since 2026-12-10 (11 days) and is paused on unacknowledged reports; the rfc-drafter's runs are also blocked by the pause (finding 77568b7f).\n2. Decided within mandate: none. No proposed decision in the group log (18 ratified, 1 superseded, 1 abandoned), so no group session was held.\n3. Done: 0 merged this cycle (0 delegated, 0 owner-merge). Last group merge: srs-web#867 on 2026-12-10.\n4. Stuck or lost: srs-rust#1773 (core read of a comment's current state, `gate:auto-merge`) is red on `Schema Drift` only because the mirror is behind `srs`; #1772 is the fix. It carries a reviewer quorum comment (approve, no findings). Needs-input: srs-web#709, #626. srs-web#634 is still open and `ready` though the work merged in srs-web#867; close it if its acceptance is met. No quorum gaps, no claims released.\n5. Budget: 0 of 10 delegated merges this cycle; 1 open (srs-rust#1773). Pause state: paused: 2 reports unacknowledged.\n5b. Awaiting ratification: none recorded as proposed.\n6. Next: ready group issues: 7 (srs-web#847, #787, #634, #601; srs#1030, srs#387; srs-rust#1527, served by open PR #1773). Top 3 in the Builder's order (no local priorities; priority P2, then oldest): srs-web#601, #634, #787. Open group PRs: 1. Budget left: 9, but the pause means nothing new is built or merged. Queue fed for about 1 cycle at budget 10. Waits on you: merge #1772; #709, #626; a 👍 on this or the last report. Fed by the analyst: not needed.\n6b. Exercises: none open.\n7. What we learned: one owner-merge PR (the schema mirror) has held an auto-merge PR red for 10 days, and the unacknowledged-report rule now pauses the whole group, so the budget goes unused and other routines stop too. Merging #1772 and a 👍 would restart it. I1 (measurement-result 516bb39c-dbac-41ad-b13b-f14f7734eca3): 0 of 0 merged PRs in the window, n/a; the useful/noisy/misleading line is yours to give in a session. I2 to I4: pending. Build triggers: ratified decisions are well past 10; srs-web#560 may be ready to unpark.",
+    "rationale": "No escalations raised: nothing new is outside the mandate; carried items (srs-rust#1772, srs-web#709, #626) are listed unchanged. Paused state reported as the brief requires.",
+    "figures": "merged 0 of 10; open 1 counted; ready 7; paused: 2 reports unacknowledged",
+    "landed_as": "pending"
+  },
+  "createdAt": "2026-12-21T11:33:49.044114538+00:00",
+  "updatedAt": "2026-12-21T11:33:49.044119552+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
