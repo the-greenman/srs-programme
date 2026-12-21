@@ -1,0 +1,22 @@
+{
+  "instanceId": "ee64f96b-3b7e-4999-ad7e-1f4bfcaa7c39",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-21 linked 3 vignettes from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-20 · retells · \"when we have cross repo relations, we are able to maintain different parts of a system in different places.\" (2026-12-20 · Cross-repository relations: records in one place, our relationship to them in another)\n- 2026-12-20 · touches · \"how we register a repo. Every repo has a uuid so that should generally be a matter of holding the registry of locations.\" (Owner: federation needs registration, read/write, identity, merging copies, slicing and caching)\n- 2026-12-20 · touches · \"may contains and precedes cross repositories; the draft allows ... Yes.\" (2026-12-20 · Rulings on RFC-062's open questions; a moved record as a forward; split prerequisites; hostile home)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-21T06:13:16.743021854+00:00",
+  "updatedAt": "2026-12-21T06:13:16.743031729+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "e02abc45-6604-4074-bfe3-7a4ef435812b",
+  "relationType": "evidences",
+  "sourceInstanceId": "3e7befaf-1220-470f-a5d5-fa528e105b14",
+  "targetInstanceId": "639f8f3d-c051-4170-8c0c-6395c00d7e99",
+  "createdAt": "2026-12-21T06:13:05.000863229+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · touches · \"it will cross to repo slicing. And also repo caching.\""
+}

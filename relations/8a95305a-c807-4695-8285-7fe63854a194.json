@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "8a95305a-c807-4695-8285-7fe63854a194",
+  "relationType": "evidences",
+  "sourceInstanceId": "bd0e1677-1acc-4e89-8eda-9157fc0145d4",
+  "targetInstanceId": "db1b0141-8cd9-4aab-b2ba-37d6761473a1",
+  "createdAt": "2026-12-21T06:13:09.058685972+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · retells · \"a remote repo may only exist when it's being used ... It's essentially airgapped and not available online if I'm not using it\""
+}

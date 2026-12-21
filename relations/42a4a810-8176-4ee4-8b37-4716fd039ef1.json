@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "42a4a810-8176-4ee4-8b37-4716fd039ef1",
+  "relationType": "evidences",
+  "sourceInstanceId": "c238b929-cb81-406f-8317-4b0998680cf9",
+  "targetInstanceId": "41ed2096-0ad0-442c-995e-81d649648dd9",
+  "createdAt": "2026-12-21T06:13:02.254563550+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · retells · \"An identity can only be shared if we have a recognised relationship between the domains.\""
+}

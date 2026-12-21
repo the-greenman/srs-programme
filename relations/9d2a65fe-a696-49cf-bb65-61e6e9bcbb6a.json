@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "9d2a65fe-a696-49cf-bb65-61e6e9bcbb6a",
+  "relationType": "evidences",
+  "sourceInstanceId": "3e7befaf-1220-470f-a5d5-fa528e105b14",
+  "targetInstanceId": "b7728647-8547-4b39-ad72-280848e4221b",
+  "createdAt": "2026-12-21T06:13:04.540713507+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · retells · \"we need the merging of changes from copies of repos.\""
+}

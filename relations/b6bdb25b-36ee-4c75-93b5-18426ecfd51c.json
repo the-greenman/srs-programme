@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "b6bdb25b-36ee-4c75-93b5-18426ecfd51c",
+  "relationType": "evidences",
+  "sourceInstanceId": "d1bfe8d5-deab-4d0d-8c81-a5339189a927",
+  "targetInstanceId": "2bda7f73-6508-4072-aea6-486f8fbd0dd8",
+  "createdAt": "2026-12-21T06:13:03.202276305+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · touches · \"hex will work on behalf of a few people\""
+}

@@ -1,0 +1,22 @@
+{
+  "instanceId": "89838859-bc78-4757-bdfa-d1994148d75d",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-21 suggests a refinement: broaden.\n\n**What the vignettes add.** The statement (as far as the catalogue shows it) says a repository and an actor must mean the same thing across linked repositories, because no domain is named. The vignettes add: (1) identity sharing depends on a recognised relationship between domains, and federation must exist so the home repo can be reached (c238b929); (2) one identity should be able to join several domains, each join affirmed by a domain admin (d1bfe8d5, the Limehouse Town Hall walk-through with Hexium acting for several people); (3) establishing an identity (sign up, sign in) is not yet modelled (4a42c3de); (4) a boundary worry: the identity layer, signed changes and role mapping may be a separate spec that evolves on its own, with SRS only providing the anchors (a50390cf). So the problem widens from naming the domain to how identities join domains and where SRS's responsibility stops.\n\n**Proposed.** Once records link across repositories, the repository a link points into and the actor who made it must mean the same thing on every side, yet nothing names the domain they exist within. One identity needs to join several domains, each join affirmed by a domain admin, and sharing it needs a recognised relationship between those domains; how an identity is first established is not modelled, and how much of this SRS should own, rather than only providing the anchors, is open.\n\n**Depth.** Four vignettes, all from one conversation on 2026-12-20; two retell the domain-relationship and multi-domain identity concern, two touch adjacent questions (sign-up/sign-in, spec boundary). One day only so far; recurrence on other dates is not yet shown. The record is still a suggestion (not affirmed).\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-21T06:13:22.506965423+00:00",
+  "updatedAt": "2026-12-21T06:13:22.506977048+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

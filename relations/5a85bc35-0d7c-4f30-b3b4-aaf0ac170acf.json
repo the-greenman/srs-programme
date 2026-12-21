@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "5a85bc35-0d7c-4f30-b3b4-aaf0ac170acf",
+  "relationType": "evidences",
+  "sourceInstanceId": "db325568-bca8-4a26-b0d4-9ce33a5a0c4f",
+  "targetInstanceId": "4db9bde2-998c-489b-84f2-77730a7220c8",
+  "createdAt": "2026-12-21T06:13:00.349065129+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · touches · \"Our dataset will also be reusing the domains and personas for workshops\""
+}

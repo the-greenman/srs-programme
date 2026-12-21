@@ -1,0 +1,22 @@
+{
+  "instanceId": "6e9e8555-8e8a-4cb0-b5d1-5a645ba6b6a2",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-21 linked 4 vignettes from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-20 · retells · \"report `repository-absent` instead of `id-mismatch`. 1. Yes. This is registry\" (2026-12-20 · On-demand is registry; a trimmed home; a repository that splits into a domain)\n- 2026-12-20 · retells · \"should \"not here now\" be distinguishable from \"broken\"? Today both are `locator-unusable`.\" (2026-12-20 · Ruling: a registry entry can declare its repository on-demand)\n- 2026-12-20 · retells · \"If I really had a personal repo that I kept offline, I'd also need to be able to have a way for it to be requested.\" (2026-12-20 · An on-demand repository that can be signalled for)\n- 2026-12-20 · retells · \"a remote repo may only exist when it's being used ... It's essentially airgapped and not available online if I'm not using it\" (2026-12-20 · Shared claims, and a repository that exists only while it is in use)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-21T06:13:20.156599784+00:00",
+  "updatedAt": "2026-12-21T06:13:20.156608291+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

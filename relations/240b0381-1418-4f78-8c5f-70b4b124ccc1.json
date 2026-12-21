@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "240b0381-1418-4f78-8c5f-70b4b124ccc1",
+  "relationType": "evidences",
+  "sourceInstanceId": "a50390cf-fd79-41b2-965d-fc02f571b9d4",
+  "targetInstanceId": "1615bd28-1c5d-4d29-bf02-8c123f887388",
+  "createdAt": "2026-12-21T06:13:01.774807865+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · touches · \"there may need to be different implementations of how signed changes could work\""
+}

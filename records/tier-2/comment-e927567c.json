@@ -1,0 +1,22 @@
+{
+  "instanceId": "e927567c-ffb0-41f3-834a-0ec725b03e77",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-21 suggests a refinement: broaden.\n\n**What the vignettes add.** The current statement is about one writer wanting essays in their own repo linking out to muSrs. The vignettes widen it to a federation: (1) 3e7befaf (2026-12-20): 'how we register a repo. Every repo has a uuid so that should generally be a matter of holding the registry of locations', with some repos writable and some read-only, plus identity, merging changes from copies, slicing and caching. (2) 5577ddb8 (2026-12-20): cross-repo relations let us 'maintain different parts of a system in different places', records in one repo and 'all our data about our relationship with them' in another, with multiple users holding separate claims about the same items. (3) ddd4133e (2026-12-20): ruling that contains and precedes may cross repositories, and a cross-repo relation needs no actor.\n\n**Proposed.** A repository grows large, so I want to keep different parts of a system in different places: records in one repository and my relationships to them (claims, essays, relevance) in another, linked across a federation of repositories. Today a relation or reference must resolve inside its own repository, so there is no way to link across repositories, to say which repositories exist and where, or to keep working when they differ in who may write.\n\n**Depth.** Three vignettes, all dated 2026-12-20, so one conversation burst. The original statement came from the muSrs essay case. The concern is recurring in direction: registration, identity, merging, slicing and caching are all named as follow-on questions. Unresolved, and the owner flags it as 'Feels hard to manage' for relations spanning two repos. Registry, read/write, identity, merging, slicing and caching look like separate problems that should be split out when they are suggested, not folded into this record.\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-21T06:13:24.771778571+00:00",
+  "updatedAt": "2026-12-21T06:13:24.771854074+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

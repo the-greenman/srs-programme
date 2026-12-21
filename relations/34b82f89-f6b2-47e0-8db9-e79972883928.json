@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "34b82f89-f6b2-47e0-8db9-e79972883928",
+  "relationType": "evidences",
+  "sourceInstanceId": "bc103526-18a7-46f8-af30-b090b8869713",
+  "targetInstanceId": "aff8bc37-ca8d-4d03-99d6-a2fb36c699ab",
+  "createdAt": "2026-12-21T06:12:59.434398203+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · touches · \"Is the Coda Workshop database (series, session, module, component) the one meant?\""
+}

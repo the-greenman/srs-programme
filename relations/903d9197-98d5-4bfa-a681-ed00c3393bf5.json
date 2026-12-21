@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "903d9197-98d5-4bfa-a681-ed00c3393bf5",
+  "relationType": "evidences",
+  "sourceInstanceId": "24a34cbb-9b87-4675-bcd5-3212b1095332",
+  "targetInstanceId": "9ec559ce-b684-40c9-8faf-228bf534ec3d",
+  "createdAt": "2026-12-21T06:12:58.982315954+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · touches · \"A story's data parts claim only what their data shows now ... and no inference in the caption that the data cannot carry.\""
+}

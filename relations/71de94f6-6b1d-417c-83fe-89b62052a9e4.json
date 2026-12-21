@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "71de94f6-6b1d-417c-83fe-89b62052a9e4",
+  "relationType": "evidences",
+  "sourceInstanceId": "1966752d-7e0d-43ad-a0e9-518b618e634a",
+  "targetInstanceId": "639f8f3d-c051-4170-8c0c-6395c00d7e99",
+  "createdAt": "2026-12-21T06:13:07.689203741+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-21 · touches · \"What if we establish a general concept of one repo that splits?\""
+}
