@@ -1,0 +1,23 @@
+{
+  "instanceId": "e84cdfac-0262-4508-be28-2629e7940d64",
+  "title": "2026-12-20 · Rulings: home revocations marked as the home's word; the anchor exception; a split as mitosis",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "context",
+      "content": "Asked: (1) adopt the fourth hostile-home policy (a home's revocation applies from the time this domain learned of it, marked as the home's word, so one act by the steward lifts all of it) as the proposed rule in the identity spec; (2) may a container split when the only shared record is its own anchor, the stand-in taking the anchor's place in the listing."
+    },
+    {
+      "name": "owner",
+      "content": "1. Yes. Policy 4.\n2. We can make the anchor exception. This is getting dangerously close to a structural relation special case, but it's not quite there. Do we need to define anything special for the standin? Is there any kind of race condition here? If a repo is to split, it's ok to require the construction of a splittable seam. This is a mitosis process perhaps"
+    }
+  ],
+  "createdAt": "2026-12-20T23:52:04.839650639+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
