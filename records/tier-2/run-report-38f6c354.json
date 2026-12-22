@@ -1,0 +1,23 @@
+{
+  "instanceId": "38f6c354-4156-439d-acdd-45bcfd368b18",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Agent-supported editor: cycle 2026-12-22",
+    "run_date": "2026-12-22",
+    "chose": "<!-- wg-report cycle=2026-12-22 group=wg:agent-editor -->\nPaused: 2 reports unacknowledged. Receive in a session or react 👍 to resume.\n\nWG Agent-supported editor: cycle 2026-12-21 11:30 to 2026-12-22 11:30 UTC\n1. Decisions for you: none new. Still waiting on you, unchanged: merge srs-rust#1772 (schema mirror sync, `gate:owner-merge`, open since 2026-12-08), which keeps srs-rust#1773 red; srs-web#709 (P1 bug, `needs-input`, untouched since 2026-11-04) and srs-web#626 (`needs-input`, since 2026-11-30). Action needed: approve (#1772), decide (#709, #626). Urgency: medium. The group has merged nothing since 2026-12-10 (12 days).\n2. Decided within mandate: none. No proposed decision in the group log, so no group session was held.\n3. Done: 0 merged this cycle (0 delegated, 0 owner-merge). Last group merge: srs-web#867 on 2026-12-10.\n4. Stuck or lost: srs-rust#1773 (`gate:auto-merge`, reviewer quorum approve, no findings) is red only on Schema Drift until #1772 merges. Needs-input: srs-web#709, #626. srs-web#634 is still open and `ready` though its work merged in srs-web#867; close it if its acceptance is met. No quorum gaps, no claims released.\n5. Budget: 0 of 10 delegated merges this cycle; 1 open (srs-rust#1773). Pause state: paused: 2 reports unacknowledged.\n5b. Awaiting ratification: none recorded as proposed.\n6. Next: ready group issues: 7 (srs-web#847, #787, #634, #601; srs#1030, srs#387; srs-rust#1527, served by open PR #1773). Top 3 in the Builder's order (no local priorities): srs-web#601, #634, #787. Open group PRs: 1. Budget left: 9, but the pause means nothing new is built or merged. Queue fed for about 1 cycle at budget 10. Waits on you: merge #1772; #709, #626; a 👍 on a report. Fed by the analyst: not needed.\n6b. Exercises: none open.\n7. What we learned: the unacknowledged-report pause is the binding constraint: the budget goes unused until you react or receive a report in a session. I1 (measurement-result 6291e6a1-bfe6-4aab-9d64-fb27ab69a4dd): 0 of 0 merged PRs in the window, n/a; the useful/noisy/misleading line is yours to give in a session. I2 to I4: pending. Build triggers: ratified decisions are well past 10; srs-web#560 may be ready to unpark.\n",
+    "rationale": "No new escalation: the open items (srs-rust#1772, srs-web#709, #626) were escalated in earlier reports and are carried unchanged.",
+    "figures": "merged 0 of 10; open 1; needs-input 2; pause: 2 reports unacknowledged",
+    "landed_as": "pending"
+  },
+  "createdAt": "2026-12-22T11:33:16.030491458+00:00",
+  "updatedAt": "2026-12-22T11:33:16.030497124+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
