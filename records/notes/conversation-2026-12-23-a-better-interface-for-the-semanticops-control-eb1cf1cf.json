@@ -1,0 +1,20 @@
+{
+  "instanceId": "eb1cf1cf-7667-452a-a361-243cc94da8f1",
+  "title": "Conversation 2026-12-23: a better interface for the SemanticOps control",
+  "tags": [
+    "conversation"
+  ],
+  "sections": [
+    {
+      "name": "identity",
+      "content": "Conversation opened 2026-12-23 on the owner's request for a better interface for the SemanticOps control: receiving reports and reviewing decisions without running a session from a CLI, and affirmations that are in one place and carry their context and origin."
+    }
+  ],
+  "createdAt": "2026-12-23T22:32:27.601635562+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

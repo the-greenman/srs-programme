@@ -1,0 +1,27 @@
+{
+  "instanceId": "22418e0e-7fac-449a-9e26-399861c375e2",
+  "title": "Vignette 2026-12-23: affirmation is still too hard; different versions need different places, and an affirmation needs to know where it comes from",
+  "tags": [
+    "vignette",
+    "narrative",
+    "topic:affirmation",
+    "topic:control-room"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "content": "The affirmation system is still too hard for me to use. Different versions of affirmations seem to need different places. I don't always get context. Affirmation need to know where is comes from.\n\nWe have lots of evidence and notes. Let's do an iteration of the interface that addresses the key issues"
+    },
+    {
+      "name": "source",
+      "content": "The owner, to Claude Code (cloud session), 2026-12-23; recorded verbatim."
+    }
+  ],
+  "createdAt": "2026-12-23T22:32:36.080266546+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
