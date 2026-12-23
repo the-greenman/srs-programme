@@ -1,0 +1,26 @@
+{
+  "instanceId": "7e60e17c-c715-4fa2-a0ce-7c421d577a9d",
+  "title": "Vignette 2026-12-23: a 30 minute lag is fine, with an update now option",
+  "tags": [
+    "vignette",
+    "narrative",
+    "topic:control-room"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "content": "We can also live with a 30 minute lag, but need to add an update now option. We only need the live options in the middle of active work prep. Most of the time we just want what is already available"
+    },
+    {
+      "name": "source",
+      "content": "The owner, to Claude Code (cloud session), 2026-12-23, on the control room's Session view taking half a minute to read merges and needs-input issues live from GitHub; recorded verbatim."
+    }
+  ],
+  "createdAt": "2026-12-23T23:28:39.752013295+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

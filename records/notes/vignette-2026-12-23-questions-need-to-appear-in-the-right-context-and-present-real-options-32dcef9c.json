@@ -1,0 +1,27 @@
+{
+  "instanceId": "32dcef9c-9ac6-44cb-a2a2-332f432fd661",
+  "title": "Vignette 2026-12-23: questions need to appear in the right context and present real options",
+  "tags": [
+    "vignette",
+    "narrative",
+    "topic:questions",
+    "topic:decisions"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "content": "Hmm. Let's do a pass of the questions.\n\nWhich are actually real questions?\nWhich can already be solved on principles?\n\nThe important thing we have learnt with questions is that they need to appear in the right context and present real options"
+    },
+    {
+      "name": "source",
+      "content": "The owner, to Claude Code (cloud session), 2026-12-23, on seeing thirty needs-input issues listed as 'Questions waiting on you' in the control room's Session view; recorded verbatim."
+    }
+  ],
+  "createdAt": "2026-12-23T23:26:24.903065347+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

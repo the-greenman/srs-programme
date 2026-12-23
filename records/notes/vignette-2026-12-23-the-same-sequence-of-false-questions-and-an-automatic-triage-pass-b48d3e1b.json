@@ -1,0 +1,27 @@
+{
+  "instanceId": "b48d3e1b-e095-41a4-916c-7e5dac1d84e9",
+  "title": "Vignette 2026-12-23: the same sequence of false questions, and an automatic triage pass",
+  "tags": [
+    "vignette",
+    "narrative",
+    "topic:questions",
+    "topic:triage"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "content": "We hit this same sequence of false questions all the time. Let's review how we can not get stuck in this same loop. Maybe an automatic triage pass?"
+    },
+    {
+      "name": "source",
+      "content": "The owner, to Claude Code (cloud session), 2026-12-23, after a pass over thirty needs-input issues found nine real questions, six already done and fifteen answerable from existing rules; recorded verbatim."
+    }
+  ],
+  "createdAt": "2026-12-23T23:29:58.940559701+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
