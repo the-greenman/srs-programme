@@ -1,0 +1,29 @@
+{
+  "instanceId": "89af37c9-8045-497c-9a2e-7058fba2a725",
+  "title": "Vignette 2026-12-23: I have to run the session from a CLI; I need an interface to receive reports and review decisions",
+  "tags": [
+    "vignette",
+    "narrative",
+    "topic:control-room",
+    "topic:reports",
+    "topic:decisions",
+    "topic:owner-load"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "content": "I need a better interface for the semanticops control.\n\nFirst research all the SRS programme notes.\nLook at what is blocking us and where we get stuck.\n\nOne of the things that breaks is that I have to run the session from a cli. We need to get that into a better interface than allows me to receive reports and review decisions."
+    },
+    {
+      "name": "source",
+      "content": "The owner, to Claude Code (cloud session), 2026-12-23; recorded verbatim."
+    }
+  ],
+  "createdAt": "2026-12-23T22:32:33.084663602+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
