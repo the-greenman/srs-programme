@@ -1,0 +1,28 @@
+{
+  "instanceId": "2179b6d6-7fdd-4854-a6d4-393ec5b7ba6b",
+  "title": "Vignette 2026-12-23: the report view is still a wall of text; is there a shared library and process for receiving and for the layers of decisions; decisions are stored in all sorts of places",
+  "tags": [
+    "vignette",
+    "narrative",
+    "topic:control-room",
+    "topic:reports",
+    "topic:decisions"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "content": "The report view still appears as a wall of text.\nHow are we constructing the session review?\nIs the session script still outside of git? Do we actually have a standard shared library and process for managing and receiving these things and the layers of decisions?\n\nI think we may need a much deeper refactor?\nWe have decisions stored in all sorts of places... An obvious complaint in my regular conversations."
+    },
+    {
+      "name": "source",
+      "content": "The owner, to Claude Code (cloud session), 2026-12-23, after seeing the control room's Session view with reports; recorded verbatim. The same message asked for comment and edit in the Session view."
+    }
+  ],
+  "createdAt": "2026-12-23T23:05:19.708275426+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
