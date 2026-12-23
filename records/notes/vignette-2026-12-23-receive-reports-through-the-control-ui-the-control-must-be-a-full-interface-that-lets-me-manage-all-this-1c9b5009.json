@@ -1,0 +1,27 @@
+{
+  "instanceId": "1c9b5009-dcb7-465e-bef0-3fe1d9b63295",
+  "title": "Vignette 2026-12-23: receive reports through the control UI; the control must be a full interface that lets me manage all this",
+  "tags": [
+    "vignette",
+    "narrative",
+    "topic:control-room",
+    "topic:reports"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "content": "Look at the control UI. Can we receive reports via that ui\n\nyes, build both changes.\n\nI need to control to be a full interface that allows me to actually manage all this."
+    },
+    {
+      "name": "source",
+      "content": "The owner, to Claude Code (cloud session), 2026-12-23, in two messages; recorded verbatim. \"Both changes\" are a receive flag on the non-interactive clerk session and receiving reports in the control room's Session view."
+    }
+  ],
+  "createdAt": "2026-12-23T22:52:18.811209053+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
