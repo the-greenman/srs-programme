@@ -1,0 +1,28 @@
+{
+  "instanceId": "b63172c7-5dc5-4ecb-881c-6095f44295d7",
+  "title": "Vignette 2026-12-23: the desk shows what needs me but never lets me act; the control site must work on a mobile",
+  "tags": [
+    "vignette",
+    "narrative",
+    "topic:control-room",
+    "topic:desk",
+    "topic:mobile"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "content": "Then I need you to get the control site updated so that I can use it properly on a mobile to manage sessions and decisions.\n\nI cannot see any way from the desk to actually revive a report.\n\nWork through the control interface and let's get it to present the important elements on a working mobile interface.\n\nThe desk was supposed to show me what was needing my attention, but it never seems to allow me to act on anything"
+    },
+    {
+      "name": "source",
+      "content": "The owner, to Claude Code (cloud session), 2026-12-23; recorded verbatim (\"revive a report\" is as written; read as receive a report)."
+    }
+  ],
+  "createdAt": "2026-12-23T23:43:33.598383454+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
