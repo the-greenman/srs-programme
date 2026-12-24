@@ -1,0 +1,26 @@
+{
+  "instanceId": "fba55992-88f6-43d2-ba1b-2fe59220af79",
+  "title": "Dream Round 1, tasks: woken for nothing, with six volunteers and one small machine",
+  "tags": [
+    "dreamtime",
+    "played-dream"
+  ],
+  "sections": [
+    {
+      "name": "the-dream",
+      "label": "The dream",
+      "content": "**Dream T2: woken for nothing**\n\n**1. What happened**\nThe WG builder (hourly :10) and reviewer (hourly :40) cloud routines are scheduled, not event-driven, because event triggers cannot filter by label (docs/tools.md:122,126). Each wake starts a model session that loads nine repos and only then runs `clerk group-state` (wg-builder.md step 1). On 2026-12-24 that read \"paused: 2 reports unacknowledged\", room 0, and the run ended as a success.\n\n**2. What was changed**\nThe group is six volunteers with one small always-on machine, a small local model, and about ten frontier calls a day.\n\n**3. The play**\n1. Read both briefs. Two schedules mean 48 model wakes a day against a budget of ten calls. Read.\n2. Leak reported by message: a person or the local model files a note. 0 frontier calls. No routine reacts until someone grounds an issue and labels it `ready`. Read.\n3. Meeting: people read session briefs; minutes could use the local model. 0 frontier calls.\n4. Decision ratified: it changes records `loadGroups` and `inForce` already read, so whether it opens work is plain code. 0 calls.\n5. Supplier replies: filed by a person; a frontier call only if it becomes real building work. 0 to 1.\n6. Two quiet days: 96 wakes with nothing to do, roughly all of the week's model spend. The events cost almost nothing; the schedule costs everything.\n7. Ran `/tmp/claude-1000/dreams/work/T2/gate.mjs` read-only against the live programme. It calls `clerk group-state` and `clerk queue --json`, and lists open labelled PRs with `gh`. Result for `wg:third-party-ready`: builder \"sleep (pause, room=0)\"; for `wg:agent-editor` also sleep, paused though room is 9. Reviewer: 4 candidate PRs in srs-rust. Ran.\n8. Gaps: my queue count was not scoped to the group, and I did not run `clerk quorum` per PR, which is what separates \"already judged\" from \"needs review\". The reviewer gate is unproven.\n\n**4. Two stances**\n**Rebel:** An hourly model wake to learn \"paused\" is a ritual. The answer is arithmetic over records we hold. Six volunteers cannot spend ten calls a day being told no. Run the check on the always-on machine and wake the model only on a yes. Keep the cloud schedule if you must, but front it with a script.\n\n**Builder:** `clerk claim` already refuses at the right moment, and clerk#147 gave \"what consumes room\" one definition. A parallel script invents a second answer and will drift. Add one clerk command over `roomOf` and `classify`, cited by the brief, instead of a side script.\n\n**5. The landscape**\n- **Place the smallest sufficient intelligence at each boundary**: held; the wake decision needs only arithmetic.\n- **One way per goal**: held, and against the Rebel unless the gate reuses `roomOf`.\n- **Look back before making anew**: held; `group-state` and `queue` exist, only the join is missing.\n- **Delegate by written mandate; account through the log**: strained; a silent no-op leaves no log, and a \"success\" hides a pause.\n- Silent: nothing says how a run that did nothing is recorded.\n\n**6. What needs to emerge**\n1. **task, strong.** `clerk work-for <wg:label> <builder|reviewer> --json`: pure over `roomOf`, pause, queue rows and quorum state; distinct exit code for \"no work\"; the routine's first line, or a cron on the always-on machine, calls it before any model starts. Evidence: step 7 gave a correct sleep from existing commands in about fifteen lines. Looked back: `gh search issues` found no earlier pre-check; parts exist at scripts/group-state.mjs:2 and lib/practice/queue.mjs. Continues clerk#89 and #147. Not needed if the platform can run a script before the model, so step 1 already costs nothing.\n2. **bug, strong.** A routine that exits at step 1 (paused, no room) is recorded as a success. Evidence: the event. Looked back: no record found; handbook.md:395 says only \"hourly at :10\". Not needed if the platform already marks empty runs.\n3. **data structure, weak.** A daily model-wake allowance in the group charter, beside `budget` and `maxUnacked`. Evidence: only merges are budgeted, while ten calls a day is this group's real limit; `305f46b8` shows the account limit is one shared pool. Not needed if item 1 makes wakes track work.\n\n**7. How this dream should change**\nTurn one variable: give the group real work (room 5, a PR with no quorum) so the gate says WAKE, and test the reviewer path with `clerk quorum`. Badly posed: \"woke every hour\" reads as event-driven, but it is a schedule chosen as a workaround; the dream should say so."
+    },
+    {
+      "name": "checked-afterwards",
+      "label": "Checked afterwards",
+      "content": "The small script's queue count was not limited to the group, and the reviewer side was not proven."
+    }
+  ],
+  "createdAt": "2026-12-24T19:08:27.104079511+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

@@ -1,0 +1,26 @@
+{
+  "instanceId": "67fdaa59-4745-4f10-84a2-e535544cfa9f",
+  "title": "Dream Round 2: what rests on this?",
+  "tags": [
+    "dreamtime",
+    "played-dream"
+  ],
+  "sections": [
+    {
+      "name": "the-dream",
+      "label": "The dream",
+      "content": "**R2b: what rests on this?**\n\n**1. What happened**\nThree of round one's events (round1.md) turned on one question nobody could ask: what still relies on this, and does it know? I asked it of everything already retired in two real corpora (copies in work/R2b).\n\n**2. What was changed**\nThe question was asked of every record already set aside, superseded, abandoned or declined, instead of one live event.\n\n**3. The play**\n1. Ran `srs repo copy` of srs-programme (3454 records, 6176 relations) and muSrs (3050, 5423).\n2. Ran a scan. Programme: 12 abandoned, 1 superseded. muSrs: 3 superseded, 1 declined, and 20 retired only by a `supersedes` edge with state unset.\n3. For each, listed inbound relations and live records quoting the 8-character id; searched local repos and read GitHub issues with `gh issue view`.\n4. Judged 20 retired records by reading; 15 more script paragraphs have no inbound edge but their successor's.\n5. Ran `srs relation neighbours` and `reach --direction in` on 49c88628: both list the five derived texts, label and type only, no state.\n6. `clerk precedent` would not run on the copy. Read precedent.mjs:30 and :48: it flags `provisional` when an id is not affirmed, and never tests for abandoned or superseded. Desk has no such check either (desk.mjs:73 only describes sessions). `srs changes` is not a CLI command. Read.\n\n**4. Two stances**\n**Analyst:** Mostly benign: 3 of 20 rest on nothing, 2 are cosmetic, 15 are fine history. Only one was visible as a relation; the rest hid in issue prose. Telling everyone about every change would drown the real three.\n\n**Synthesizer:** Three of twenty is not small when each is a live gate: an open unit waiting on a decision set aside weeks ago.  Ask the question once, at the moment of retiring, where the author is still looking.\n\n**5. The landscape**\n- Held: **A change of meaning is a successor, never an edit.** The muSrs author re-pointed a challenge on 4acc5636 to its successor by hand.\n- Held: **Declare; never derive.** Only declared edges are findable.\n- Against each other: **Let go of what is not in progress** versus **Look back before making anew**: issues citing a set-aside record look back at it.\n- Against: **Perform the act through the tool**: the session sets aside correctly, but issues and components citing it are written by hand outside it.\n- Silent: nothing says a retirement must reach those relying on it.\n\n**6. What needs to emerge**\nJudged sample (20): real, 3 (24ed7a61, 21b6b4b7, 49c88628); mild, 2 (1f6dfe3c, 9c2f4b0a); harmless, 15.\n- 24ed7a61 (set aside 2026-11-30): semanticops.com#64, open and in progress, lists it as a \"Ruling\" and says item 6 \"cannot merge until they are affirmed\"; srs-programme#455 repeats it; srs-context component 79ebca1a quotes it as a boundary.\n- 21b6b4b7 (set aside 2026-11-13): srs#236, open, blocks-gate, still waits for \"the owner's ruling\".\n- 49c88628 (superseded 2026-11-24): two canonical texts, `purpose-public` and `purpose-articles`, still derive from it and say \"a more democratic society\", which the new purpose replaced.\n\n**A. Data structure (weak to strong): a retirement says who relied on it.** Evidence: only 49c88628 was a relation, so `neighbours` and `reach` answer a third of the real cases. Looked back: gh searches found no dependents issue; clerk's `precedent` (clerk#63) is nearest and checks scope, not retirement, so this continues it. Not needed if prose citations are served by B alone. Weak.\n\n**B. Task (strong): a retirement check in `clerk desk`.** When a session sets aside or supersedes a record, list live issues, components and relations citing its id, in the same output. Evidence: all three real cases quote the id, which grep finds in seconds. Looked back: the handbook's set-aside flow (handbook.md:1018, :1352) never looks outward; this extends it. Not needed if retired ids were never quoted in live work; the sample disproves that. Strong.\n\n**C. Bug (weak): state and `supersedes` edge can disagree.** muSrs has 20 targets with no superseded state. Most of the 20 are paragraphs and quotations without lifecycle, so this may be intended. Weak.\n\n**7. How this dream should change**\nTurn one variable: run the same count at the moment of retirement on a live session (what the check would have listed on 2026-11-30), instead of afterwards on the aftermath. Badly posed: \"set aside\" and \"withdrawn\" are not states but relations and tags, so the starting list missed withdrawn claims outside lifecycle states, and 8-character prefixes are only a proxy for citing."
+    },
+    {
+      "name": "checked-afterwards",
+      "label": "Checked afterwards",
+      "content": "Checked afterwards: 24ed7a61 and the two purpose texts hold. The third case, 21b6b4b7, is mostly old comments on the issue and is weak."
+    }
+  ],
+  "createdAt": "2026-12-24T19:08:29.531817578+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
