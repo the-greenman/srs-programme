@@ -1,0 +1,26 @@
+{
+  "instanceId": "ce7d44ca-37b9-4b92-8fb8-fc7f4242c132",
+  "title": "2026-12-24 — Winter will last a few days: walk through the parts of our process, from how ideas form to who does the work",
+  "tags": [
+    "vignette",
+    "winter",
+    "domains",
+    "decision-logs",
+    "capacities",
+    "flow",
+    "agents"
+  ],
+  "sections": [
+    {
+      "name": "owner",
+      "label": "Owner, verbatim",
+      "content": "I think winter will probably last a few days. I wan to keep walking through the different parts of our process. How ideas from, how we gather them, what is a domain, how we form domains.\n\nShould domains each have their own decision logs, are decion logs fractal? How do the different layers and capabilities from muSrs show up ? And how do we make them stronger?\n\nHow do we see the flow?\nHow do we use different agents at different parts of our flow? Should we be running our own agebt harness rather than using cloud sessions?"
+    }
+  ],
+  "createdAt": "2026-12-24T18:49:07.167225874+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
