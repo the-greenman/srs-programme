@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "19b30388-402d-4ff7-af00-faae381ffd93",
+  "relationType": "evidences",
+  "sourceInstanceId": "89af37c9-8045-497c-9a2e-7058fba2a725",
+  "targetInstanceId": "346e323e-16fe-4217-a00f-987ed1c04aa2",
+  "createdAt": "2026-12-24T18:08:24.865801675+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · touches · \"We need to get that into a better interface than allows me to receive reports and review decisions\""
+}

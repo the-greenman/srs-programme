@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "121bd9e4-e3a0-4dc4-a9d6-b9555e1b49f5",
+  "relationType": "evidences",
+  "sourceInstanceId": "2b822615-04bf-4139-98e4-78769123dd3d",
+  "targetInstanceId": "ad31f09f-3539-498f-b519-8bae91175676",
+  "createdAt": "2026-12-24T18:08:26.419957201+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · touches · \"The shared memory we are building needs short and long term memory that needs maintaining.\""
+}

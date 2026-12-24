@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "5059d68f-8f1d-4c7f-b32c-272ca663679a",
+  "relationType": "evidences",
+  "sourceInstanceId": "84749c2a-2e16-48e6-ad73-506e35393f43",
+  "targetInstanceId": "92a06409-21a3-442e-a76f-cc87372bc9f2",
+  "createdAt": "2026-12-24T18:08:28.220225977+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · touches · \"How do we now test our decision making against this?\""
+}

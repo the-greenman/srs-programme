@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "66d17c4c-c13b-4bcc-86f2-a3eacc11af0f",
+  "relationType": "evidences",
+  "sourceInstanceId": "31829791-bad4-4c5a-99db-701faa4db529",
+  "targetInstanceId": "d77006ec-16e3-4965-bf05-592ec5de477d",
+  "createdAt": "2026-12-24T18:08:26.678770854+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · touches · \"establish a large shared context and then a structured, fractal decision system\""
+}

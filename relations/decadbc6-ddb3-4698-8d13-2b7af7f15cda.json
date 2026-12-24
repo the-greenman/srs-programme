@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "decadbc6-ddb3-4698-8d13-2b7af7f15cda",
+  "relationType": "evidences",
+  "sourceInstanceId": "b48d3e1b-e095-41a4-916c-7e5dac1d84e9",
+  "targetInstanceId": "aa55b934-f5dc-4919-8a3a-c75e7dcc6356",
+  "createdAt": "2026-12-24T18:08:25.392665354+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · touches · \"We hit this same sequence of false questions all the time.\""
+}

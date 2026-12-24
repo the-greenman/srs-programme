@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "a30eb2bf-7a88-44c0-8134-3e22af819de9",
+  "relationType": "evidences",
+  "sourceInstanceId": "b63172c7-5dc5-4ecb-881c-6095f44295d7",
+  "targetInstanceId": "346e323e-16fe-4217-a00f-987ed1c04aa2",
+  "createdAt": "2026-12-24T18:08:26.166113090+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · touches · \"get the control site updated so that I can use it properly on a mobile to manage sessions and decisions\""
+}

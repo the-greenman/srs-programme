@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "0e7fc161-ee5a-4d4d-83b3-a971685168e5",
+  "relationType": "evidences",
+  "sourceInstanceId": "84749c2a-2e16-48e6-ad73-506e35393f43",
+  "targetInstanceId": "2be11fd1-ed09-46e6-8a76-31f59ab89b4f",
+  "createdAt": "2026-12-24T18:08:27.963854775+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · touches · \"How does work actually get done?\""
+}

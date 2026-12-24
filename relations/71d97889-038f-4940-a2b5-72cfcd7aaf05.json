@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "71d97889-038f-4940-a2b5-72cfcd7aaf05",
+  "relationType": "evidences",
+  "sourceInstanceId": "31829791-bad4-4c5a-99db-701faa4db529",
+  "targetInstanceId": "c4425452-c131-44ba-ae8a-e7d20ddc8559",
+  "createdAt": "2026-12-24T18:08:26.936456825+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · touches · \"a structured, fractal decision system\""
+}
