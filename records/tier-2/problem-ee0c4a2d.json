@@ -1,0 +1,26 @@
+{
+  "instanceId": "ee0c4a2d-9675-4c67-a767-c6771b14280c",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-213",
+    "title": "A record does not say whose words it holds",
+    "statement": "When an agent writes down what several people said, the record names the agent and, once RFC-063 is built, the person it was working for. It never names the person quoted. So I cannot ask for what one person said, or see that an idea of mine was taken up by someone else in their own words, which is how a meaning becomes shared.",
+    "kind": "condition",
+    "source_ref": [
+      "srs-programme vignette cab8785f (the owner, 2026-12-24: the goal is shared meaning)",
+      "Test on a copy of muSrs, 2026-12-24: the second member's words are in 4 notes, named only in section labels",
+      "RFC-063 (onBehalfOf, updatedBy); SRS Identity Layer (identity/, srs#1108)",
+      "Related: SP-211 'An agent's action cannot be traced to the person or role it acts for'; SP-10 'Unattributed claims are taken as fact'"
+    ]
+  },
+  "createdAt": "2026-12-24T18:39:16.899141030+00:00",
+  "updatedAt": "2026-12-24T18:39:16.899142868+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

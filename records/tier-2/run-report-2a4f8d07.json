@@ -1,0 +1,21 @@
+{
+  "instanceId": "2a4f8d07-6402-4e36-be7c-84309a47444f",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "Claude Code 2026-12-24 The first winter, held with the owner",
+    "run_date": "2026-12-24",
+    "chose": "Looked back: an archetype survey, the issue queue, the decisions since mid-November, and the earlier work on a domain's depth. Freed: 39 relay saves of muSrs held since 10 December, three card edits, clerk#327 (finished on 9 December and left without a merge label), eight checkouts behind main, and 26 notes no dream had read (27 links). Let go: 135 parked issues closed with a reason, 17 kept as holders with an event each, 47 entries of the theory that repeated the little book. Read together: 33 decisions; the narrow ones had landed, and the rest mostly say four things (meaning stays open; point to it and don't copy it; everything has one place; whoever can judge decides). Changed: the retrospective now has a recipe (/winter), the depth of a domain has one count shown beside its soil, and a link for whose words a record holds is proposed (srs#1114). What this winter got wrong: it made its own measure of depth twice before looking for the programme's; it read an old copy of the control room; it said the dream had fallen behind when it had not; it took slowness for a fault; its first round of closures was mostly refused by the second reader; and it wrote out the method a second time before the owner stopped it. Five of the six come from not looking first.",
+    "rationale": "Owner, 2026-12-24: 'We are in a winter period', 'the real work is on how we work, not the work itself', and 'Are there processes we have undertaken that should be recorded and repeated'.",
+    "landed_as": "clerk#344; semanticops-theory; srs#1114, srs#1115; clerk#343 and srs-lab#48"
+  },
+  "createdAt": "2026-12-24T18:42:13.203345530+00:00",
+  "updatedAt": "2026-12-24T18:42:13.203346954+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
