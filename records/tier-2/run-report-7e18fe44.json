@@ -1,0 +1,23 @@
+{
+  "instanceId": "7e18fe44-0c28-4160-a30b-0fa740c87855",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Agent-supported editor: run report 2026-12-24",
+    "run_date": "2026-12-24",
+    "chose": "Paused: 2 reports unacknowledged. Receive in a session or react 👍 to resume.\n\nWG Agent-supported editor: cycle 2026-12-23 11:30 to 2026-12-24 11:30 UTC\n1. Decisions for you: none new. Still waiting on you, unchanged: srs-web#709 (P1 bug, `needs-input`, untouched since 2026-11-04) and srs-web#626 (`needs-input`). Owner merge holding work back: srs-rust#1772 (schema mirror sync, `gate:owner-merge`, open; updated 2026-12-24 06:18 UTC). srs-rust#1773 stays red on `Schema Drift` until that mirror lands. Action needed: decide (#709, #626), approve (merge #1772), acknowledge reports. Urgency: medium. The group has been paused since 2026-12-10 and nothing has merged since.\n2. Decided within mandate: none. No group session held: the group log holds no proposed decision (18 ratified, 1 superseded, 1 abandoned).\n3. Done: 0 merged this cycle (0 delegated, 0 owner-merge). Last group merge: srs-web#867 on 2026-12-10.\n4. Stuck or lost: srs-rust#1773 (core read of a comment's current state, `gate:auto-merge`) red on `Schema Drift` / `check-schema-drift`, not from this PR: the mirror is behind `srs`. Needs-input: srs-web#709, #626. Housekeeping, repeated: srs-web#634 is still open and `ready` although srs-web#867 merged for it; close it if its acceptance is met. No claims released. Note: no steward report was recorded between 2026-12-17 and 2026-12-23 in the group log.\n5. Budget: 0 of 10 delegated merges this cycle; 1 open (srs-rust#1773). Pause state: paused: 2 reports unacknowledged.\n5b. Awaiting ratification: none recorded as proposed in the logs.\n6. Next: ready group issues: srs-web#847, #787, #601, #634 (see 4), srs#1030, srs#387, srs-rust#1527 (served by open PR #1773). Top 3 in the Builder's order (local priorities: none; priority P2, then oldest): srs-web#787, #601, #634 or #847. Open group PRs: 1. Budget left: 9, but the group is paused, so the Builder opens nothing new until a report is acknowledged. Queue fed for about 1 cycle. Waits on you: #709, #626, merging srs-rust#1772, acknowledging reports. Fed by the analyst: not needed.\n6b. Exercises: none open.\n7. What we learned: the pause is still the binding constraint: a 👍 on any recent report, or receiving them in a session, restarts the group, and merging srs-rust#1772 unblocks #1773. I1 (measurement-result 93456bf8-1071-45cf-b7c7-dce0dc80a997): 0 of 0 merged PRs in the window (it opens at the 11:30 cycleStart, so it is empty), n/a; the useful/noisy/misleading line is yours to give in a session. I2 to I4: pending. Build triggers: ratified decisions are well past 10; srs-web#560 may be ready to unpark.\n",
+    "rationale": "No escalations raised: nothing outside the mandate or budget stopped a run that is not already an open ask (srs-web#709, #626, srs-rust#1772). No decision was proposed in the group log, so no session was held.",
+    "figures": "Merged 0 of 10 delegated; 0 owner-merge; 1 open (srs-rust#1773); paused: 2 reports unacknowledged; ratified decisions in group log 18.",
+    "landed_as": "pending"
+  },
+  "createdAt": "2026-12-24T11:33:03.855244993+00:00",
+  "updatedAt": "2026-12-24T11:33:03.855253835+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
