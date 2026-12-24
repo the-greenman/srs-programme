@@ -1,0 +1,23 @@
+{
+  "instanceId": "7c55d3b9-671c-47c7-be4c-592ce6d6ca9c",
+  "typeId": "6e4d0e77-b30a-47d5-a686-5a595a077d4c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "domain",
+  "fieldValues": {
+    "title": "Working beside an agent",
+    "purpose": "Let a person and an agent work on the same thing at the same time, each knowing what the other is looking at, who said what, and whose work it is.",
+    "in_scope": "Shared attention and addresses; comments, contributions and responses with an author and a kind; the stance an agent works from; limits on a session; who an agent acts for.",
+    "out_of_scope": "How work is handed out and reviewed across the programme (Programme coordination). The trade-offs that make a stance (Stance). The writing itself (Evidence-backed writing)."
+  },
+  "tags": [
+    "suggested"
+  ],
+  "createdAt": "2026-12-24T11:39:43.764934070+00:00",
+  "updatedAt": "2026-12-24T11:39:43.764935579+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
