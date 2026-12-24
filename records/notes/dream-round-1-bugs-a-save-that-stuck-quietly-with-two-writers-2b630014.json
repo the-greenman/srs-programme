@@ -1,0 +1,26 @@
+{
+  "instanceId": "2b630014-2f3d-4b8b-a36c-7f5c505abccd",
+  "title": "Dream Round 1, bugs: a save that stuck quietly, with two writers",
+  "tags": [
+    "dreamtime",
+    "played-dream"
+  ],
+  "sections": [
+    {
+      "name": "the-dream",
+      "label": "The dream",
+      "content": "**B1: the save that stuck quietly**\n\n**1. What happened**\nFrom 10 to 24 December 2026 the relay's save for muDemocracy was held on a rebase conflict in two homepage records, and 39 later saves queued behind it. PR #584 merged them, keeping main's wording, \"the owner's later edit\" (muDemocracy.org#584; the conflicting save was #572). Code: registry-save.mjs, srs-relay-save.\n\n**2. What was changed**\nThe two texts came from two people, Ana (through the server) and Ben (a plain clone merged to main), each believing theirs is current.\n\n**3. The play**\n1. Ran: bare origin, seed repository, a served clone on branch `served`, Ben's clone. Ben changed the purpose record's statement and pushed to main. Ana changed the same statement through the served clone.\n2. Ran: the real `saveEntry`, stub code host. It validated, committed, fetched, rebased, hit the conflict and aborted. Result: `held: \"rebase onto origin/main failed: error: could not apply 50d0a85... save: 1 file written through the server\"`, pending 1, behind 1.\n3. Ran: three more days, each a new note by Ana and a pass. Every pass committed the new write and held for the same reason. Pending rose to 4; nothing was lost.\n4. Ran: what each sees. Ana reads her sentence in the served clone, as designed. Ben and the site show Ben's. The hold text names the machine's save commit, not the record, the sentence or either author. Git's author is the host; `updatedBy` is not implemented yet (RFC-063).\n5. Read: who is told. session-start.sh:106-112 prints \"the last save held\", but only from `save.json`, which session-end.py:94-95 writes for the programme clone alone. The relay passes in srs-relay-save run `save --registry ... --json` from a timer and print to the journal. That fits 14 quiet days. The message says \"fix it and run clerk save\", not what conflicted.\n6. Ran: choosing. `git rebase origin/main` leaves conflict markers inside the record's JSON. The choice is one sentence between two texts, but only a diff shows it, and nothing says which writer is current. Taking main (as #584 did) drops the other text with no record.\n\n**4. Two stances**\n**Watcher:** A hold is data, and for 14 days the data went nowhere. Ana's write is \"safe in the clone\" while her readers see Ben's, and nobody is told. A hold of a day or more must reach the writers, naming the record and both texts.\n\n**Builder:** The pass did its job: nothing lost, rebase aborted. Do not build a resolver. Send the existing status to the reader that already exists and name the file in the hold.\n\n**5. The landscape**\n- **Understand what you can; preserve what you cannot** held: nothing dropped.\n- **Perform the act through the tool** held: the pass refuses to guess.\n- **Settle by principle, then just do it** against **Meaning-making stays with people**: no principle picks between two people's wording, yet no one is handed the choice.\n- **Low confidence means more care, not a stop** held: writes continued, only saving stopped.\n- Silent: that a stuck hand-off must reach its writer, and who owns each text when two writers disagree.\n\n**6. What needs to emerge**\n1. **Task, strong:** a hold reaches the people who wrote, with the record named and both texts shown. Route the relay timer's output to the state the brief reads. Evidence: steps 4 and 5. Looked back: SP-144's remedy d0a36858 has the falsifier \"the save pass often holds on conflicts\"; this event meets it. clerk#273, #299, #314, #316 made holds rarer, none made them heard. session-start.sh already has the reader, so this continues it. Not needed if: the quiet came from a disabled timer, not a missing channel (I read the script, not the machine's journal).\n2. **Data structure, weak:** a kept record of \"two texts, one place\", with both versions, who wrote each and which was chosen. Evidence: step 6. Looked back: succession and RFC-063 `updatedBy` come near; no issue found. Not needed if: `updatedBy` plus a PR comment listing both texts is enough.\n3. **Bug, weak:** the hold message quotes the commit message and names no file (step 2). Not needed if task 1 lands.\n\n**7. How this dream should change**\nTurn the variable from \"who wrote the texts\" to \"how many days before the first reader notices\", with a reader who sees only the public site. Also the premise is badly posed: the event had one author, and a simulated second author shows nothing about how two real people would find each other."
+    },
+    {
+      "name": "checked-afterwards",
+      "label": "Checked afterwards",
+      "content": "The dream asked whether the timer had been switched off. It had not: the holds were in the machine's journal."
+    }
+  ],
+  "createdAt": "2026-12-24T19:08:27.516787931+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

@@ -1,0 +1,26 @@
+{
+  "instanceId": "3870e885-6862-4208-8dba-0ca79b4b8acf",
+  "title": "Dream Round 2: everyone is told",
+  "tags": [
+    "dreamtime",
+    "played-dream"
+  ],
+  "sections": [
+    {
+      "name": "the-dream",
+      "label": "The dream",
+      "content": "**Dream R2a: everyone is told**\n\n**1. What happened**\nRound one's six events (a waiting fix, an empty run, a held save, a replaced definition, a withdrawn claim, a revised decision) each stopped or changed safely and nobody relying on it was told (out/T1.md to D2.md).\n\n**2. What was changed**\n\"Those who rely are told\" is already in force, played over a fortnight: one owner, two groups of four agents, three people in a shared repository (12 recipients).\n\n**3. The play**\n1. Counted 12-10 to 12-24 with `gh` and git log (ran). Merged PRs: 55 by hand plus 129 automatic save PRs; 1 closed unmerged; 41 open, 26 over 7 days old. Issues closed: 139, of which 92 \"not planned\", all on 12-24 (a backlog sweep). Decisions: 9 spec added, 2 context modified, 2 proposed; none ratified or superseded in the programme. Programme records modified: 10. Run reports: 33, 10 idle. 138 of 194 PR and issue events fall on 12-24.\n2. Looked for reliers in real relations (ran). The 10 modified records have no incoming relation from anyone; they only link out. Only `receives` (report to owner) is a reliance edge. Group membership is a label or code (agenda.mjs:93).\n3. Modelled daily messages (ran; assumed a label names the group, owner-merge or no label the owner, muDemocracy items its three people). Everyone told: 1250 messages, 6.9 per recipient per day; owner 185, 123 on 12-24 alone.\n4. Applied one rule: \"when a thing is superseded, withdrawn, replaced, held, or has waited over 7 days on a named person, tell each actor with a declared edge to it, once; merges and closes stay silent.\" Count: about 45 lines to one group (nine decisions, four agents), 16 aged PRs to the owner (already in Needs you, desk.mjs:162), 4 for the unmerged close. About 50 new, 0.3 per recipient per day, owner near zero.\n5. Replayed the six events. Waiting fix: owner told, but away. Empty run: quiet, correct. Held save: Ana told by createdBy, Ben (plain clone) has no actor. Replaced definition: installers hold the edge, the author none, so nobody. Withdrawn claim: only once srs#1114 exists. Revised decision: only through the code constant. Two and a half of six.\n6. Channels (read): desk and digest are rewritten in place; `changes` is one actor's write cursor; `attention_list` shows where actors look; run reports go to the owner only; clerk has no code on \"supersede\" (grep).\n\n**4. Two stances**\n**Rebel:** \"Told\" is the wrong verb. A push by my rule tells people what I guess they rely on, and guessing is what we forbid: reliance is declared by the one relying. Fifty lines looks cheap, but it is my inference sold as their need. Let them register it.\n\n**Watcher:** Every loss in round one was silent; a group learns a decision is dead only by failing. Pull assumes someone knows to look. A short push to those with a visible edge costs almost nothing. Tell narrowly, but tell.\n\n**5. The landscape**\n- Held: \"Ask a person only what they can review\": the broad form buried the owner.\n- Held: \"Declare; never derive\": reliers cannot be inferred from labels.\n- Against each other: \"To affirm is to rely, not to say it is true\" gives the declaration; \"Apply the theory to itself first\" wants it now, with no edge yet.\n- Silent: \"Let go of what is not in progress\" on announcing 92 closes.\n\n**6. What needs to emerge**\n1. **Data structure (strong): the reliance edge is the affirmation.** Evidence: steps 2 and 5; no incoming edge exists, and two events fail for want of one. Looked back: decision ce550b78 says to affirm is to rely; the affirmation layer is being built (srs-web#617); srs-rust#681 (change subscriptions) closed as obsolete with ext:changelog. Continues the first, does not refound the second. The statement narrows to: \"when an affirmed thing is superseded or withdrawn, its affirmers are told.\" Not needed if affirming never lands.\n2. **Task (weak): the desk shows what changed since the owner last looked.** Evidence: step 6 and T1. Looked back: no issue; `changes` has a cursor, the desk none.\n\nThe broad statement is too broad: 1250 messages against about 50.\n\n**7. How this dream should change**\nTurn one variable: let reliers register themselves, and count how many of the six they would catch. Badly posed: \"everyone who relies\" has no data behind it, so this play measured my assumptions."
+    },
+    {
+      "name": "checked-afterwards",
+      "label": "Checked afterwards",
+      "content": "The message counts rest on the dream's own assumption about who relies on what."
+    }
+  ],
+  "createdAt": "2026-12-24T19:08:29.144658873+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
