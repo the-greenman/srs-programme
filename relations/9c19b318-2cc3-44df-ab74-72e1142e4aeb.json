@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "9c19b318-2cc3-44df-ab74-72e1142e4aeb",
+  "relationType": "evidences",
+  "sourceInstanceId": "22418e0e-7fac-449a-9e26-399861c375e2",
+  "targetInstanceId": "1e24b96d-5afc-45d5-8256-3321a99b6c27",
+  "createdAt": "2026-12-24T18:08:23.843449905+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · retells · \"I don't always get context\""
+}

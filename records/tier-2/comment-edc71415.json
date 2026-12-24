@@ -1,0 +1,22 @@
+{
+  "instanceId": "edc71415-a43c-4a16-bdfc-fc4a2a6dd829",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-24 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-23 · touches · \"The affirmation system is still too hard for me to use\" (Vignette 2026-12-23: affirmation is still too hard; different versions need different places, and an affirmation needs to know where it comes from)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-24T18:08:33.040837627+00:00",
+  "updatedAt": "2026-12-24T18:08:33.040842232+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

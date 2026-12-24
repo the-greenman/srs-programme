@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "06456ab8-d7cb-485c-9de8-b24052553308",
+  "relationType": "evidences",
+  "sourceInstanceId": "955956c1-dc71-4986-be25-31e5e2e37767",
+  "targetInstanceId": "a664b713-3267-414b-950a-0e3d1e7dce4e",
+  "createdAt": "2026-12-24T18:08:28.474992348+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · retells · \"Our information needs time to grow and also time to be pruned\""
+}

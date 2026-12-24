@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "09487562-98a1-4e30-baf9-8c3155ce45bd",
+  "relationType": "evidences",
+  "sourceInstanceId": "d67d8397-67d7-454a-b97f-f1ef9168f9f3",
+  "targetInstanceId": "fdf6947e-d047-463c-8089-a0ed7358992a",
+  "createdAt": "2026-12-24T18:08:28.983007210+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · touches · \"tools and theories need to evolve together\""
+}

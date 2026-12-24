@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "e5a6fa1e-831b-452e-a5a7-bb70e6f01d76",
+  "relationType": "evidences",
+  "sourceInstanceId": "75522720-c1ea-453f-8a12-9498204656bd",
+  "targetInstanceId": "cb0cec3f-b859-4f17-a8f9-0b41a9c0e21a",
+  "createdAt": "2026-12-24T18:08:27.446321290+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · touches · \"We should be able to drill down into a concept tree understanding more as we go\""
+}

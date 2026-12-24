@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "49572cfe-6d27-4afc-bf41-232241b1c5e0",
+  "relationType": "evidences",
+  "sourceInstanceId": "32dcef9c-9ac6-44cb-a2a2-332f432fd661",
+  "targetInstanceId": "506203b7-7cf0-4bc9-a82e-27fe47fcec61",
+  "createdAt": "2026-12-24T18:08:24.610029077+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · touches · \"Which are actually real questions?\""
+}

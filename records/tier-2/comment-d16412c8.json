@@ -1,0 +1,22 @@
+{
+  "instanceId": "d16412c8-14f4-45ee-9766-ca87d2bec34c",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-24 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-23 · touches · \"We hit this same sequence of false questions all the time.\" (Vignette 2026-12-23: the same sequence of false questions, and an automatic triage pass)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-24T18:08:35.021232298+00:00",
+  "updatedAt": "2026-12-24T18:08:35.021235388+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

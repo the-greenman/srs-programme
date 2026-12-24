@@ -1,0 +1,22 @@
+{
+  "instanceId": "30c17634-ee5f-43a3-945e-93402cdf2142",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-24 linked 2 vignettes from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-23 · touches · \"I need to control to be a full interface that allows me to actually manage all this\" (Vignette 2026-12-23: receive reports through the control UI; the control must be a full interface that lets me manage all this)\n- 2026-12-23 · touches · \"I have to run the session from a cli\" (Vignette 2026-12-23: I have to run the session from a CLI; I need an interface to receive reports and review decisions)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-24T18:08:30.416926977+00:00",
+  "updatedAt": "2026-12-24T18:08:30.416930027+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

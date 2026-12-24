@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "73b6ba5f-a9c5-4a86-a24c-a30596513a19",
+  "relationType": "evidences",
+  "sourceInstanceId": "22418e0e-7fac-449a-9e26-399861c375e2",
+  "targetInstanceId": "d00f101f-1e42-4793-b182-0f16a8a01c8c",
+  "createdAt": "2026-12-24T18:08:24.098717896+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · touches · \"The affirmation system is still too hard for me to use\""
+}

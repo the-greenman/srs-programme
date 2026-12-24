@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "91871070-e3db-46d5-948f-2e5ba62b7432",
+  "relationType": "evidences",
+  "sourceInstanceId": "2179b6d6-7fdd-4854-a6d4-393ec5b7ba6b",
+  "targetInstanceId": "e8aa12c2-ea49-4547-8e36-4cd58fa44b3f",
+  "createdAt": "2026-12-24T18:08:23.332860051+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-24 · retells · \"We have decisions stored in all sorts of places\""
+}
