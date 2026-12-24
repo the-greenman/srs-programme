@@ -1,0 +1,23 @@
+{
+  "instanceId": "c75a376a-9663-45e5-8beb-7c965a1b7a09",
+  "typeId": "6e4d0e77-b30a-47d5-a686-5a595a077d4c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "domain",
+  "fieldValues": {
+    "title": "Shared vocabulary",
+    "purpose": "Let groups use each other's definitions, and change their own, without copying by hand or breaking what they have already recorded.",
+    "in_scope": "Packages of definitions: publishing, installing, depending on, upgrading and shaping them; seeing and editing types and fields.",
+    "out_of_scope": "Moving records (Meaning that leaves and comes back). What a group's shared words mean to it (Group meaning ownership)."
+  },
+  "tags": [
+    "suggested"
+  ],
+  "createdAt": "2026-12-24T11:39:43.365065921+00:00",
+  "updatedAt": "2026-12-24T11:39:43.365068221+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

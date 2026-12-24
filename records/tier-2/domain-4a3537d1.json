@@ -1,0 +1,23 @@
+{
+  "instanceId": "4a3537d1-acd9-4785-b522-a71b4047a2b2",
+  "typeId": "6e4d0e77-b30a-47d5-a686-5a595a077d4c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "domain",
+  "fieldValues": {
+    "title": "Meaning that leaves and comes back",
+    "purpose": "Let someone take a copy of a repository or a part of it away, work on it, and bring it home, so that nobody's change is lost and what comes back can be understood.",
+    "in_scope": "Exports, slices and archives; changes made by two people or agents to one thing; comparing copies and versions; reconciling and reintegrating; what a stranger can recover from an export alone.",
+    "out_of_scope": "Sharing definitions (Shared vocabulary). Referring to a repository that stays where it is (Between repositories). The file format itself (Semantic records)."
+  },
+  "tags": [
+    "suggested"
+  ],
+  "createdAt": "2026-12-24T11:39:43.166332984+00:00",
+  "updatedAt": "2026-12-24T11:39:43.166334736+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

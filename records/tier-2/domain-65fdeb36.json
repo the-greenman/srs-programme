@@ -1,0 +1,23 @@
+{
+  "instanceId": "65fdeb36-68be-4a22-91f7-c7b5fe06e955",
+  "typeId": "6e4d0e77-b30a-47d5-a686-5a595a077d4c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "domain",
+  "fieldValues": {
+    "title": "Between repositories",
+    "purpose": "Let groups that keep separate repositories read each other, refer to each other's records, and know who is who.",
+    "in_scope": "Registries of repositories, near and far; relations with one end elsewhere; people, roles and agents recognised across repositories.",
+    "out_of_scope": "Taking a copy away and returning it (Meaning that leaves and comes back). Who hosts a group's data (Group meaning ownership)."
+  },
+  "tags": [
+    "suggested"
+  ],
+  "createdAt": "2026-12-24T11:39:44.151841854+00:00",
+  "updatedAt": "2026-12-24T11:39:44.151843856+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

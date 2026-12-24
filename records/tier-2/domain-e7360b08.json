@@ -1,0 +1,23 @@
+{
+  "instanceId": "e7360b08-29fe-456c-8545-66e1fb311b31",
+  "typeId": "6e4d0e77-b30a-47d5-a686-5a595a077d4c",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "domain",
+  "fieldValues": {
+    "title": "A general editor",
+    "purpose": "Give anyone who opens a repository in the browser a tool that keeps their work safe and fits the kind of document they are making.",
+    "in_scope": "Opening, storing and recovering work, from any host; kinds of document and what each needs; help, appearance and access for everyone.",
+    "out_of_scope": "Essays and their evidence (Evidence-backed writing). Sites (Website copy). Finding things in a repository (Finding your way in)."
+  },
+  "tags": [
+    "suggested"
+  ],
+  "createdAt": "2026-12-24T11:39:43.957510929+00:00",
+  "updatedAt": "2026-12-24T11:39:43.957512429+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
