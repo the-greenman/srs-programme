@@ -1,0 +1,24 @@
+{
+  "instanceId": "3766bc1c-41a7-4a3e-97c8-c8be7ee94cad",
+  "title": "2026-12-24 · Winter work: let go and prune; a simple tree working reliably before lenses",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "body",
+      "content": "Let's do the winter work. Let go and prune.\n\nNot yet. First we need to get a simple tree working reliably. The lenses have been confusing to work with"
+    },
+    {
+      "name": "context",
+      "label": "What was asked (Claude Code)",
+      "content": "The second sentence answers: should a repository open in Lenses by default? (srs-web#551)"
+    }
+  ],
+  "createdAt": "2026-12-24T11:51:50.495975302+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
