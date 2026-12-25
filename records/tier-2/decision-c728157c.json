@@ -1,0 +1,35 @@
+{
+  "instanceId": "c728157c-8b08-4c41-8778-e1c5d7c53f61",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "Delegated work is accepted by comparison; meaning is never affirmed",
+    "decision_question": "What does a person affirm, and what must they be shown to do it?",
+    "context": "Decisions 2637af0a (2026-10-16) and 9a381347 (2026-11-08) let a group merge only work that executes an affirmed remedy. No remedy has been affirmed since 2026-11-10. Decision 9d50126b (2026-10-24) already lets work start on suggested meaning, and d1aa198b (2026-12-09) says the owner is asked only what the owner can review. The owner, 2026-12-25 (vignette 714c4ecf): affirmation is 'the rules for accepting work delegated by mandate'; affirming a domain statement, a problem or a persona 'is the wrong action'; of a meaning one can only say 'good enough for now, let's see'; and a standard may be released, 'good enough to commit to to allow another system to engage'.",
+    "friction": "The owner is asked to affirm meanings that will change, out of the context they were made in, and is not shown how finished work compares with what was asked. So neither question can be answered, and work waits.",
+    "alternatives_considered": "(a) Accept work by comparison, let meaning stand as good enough for now, and release a version when others will build on it (recommended): leads to a yes that rests on something seen, and to no queue of meanings. Costs a comparison on every piece of work, and a request clear enough to compare with.\n(b) Keep the affirmed remedy as the condition for merging, and hold more affirmation meetings: leads to the same question the owner says cannot honestly be answered.\n(c) Drop the condition and add nothing: leads to work moving, with the owner still assuming it was done as asked.\n(d) Do nothing: leads to groups that may build and may not merge.",
+    "key_requirements": "The request says what would count as done. The comparison shows, in this order: what differs from the request; what was assumed; each part of the request with what meets it and how it was checked. A reviewer other than the builder checks the comparison against the work. Unchanged: a spec ruling, a public contract or a gate still escalates; the owner still looks before users first meet a new feature (9a381347); how sure the meaning is still sets the care (9d50126b).",
+    "decision_statement": "Work done under a mandate is accepted by comparing it with what was asked: what differs, what was assumed, which part meets which part of the request, and how each was checked. Domains, personas, problems and remedies are not affirmed; they stand as good enough for now and gather confidence in use. A version is released only when another system or group needs something steady to build on. A group may merge work on a remedy that is named and not set aside, once its reviewers have checked the comparison. This replaces the need for an affirmed remedy in 2637af0a and 9a381347.",
+    "rationale": "A person can judge whether work meets a request when the two are side by side. Nobody can judge whether a sketch is correct, because it is meant to change. Keeping the two acts apart lets the first be done honestly and stops asking for the second.",
+    "revisit_when": "Accepted work has to be undone because its comparison hid a difference; or work on an unaffirmed remedy is undone because the remedy was wrong, more often than the care modes predict; or the owner still has to open the work to answer after five comparisons.",
+    "owner": "Programme owner",
+    "status": "proposed",
+    "decision_kind": "policy"
+  },
+  "lifecycleState": "draft",
+  "tags": [
+    "suggestion",
+    "topic:flow",
+    "topic:decision-practice",
+    "topic:affirmation"
+  ],
+  "createdAt": "2026-12-25T13:11:23.864454778+00:00",
+  "updatedAt": "2026-12-25T13:11:23.864456327+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
