@@ -1,0 +1,23 @@
+{
+  "instanceId": "53411227-d0e7-4e18-ab98-be983f45639b",
+  "title": "The real thinking is layered: experience, strategy, tech, architecture; start from finishing and work backwards (owner, 2026-12-25)",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "content": "So, what we want is for the real thinking to be layered.\n\nSomeone working with a client or working on a real problem is able to share the real experience. That feeds the domain depth, the personas and the problems.\nStrategically we are able to manage priorities. We can position different goals, prioritise personas and keep working at the level of impact.\n\nThen at a tech layer we are able to keep refining the tooling. Agebts are able to pull out new problems, propose how they might update existing systems.\n\nAt an architectural level principles guide all the tech decisions. The principles here are different (but related) to what happens at the pure information layer. So we are able to maintain consistency in all code because it's passed through the same lenses.\n\nWe should start from the end. From finishing, and work backwards"
+    },
+    {
+      "name": "context",
+      "content": "Said on being asked what this way of working looks like when it is going well, and what comes first when things pull against each other."
+    }
+  ],
+  "createdAt": "2026-12-25T09:12:14.398066401+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
