@@ -18,7 +18,7 @@
     "status": "proposed",
     "decision_kind": "policy"
   },
-  "lifecycleState": "draft",
+  "lifecycleState": "proposed",
   "tags": [
     "suggestion",
     "topic:flow",
@@ -26,7 +26,7 @@
     "topic:affirmation"
   ],
   "createdAt": "2026-12-25T13:11:23.864454778+00:00",
-  "updatedAt": "2026-12-26T09:44:30.510944365+00:00",
+  "updatedAt": "2026-12-26T11:27:18.768860792+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"
