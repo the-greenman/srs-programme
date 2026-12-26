@@ -1,0 +1,20 @@
+{
+  "instanceId": "08148892-922b-4814-9eb2-435c3f727ee1",
+  "title": "Each part is a holon with its own principles; the human layer is the semantic one",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words, 2026-12-26 (on what a person should be shown when work comes back)",
+      "content": "So, getting good PR descriptions is very handy. It's an important bit of work. \n\nBut good architecture is something we should assume has been through the right checks.\n\nIf we have a PR, what matters is that we are building code consistently, that our architecture has the right layers, that we are not duplicating any code, that our code should exist at this level, that we are following the rkght patterns and all tests are passing. \n\nOur UI should always be built separately and should always follow established style guides and not add new elements unless they are needed... And built through the whole UI.\n\nThe SRS spec has to be maintained according to its rules and remains consistent as a system. \n\n\nSo each part is a holon, with its own principles. The place where we need to pay attention is whenever we are operating at a principle level. Or setting acceptance criteria.\n\nSo the real human layer is how we answered the question at a semantic later. What was the problem, how does it show up, and how are we solving this instance.\nWhat does this change about the future?"
+    }
+  ],
+  "createdAt": "2026-12-26T09:43:13.616924644+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}

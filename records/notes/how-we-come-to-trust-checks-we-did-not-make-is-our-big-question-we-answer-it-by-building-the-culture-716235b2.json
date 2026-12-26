@@ -1,0 +1,20 @@
+{
+  "instanceId": "716235b2-f717-4914-9a3c-e95e65a4be5b",
+  "title": "How we come to trust checks we did not make is our big question; we answer it by building the culture",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words, 2026-12-26 (answering: how do you come to trust the parts' checks without reading them?)",
+      "content": "And that question is essentially our big question. That is the action research part of our thesis.\n\nIt's the same question for humans, at any scale. \n\nWe do that by building the culture. In code, it's patterns and standards. We see the correct layers, we don't establish an infinite set of rules, but we work at layer 1 and 3. \n\nWe have a standard way of recording decisions...and a standard way of making them. (Layer 1)  When we look to approve work, we need to be able to see what happened before, and first check out history in a consistent way. So a decision needs to be findable, with all it's questions and essential context. The 4th question needs to be checjed because this states when a rule should not apply. We will need to learn how to write these. We made this decision with these contextual influences... If they change this decision should be reviewed. \n\nLater 3 sets the purpose and principles. We have these layers and patterns that should be tested and apply scale free."
+    }
+  ],
+  "createdAt": "2026-12-26T09:53:26.245729704+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
