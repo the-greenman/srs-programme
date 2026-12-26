@@ -13,7 +13,7 @@
     "key_requirements": "srs CLAUDE.md puts Door 3 under gate:owner-merge; the group role boundary names Door 2 and 3. Any change amends the role's standing orders and so needs an owner decision. The ruling must be cited by id and the diff must stay inside it.",
     "decision_statement": "A Door 3 revision that only executes a ratified ruling, cites its id, and is confirmed by the reviewer to add no meaning, may carry gate:auto-merge, for a trial of 30 days.",
     "rationale": "It keeps the owner's judgement where it is exercised, at the ruling, and removes a repeated transcription merge, while an end date keeps the owner in control.",
-    "revisit_when": "After 30 days, or the first time a merged Door 3 is found to say more than its ruling.",
+    "revisit_when": "On 31 January 2027, or the first time a merged Door 3 is found to say more than its ruling. (The first trial of 30 days ran out in December 2026 without a review. The owner kept the rule on 2026-12-26 and set this date.)",
     "next_steps": "Owner rules in a session. If (c) or (b), the owner amends the role boundary and srs CLAUDE.md; until then the five PRs wait for the owner's merge.",
     "status": "proposed",
     "decision_kind": "boundary"
@@ -23,7 +23,7 @@
     "boundary:door-3-delegation"
   ],
   "createdAt": "2026-11-14T11:35:28.560879528+00:00",
-  "updatedAt": "2026-11-24T11:31:46.355428319+00:00",
+  "updatedAt": "2026-12-26T12:26:49.687643762+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:tpr-steward",
