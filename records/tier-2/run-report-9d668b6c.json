@@ -1,0 +1,23 @@
+{
+  "instanceId": "9d668b6c-91c1-4015-a290-8ca92a5b00a3",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Third-party ready: cycle close 2026-12-27",
+    "run_date": "2026-12-27",
+    "chose": "WG Third-party ready: cycle 2026-12-26 11:30 to 2026-12-27 11:30 UTC\nPaused: 2 reports unacknowledged (no 👍 since the 11-20 reports). Receive in a session or react 👍 to resume. Open PRs still merge.\n\n1. Decisions for you: the schema-mirror ask is answered; two decisions still wait.\n- srs-rust#1772 (schema mirror sync) was merged by you on 12-26 13:09. Its four dependants (srs-rust#1770, #1771, #1776, #1777) were still showing the old red Schema Drift run when I looked: each needs its branch updated and re-run to go green. Action needed: inform. Urgency: this cycle.\n- Proposed 38b627c5: do the twelve discovery exclusion scenarios test the result set or the Text Projection (srs#726 Q7)? Action needed: decide.\n- Proposed b67d003c: does an exclusion in a filter name one filter or a list (RFC-058 Open Question 2)? Action needed: decide. It holds srs#1102.\nOther proposed escalations in the group log are unchanged and not re-listed. Nothing new was escalated.\n\n2. Decided within mandate: none. No group PR merged, so no builder decision was ready and no group session was held.\n\n3. Done: 0 delegated merges. Eight owner-merge PRs landed: srs-rust#1767, #1768, #1772, #1785; srs#1082 (RFC-001 Revision 14), #1104, #1084; srs-web#868 (none counts against the budget). No quorum lines (owner merges).\n\n4. Stuck or lost: 10 open group PRs, none changed since yesterday except that srs-rust#1772 landed.\n- srs#1103, #1102, #1096, #1079: red on pr-classification (no Mode, Cell, Door line in the body); #1096 also has a merge conflict.\n- srs-rust#1770, #1771, #1776, #1777: need a branch update after #1772.\n- srs-vscode#174: red on check-payload-schema-drift since 12-01. srs-web#874: red on E2E.\nEscalation-log check: no owner ruling reported this cycle, so nothing is missing from the logs.\n\n5. Budget: 0 of 10 delegated merges this cycle; 10 open, room 0, so the Builder opens nothing new. Pause state: paused: 2 reports unacknowledged.\n5b. Awaiting ratification: none beyond the proposed escalations in 1.\n\n6. Next: the stall is still budget, not queue. Ready + wg:third-party-ready issues: srs-rust 2, srs 2, srs-vscode 0, srs-web 0. Local priorities: none. Group PRs in flight: 10; budget left 0. Queue fed for about 0 cycles of new opens until room frees. What waits on you: the two decisions and a 👍 on the reports. Fed by the analyst: not needed.\n6b. Exercises: none open in the group log.\n\n7. What we learned: the owner merged eight owner-merge PRs in a day while the pause stayed, so the pause and the acknowledgement rule are out of step with the owner's actual attention: merges are the signal being given, a 👍 is not. I1: no result (nothing merged in the window); the useful/noisy/misleading line stays the owner's. I2 to I4: pending. Build triggers: not reached (srs-web#560 stays parked).\n",
+    "rationale": "No new escalation: the open asks are unchanged and no run stopped on a new item outside the mandate. No builder-proposed decision was ready to ratify.",
+    "figures": "merged 0 delegated (8 owner-merge); open 10 group PRs; paused: 2 reports unacknowledged",
+    "landed_as": "PENDING"
+  },
+  "createdAt": "2026-12-27T11:34:49.432287655+00:00",
+  "updatedAt": "2026-12-27T11:34:49.432291361+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
