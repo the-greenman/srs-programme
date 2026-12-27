@@ -1,0 +1,25 @@
+{
+  "instanceId": "3cbac56c-2487-4322-85e7-47f1d89c3a34",
+  "title": "Some documents should first appear as the rendered text, not the tree",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner, 2026-12-27",
+      "content": "However, we may want some documents to just appear as a rendered document. \nIf I've rendered some minutes with decsisions, the first version is the rendered text, not the tree."
+    },
+    {
+      "name": "context",
+      "label": "What it answered",
+      "content": "Said when agreeing to close srs-rust#1775 (a command to put a composition first in its package's list) and its issue srs-rust#1532. Follows the owner's words of 2026-10-30 in vignette 33e22c92, that a repository should probably be able to specify a default way to be seen."
+    }
+  ],
+  "createdAt": "2026-12-27T21:33:46.453970156+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
