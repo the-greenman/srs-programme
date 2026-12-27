@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "3356e621-10f6-4c13-aa72-aafdb8f68cb5",
+  "relationType": "derived-from",
+  "sourceInstanceId": "0db2e5f0-3122-4e56-a691-4c4598f9a9a5",
+  "targetInstanceId": "3cbac56c-2487-4322-85e7-47f1d89c3a34",
+  "createdAt": "2026-12-27T21:34:15.009426805+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "notes": "The owner, 2026-12-27: some documents, such as rendered minutes with decisions, should first appear as the rendered text, not the tree. This moves the question from the whole repository to the single document."
+}
