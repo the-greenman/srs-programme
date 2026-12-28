@@ -54,7 +54,8 @@
       "rfc-drafter run session_01LP2XeEzHih9uJ8hmF8Q8jm (2026-12-27 00:25 UTC): wg:third-party-ready still paused ('paused: 2 reports unacknowledged', cycle 2026-12-26T11:30Z, room 0, 10 PRs open of a budget of 10); the only queued RFC request, srs#1012, sits in that lane, so no RFC was drafted",
       "rfc-drafter run session_01LP2XeH2H5ryGYNex4fVYy1 (2026-12-27 06:25 UTC): wg:third-party-ready still paused ('paused: 2 reports unacknowledged', cycle 2026-12-26T11:30Z, room 0, 10 PRs open of a budget of 10); the only queued RFC request, srs#1012, sits in that lane, so no RFC was drafted",
       "rfc-drafter run session_01LP2XeHGHD3zvAMgLm6zLSQ (2026-12-27 12:25 UTC): wg:third-party-ready still paused ('paused: 2 reports unacknowledged', new cycle 2026-12-27T11:30Z, room 0, 10 PRs open of a budget of 10); the only queued RFC request, srs#1012, sits in that lane, so no RFC was drafted",
-      "rfc-drafter run session_01LP2XeGRNNHjgohZp1uByP7 (2026-12-27 18:25 UTC): wg:third-party-ready still paused ('paused: 2 reports unacknowledged', cycle 2026-12-27T11:30Z, room 0, 10 PRs open of a budget of 10); the only queued RFC request, srs#1012, sits in that lane, so no RFC was drafted"
+      "rfc-drafter run session_01LP2XeGRNNHjgohZp1uByP7 (2026-12-27 18:25 UTC): wg:third-party-ready still paused ('paused: 2 reports unacknowledged', cycle 2026-12-27T11:30Z, room 0, 10 PRs open of a budget of 10); the only queued RFC request, srs#1012, sits in that lane, so no RFC was drafted",
+      "rfc-drafter run session_01LP2XeF6byX3xajUPw4Xi9U (2026-12-28 00:25 UTC): wg:third-party-ready still paused ('paused: 2 reports unacknowledged', cycle 2026-12-27T11:30Z, room 0, 10 PRs open of a budget of 10); the only queued RFC request, srs#1012, sits in that lane, so no RFC was drafted"
     ],
     "body": "The pause is a deliberate safety stop: the owner must be seeing the reports. But it cannot tell 'the owner is away for the weekend' from 'the owner is ignoring the group', and it stops on calendar time, not on what was built. Remedies to weigh: count unacknowledged reports only on working days, let a report with no merges and no decisions count as acknowledged, or acknowledge from the phone in one tap."
   },
@@ -62,7 +63,7 @@
     "flow-stop"
   ],
   "createdAt": "2026-11-02T11:55:29.610999956+00:00",
-  "updatedAt": "2026-12-27T18:27:30.054143531+00:00",
+  "updatedAt": "2026-12-28T00:27:25.002682457+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:claude-code",
