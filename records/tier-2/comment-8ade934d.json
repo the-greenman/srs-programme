@@ -1,0 +1,22 @@
+{
+  "instanceId": "8ade934d-56a0-4d5d-b9ef-c3ca1a64934e",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-28 suggests a refinement: sharpen.\n\n**What the vignettes add.** Both vignettes (2026-12-24) frame the problem as upkeep of shared memory over time. One says the shared memory being built \"needs short and long term memory that needs maintaining\". The other says \"Our information needs time to grow and also time to be pruned\" and calls working through the cycles the main work of semanticops. This supports the existing short-term/long-term split. It adds that pruning is half of the need, with growth the other half, and that both happen over cycles. It does not support the current statement's mechanism, \"cross-checks\", or its claim that the top levels grow heavy. Neither vignette mentions those.\n\n**Proposed.** Our shared memory needs short-term and long-term memory that is maintained: information needs time to grow and also time to be pruned, and nothing yet works through those cycles.\n\n**Depth.** Two vignettes, both from 2026-12-24 (one conversation day). The second is already linked to this problem and the first touches it. The concern is new in the owner's words and recurrence is not yet shown. The cross-check and heavy-top-levels parts of the statement have no vignette support yet.\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-28T06:11:56.692079557+00:00",
+  "updatedAt": "2026-12-28T06:11:56.692086749+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

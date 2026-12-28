@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "1a27a770-a8c1-4c3f-9cdf-68cfcde3937a",
+  "relationType": "evidences",
+  "sourceInstanceId": "b63172c7-5dc5-4ecb-881c-6095f44295d7",
+  "targetInstanceId": "9065ddf5-4ea8-4bce-931b-2c1985ad449a",
+  "createdAt": "2026-12-28T06:10:57.726662785+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · touches · \"use it properly on a mobile to manage sessions and decisions\""
+}

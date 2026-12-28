@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "751fb1bb-03b7-4e5e-8a29-24f71be061e3",
+  "relationType": "evidences",
+  "sourceInstanceId": "ef525fdf-0c6f-493f-98ba-157886108d1b",
+  "targetInstanceId": "6ad6615b-c4e5-4224-89ea-63d10a07c597",
+  "createdAt": "2026-12-28T06:11:09.071293158+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · touches · \"Sometimes we are recording a formal meeting. Sometimes just a conversation between people\""
+}

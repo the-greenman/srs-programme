@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "a4cee627-6630-4007-8e65-3b1c3ee271fd",
+  "relationType": "evidences",
+  "sourceInstanceId": "716235b2-f717-4914-9a3c-e95e65a4be5b",
+  "targetInstanceId": "e8aa12c2-ea49-4547-8e36-4cd58fa44b3f",
+  "createdAt": "2026-12-28T06:11:13.731520567+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · touches · \"So a decision needs to be findable, with all it's questions and essential context.\""
+}

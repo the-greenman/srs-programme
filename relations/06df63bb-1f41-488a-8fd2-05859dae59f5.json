@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "06df63bb-1f41-488a-8fd2-05859dae59f5",
+  "relationType": "evidences",
+  "sourceInstanceId": "5731c4d0-c397-4237-853d-cc4dd713b7df",
+  "targetInstanceId": "1e24b96d-5afc-45d5-8256-3321a99b6c27",
+  "createdAt": "2026-12-28T06:11:03.399618162+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · touches · \"An affirmation does not actually provide this.\""
+}

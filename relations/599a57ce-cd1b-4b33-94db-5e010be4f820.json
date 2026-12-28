@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "599a57ce-cd1b-4b33-94db-5e010be4f820",
+  "relationType": "evidences",
+  "sourceInstanceId": "716235b2-f717-4914-9a3c-e95e65a4be5b",
+  "targetInstanceId": "4eb3f544-79b4-456a-bab0-f9ce11132369",
+  "createdAt": "2026-12-28T06:11:12.694458118+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · retells · \"We made this decision with these contextual influences... If they change this decision should be reviewed.\""
+}

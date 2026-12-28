@@ -1,0 +1,22 @@
+{
+  "instanceId": "5d78e86a-6c14-4c3f-9975-b35c7c67c106",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-28 suggests a refinement: broaden.\n\n**What the vignettes add.** The 2026-12-23 vignette retells the scatter in the owner's words (\"We have decisions stored in all sorts of places... An obvious complaint in my regular conversations\") and ties it to the lack of a shared library and process for receiving decisions and their layers, suggesting a deeper refactor. The 2026-12-26 vignette adds what findable must mean: a decision is findable \"with all it's questions and essential context\", reviewed through a consistent history, and carrying the contextual influences under which it was made (\"If they change this decision should be reviewed\"). It also ties this to a standard way of recording decisions and a standard way of making them (layer 1). So the problem is more than location and indexing: a decision lacks a standard form that keeps its questions and context with it.\n\n**Proposed.** Our decisions are stored in all sorts of places, with no index and no standard way of recording or receiving them. When I look to approve work I cannot find a decision with its questions and essential context, so I cannot check what happened before, cite it reliably, or know when it should be reviewed.\n\n**Depth.** Two vignettes, 2026-12-23 and 2026-12-26, three days apart. The 12-23 one is an explicit retelling of the scatter and calls it a recurring complaint in the owner's regular conversations. The 12-26 one touches it from the trust-and-culture thread. Concern recurs, moderate depth; the new aspect (context and review triggers) rests on a single vignette. The lost-in-branches element of the current statement is not mentioned in either vignette and is kept only from the existing record.\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-28T06:11:54.009038607+00:00",
+  "updatedAt": "2026-12-28T06:11:54.009050551+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

@@ -1,0 +1,22 @@
+{
+  "instanceId": "b916a505-f9e8-4d6f-8e3d-9147001afa4b",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-28 suggests a refinement: broaden.\n\n**What the vignettes add.** Two vignettes extend SP-99 beyond a settled decision being re-asked. (1) 2026-12-23, after a triage pass over thirty needs-input issues found nine real questions, six already done and fifteen answerable from existing rules: \"We hit this same sequence of false questions all the time. Let's review how we can not get stuck in this same loop. Maybe an automatic triage pass?\" This shows the false asks are a recurring pattern, and that most are answerable from existing rules, not only from recorded decisions. (2) 2026-12-25: \"We should be building sets of principles at all levels so that work becomes progressively more autonomous - without relentlessly asking for decisions again and again or stalling on affirmations.\" This names the cost as relentless re-asking and stalled affirmations, and says principles held at the right level are what should absorb the asks. The statement now needs to cover asks that existing rules and principles already answer, and the stall on affirmation, not only asks already settled by a decision.\n\n**Proposed.** Questions the programme could already answer come back to me as fresh asks: a settled decision, a rule or principle that covers the case, or work already done. Most needs-input issues turn out to be false questions, and I answer the same things again and again or watch work stall waiting on affirmations.\n\n**Depth.** Two vignettes on two dates (2026-12-23 and 2026-12-25), plus the original affirmed statement. The concern recurs: the owner says it happens \"all the time\", and the 12-23 pass puts a measure on it (15 of 30 answerable from existing rules, 6 already done, 9 real). The 12-25 vignette is about principles at every level, so it supports the broadening only partly. Context is moderate and growing.\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-28T06:11:55.361045670+00:00",
+  "updatedAt": "2026-12-28T06:11:55.361053740+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

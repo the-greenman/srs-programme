@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "3523bbd2-f50f-443a-b8ee-87d934c95f93",
+  "relationType": "evidences",
+  "sourceInstanceId": "a7d1f95d-9198-4479-ad21-a6dd0e4305b5",
+  "targetInstanceId": "cf99ac3e-61c6-4408-9f62-3e4692518379",
+  "createdAt": "2026-12-28T06:11:14.781289813+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · touches · \"It needs to hold the correct deep structure to maintain an ongoing research discussion\""
+}

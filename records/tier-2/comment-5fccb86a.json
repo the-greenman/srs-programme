@@ -1,0 +1,22 @@
+{
+  "instanceId": "5fccb86a-ec01-4572-82c8-e236057aa091",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-28 suggests a refinement: broaden.\n\n**What the vignettes add.** Two 2024-12-24 vignettes extend the problem beyond placing objectives under domains. (1) 2d0b3f8d: \"the domain richness based on how deeply linked it is has been a regular topic of conversation\", so a domain's standing in the roadmap should reflect how richly it is linked, and the programme has made several attempts at this. (2) e63309c5: the issue queue \"is full of more concepts that will allow feed domains. We need to work out a concept of a roadmap for these too\", so the roadmap must also sequence the concepts that feed domains, not only domain-level objectives and epics.\n\n**Proposed.** I need to see the future of each domain and set its priorities there, then grow outward, and I need to see how rich each domain is by how deeply linked it is. The roadmap is a flat list of objectives and epics with no domain in it, and it has no place for the concepts in the issue queue that feed domains.\n\n**Depth.** Two vignettes, both 2026-12-24, one conversation. The domain-richness idea is described as a long-running recurring topic (the owner expects earlier attempts in the programme to be found), but that recurrence is asserted by the owner, not yet evidenced here. The concept-roadmap point is a single new remark. Treat as a thin, early broadening; an evidence search for prior richness attempts is worth doing before affirming.\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-28T06:11:57.939496485+00:00",
+  "updatedAt": "2026-12-28T06:11:57.939504432+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

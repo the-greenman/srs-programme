@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "a62257b3-bffa-421d-bb1a-7cebc04cf26c",
+  "relationType": "evidences",
+  "sourceInstanceId": "08148892-922b-4814-9eb2-435c3f727ee1",
+  "targetInstanceId": "e36a09c8-be9b-404e-a859-1184addd5906",
+  "createdAt": "2026-12-28T06:11:10.625735639+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · touches · \"If we have a PR, what matters is that we are building code consistently, that our architecture has the right layers\""
+}

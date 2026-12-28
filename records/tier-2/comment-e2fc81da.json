@@ -1,0 +1,22 @@
+{
+  "instanceId": "e2fc81da-af94-40ae-8896-16cdeeb008e8",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-28 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-23 · touches · \"use it properly on a mobile to manage sessions and decisions\" (Vignette 2026-12-23: the desk shows what needs me but never lets me act; the control site must work on a mobile)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-28T06:11:17.595471398+00:00",
+  "updatedAt": "2026-12-28T06:11:17.595482413+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

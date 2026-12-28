@@ -1,0 +1,22 @@
+{
+  "instanceId": "aca3bec3-794f-40fe-beee-894f23b2a43e",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-28 linked 1 vignette from 1 day to this record as evidence. Agree if they belong here; disagree to have a later dream drop them.\n\n- 2026-12-26 · touches · \"If we have a PR, what matters is that we are building code consistently, that our architecture has the right layers\" (Each part is a holon with its own principles; the human layer is the semantic one)",
+    "kind": "evidence"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-28T06:11:40.921437906+00:00",
+  "updatedAt": "2026-12-28T06:11:40.921449045+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

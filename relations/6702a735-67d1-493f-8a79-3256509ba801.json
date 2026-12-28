@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "6702a735-67d1-493f-8a79-3256509ba801",
+  "relationType": "evidences",
+  "sourceInstanceId": "ce7d44ca-37b9-4b92-8fb8-fc7f4242c132",
+  "targetInstanceId": "2be11fd1-ed09-46e6-8a76-31f59ab89b4f",
+  "createdAt": "2026-12-28T06:11:01.293864722+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · touches · \"How do we see the flow? How do we use different agents at different parts of our flow?\""
+}
