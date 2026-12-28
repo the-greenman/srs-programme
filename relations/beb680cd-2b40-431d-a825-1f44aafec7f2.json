@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "beb680cd-2b40-431d-a825-1f44aafec7f2",
+  "relationType": "evidences",
+  "sourceInstanceId": "19f9c97f-4f40-4d75-878e-1cf57d11ae49",
+  "targetInstanceId": "c72787fd-153a-422f-8c3c-06e977128014",
+  "createdAt": "2026-12-28T06:11:04.954113966+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · touches · \"The real value of the minutes is that we are able to build understanding over time.\""
+}

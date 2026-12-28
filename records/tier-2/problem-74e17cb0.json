@@ -1,0 +1,28 @@
+{
+  "instanceId": "74e17cb0-f99b-410c-a1aa-6cd97e88138e",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-215",
+    "title": "Shared frame mistaken for alignment",
+    "statement": "I am building one shared frame of reference for people and agents, but our tools and talk treat it as aligning priorities, so the shared space is never named or built as its own thing.",
+    "kind": "condition",
+    "source_ref": [
+      "Dream 2026-12-28: recurs in vignettes on 2026-12-24, 2026-12-25"
+    ]
+  },
+  "tags": [
+    "suggested",
+    "dream"
+  ],
+  "createdAt": "2026-12-28T06:12:03.638381499+00:00",
+  "updatedAt": "2026-12-28T06:12:03.638386088+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

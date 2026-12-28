@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "df31da71-4907-4f67-b67f-d96bd1006d06",
+  "relationType": "evidences",
+  "sourceInstanceId": "3cbac56c-2487-4322-85e7-47f1d89c3a34",
+  "targetInstanceId": "2fd83b9f-8b24-4be5-881a-64ca0fe202bc",
+  "createdAt": "2026-12-28T06:11:15.760584370+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · touches · \"we may want some documents to just appear as a rendered document\""
+}

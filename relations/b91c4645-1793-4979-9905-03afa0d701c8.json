@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "b91c4645-1793-4979-9905-03afa0d701c8",
+  "relationType": "evidences",
+  "sourceInstanceId": "89af37c9-8045-497c-9a2e-7058fba2a725",
+  "targetInstanceId": "c5729f43-46e0-4119-89f8-83a565d24c87",
+  "createdAt": "2026-12-28T06:10:58.243765736+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · touches · \"I have to run the session from a cli.\""
+}

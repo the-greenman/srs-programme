@@ -1,0 +1,22 @@
+{
+  "instanceId": "b28376f9-778e-44ae-bdfa-a34a3c9ac2d6",
+  "typeId": "11cd0a5f-8c3f-4ec2-a055-5b9f56c5b0bc",
+  "typeVersion": 2,
+  "typeNamespace": "com.semanticops.comments",
+  "typeName": "comment",
+  "fieldValues": {
+    "comment_text": "Dream 2026-12-28 suggests a refinement: broaden.\n\n**What the vignettes add.** The record says affirmation fails for lack of domain context (personas, problems, remedies, tensions, conversations), so acceptance becomes a click. The vignettes keep that and add three things. (1) Provenance: \"Affirmation need to know where is comes from\" (2026-12-23). (2) The decision is made in a smaller context than the one the owner sees: \"It want me to affirm a decision made in a smaller context without a way to see what the real question is\", with no comparison against criteria (\"Does it meet our criteria?\"), so the owner must assume the work met the requirements (2026-12-25). (3) The object is wrong as well as under-informed. Domains, problems and personas \"grow in confidence\", so \"that is correct\" is not something the owner can say. \"An affirmation does not actually provide\" shared understanding across actors, and the usual failure is \"the assumption that the idea was complete\" (2026-12-25 and 12-26). The 12-26 vignette also says the same process works well for a PR, because there the work can be accepted.\n\n**Proposed.** I need to affirm work knowing where it comes from, what question it answers and what it was checked against, and I need a way to say 'good enough for now' about ideas that are still growing. Affirmation arrives as a flat queue stripped of its origin and context, and it asks me to say 'this is correct' of something that is never complete, so I assume it was done to requirements and click accept.\n\n**Depth.** Four vignettes over 2026-12-23 to 12-26. One was already linked to this problem, and the other three are not yet linked. The concern recurs on each of the four days, moving from missing context to provenance to the concept of affirmation itself. The 12-25 vignettes (714c4ecf and 5731c4d0) are the strongest evidence for a split. The context and provenance concern (the existing statement) fits an interface problem. Whether affirmation is the right act for evolving concepts is a separate concept-level problem. I did not propose a split, because the vignettes tie both to the same experience of clicking accept.\n\nIf you agree, the change is made by succession: a successor that supersedes this record, which stays as it is.",
+    "kind": "suggestion"
+  },
+  "tags": [
+    "dream"
+  ],
+  "createdAt": "2026-12-28T06:11:52.718369380+00:00",
+  "updatedAt": "2026-12-28T06:11:52.718381516+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

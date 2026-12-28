@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "6d6db787-5bac-4424-aed5-234aecc2a38f",
+  "relationType": "evidences",
+  "sourceInstanceId": "5a5a7cbe-0d0b-4312-bcb8-5b93a38a1fd1",
+  "targetInstanceId": "95a0efbc-07de-4c72-aa1f-0150a445fcbc",
+  "createdAt": "2026-12-28T06:11:07.509457887+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · retells · \"If we see the tensions in a domain, we can recognise what should emerge as a principle\""
+}

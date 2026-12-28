@@ -1,0 +1,28 @@
+{
+  "instanceId": "e5c97893-12db-4293-98b0-68971b655a20",
+  "typeId": "b7d15218-cee6-4a58-8e2a-a4cb7f6ccf06",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "problem",
+  "fieldValues": {
+    "problem_id": "SP-214",
+    "title": "Understanding is held flat, not layered",
+    "statement": "I think and decide in layers (experience, strategy, architecture, decisions, topics, the semantic layer a human reviews), but the programme holds them as one flat pile, so I cannot see which layer a thing belongs to or how a lower layer feeds the one above.",
+    "kind": "condition",
+    "source_ref": [
+      "Dream 2026-12-28: recurs in vignettes on 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26"
+    ]
+  },
+  "tags": [
+    "suggested",
+    "dream"
+  ],
+  "createdAt": "2026-12-28T06:11:59.613614565+00:00",
+  "updatedAt": "2026-12-28T06:11:59.613619001+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

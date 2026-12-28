@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "fabbbdf4-ae64-4d42-813d-b2967bf054a6",
+  "relationType": "evidences",
+  "sourceInstanceId": "3766bc1c-41a7-4a3e-97c8-c8be7ee94cad",
+  "targetInstanceId": "7063a8d7-c51f-4777-a978-9b4c5d382448",
+  "createdAt": "2026-12-28T06:10:59.755070274+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · touches · \"First we need to get a simple tree working reliably. The lenses have been confusing to work with\""
+}

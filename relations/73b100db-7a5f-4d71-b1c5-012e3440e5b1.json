@@ -1,0 +1,14 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "73b100db-7a5f-4d71-b1c5-012e3440e5b1",
+  "relationType": "evidences",
+  "sourceInstanceId": "b3c31102-d747-42c6-9747-e67ee0948eb4",
+  "targetInstanceId": "2c7cfd6c-0f5a-47e6-9574-831758ff471f",
+  "createdAt": "2026-12-28T06:11:06.971338905+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:programme-dream",
+    "name": "Programme dream"
+  },
+  "notes": "Dream 2026-12-28 · retells · \"We have a project littered with half built work because holons or epics get set up, and never managed to completion\""
+}
