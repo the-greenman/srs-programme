@@ -1,0 +1,25 @@
+{
+  "instanceId": "1867e66d-b864-4cc2-a309-3bbceed212b7",
+  "title": "If the browser closes, the session is ended",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words, 2026-12-29",
+      "content": "If the browser closes, the session is ended. We should terminate the loop."
+    },
+    {
+      "name": "context",
+      "label": "Context",
+      "content": "The owner's answer to srs-web#626, question 1: how does a loop that runs while the editor is closed write?"
+    }
+  ],
+  "createdAt": "2026-12-29T20:20:00.543027313+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
