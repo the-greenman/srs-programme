@@ -1,0 +1,26 @@
+{
+  "instanceId": "ead1c56c-38cb-4c20-b929-8a94891517a7",
+  "title": "Vignette 2026-12-29: sometimes a conversation is just a shared artefact",
+  "tags": [
+    "vignette",
+    "topic:attribution",
+    "topic:shared-meaning"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "content": "We won't be able to attribute specific words to each person, so let's not try. Sometimes a conversation is just a shared artefact"
+    },
+    {
+      "name": "source",
+      "content": "The owner, in chat with Claude Code (cloud session), 2026-12-29, about how the conversation in this container is recorded."
+    }
+  ],
+  "createdAt": "2026-12-29T14:34:13.976697823+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
