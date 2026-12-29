@@ -6,7 +6,7 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "Is a graph walk a core service or a query axis?",
-    "thinking_reached": "No option chosen. Raised as an open question in Research (3. Agents and clients walk the graph themselves), 2026-10-30, and turned into an exercise so options are explored before any decision.",
+    "thinking_reached": "No option chosen. Raised as an open question in Research (3. Agents and clients walk the graph themselves), 2026-10-30, and turned into an exercise so options are explored before any decision.\n\nChanged 2026-12-29: the reach service is in the core (srs-rust#1413), and RFC-058, still a draft, defines a walk once for every caller. Settled if that RFC is accepted.",
     "tensions": "Options, none chosen:\n- A. A core service (neighbours, reach, lineage) that clients call.\n- B. An axis of DiscoveryQuery, so selection and walking are one mechanism.\n- C. A query axis implemented on a core walk, with only the axis exposed (one way per goal).",
     "unresolved_questions": "Which callers need a walk outside a selection, and whether one-way-per-goal forbids exposing both.",
     "next_action": "Inventory the walks clients built (srs-rust#1413, #1415, #1416) and classify each as selection or traversal."
@@ -16,7 +16,7 @@
     "research"
   ],
   "createdAt": "2026-10-30T10:07:34.732079777+00:00",
-  "updatedAt": "2026-10-30T10:07:34.732085714+00:00",
+  "updatedAt": "2026-12-29T17:17:36.097376801+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"

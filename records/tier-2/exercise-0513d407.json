@@ -6,7 +6,7 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "Where is a record's home when several containers show it?",
-    "thinking_reached": "Raised by part 4. OKF and Obsidian give each record one path; srs-web needs one canonical page. Today the exporter's walk order decides.",
+    "thinking_reached": "Raised by part 4. OKF and Obsidian give each record one path; srs-web needs one canonical page. Today the exporter's walk order decides.\n\nChanged 2026-12-29: only containers have a home, so a record has none (owner, 2026-11-29; decision a361e33d; RFC-059, still a draft). What is left is which one page or path an export gives a record.",
     "tensions": "Options, none chosen:\n- A. Convention, written in structure.md and checked by a validator warning.\n- B. Directory-kind containers (spec design note f48d489f) with diagnostics.\n- C. An export setting: the first container in a declared order wins.",
     "unresolved_questions": "How often real repositories put one record in two homes (personas already do); whether a validator warning is enough for agents.",
     "next_action": "Count multi-home records in muSrs and srs-programme."
@@ -18,7 +18,7 @@
     "topic:navigation"
   ],
   "createdAt": "2026-11-28T18:00:22.636604756+00:00",
-  "updatedAt": "2026-11-28T18:00:22.636608763+00:00",
+  "updatedAt": "2026-12-29T17:17:35.871971423+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:researcher",

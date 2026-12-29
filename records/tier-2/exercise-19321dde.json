@@ -1,0 +1,26 @@
+{
+  "instanceId": "19321dde-78c2-40f8-81d0-2c1d32b383b6",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How do we know that the specification and the tools still say the same thing?",
+    "thinking_reached": "The working answer so far: the specification leads. When the two disagree, the reading that every existing repository already satisfies becomes the rule, and the other is reported.",
+    "tensions": "- Spec-led and implementation-led: the tools find out what the specification forgot, and can also settle it by accident.",
+    "unresolved_questions": "- Which differences does no check see?\n- How does a ruling reach every layer, and who notices when it has not?",
+    "next_action": "Read the open cases behind SP-01 and SP-02 and say which check would have caught each one."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research"
+  ],
+  "createdAt": "2026-12-29T17:17:07.838210297+00:00",
+  "updatedAt": "2026-12-29T17:17:07.838213786+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

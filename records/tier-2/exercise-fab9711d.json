@@ -8,8 +8,8 @@
     "title": "How does a record keep its meaning when it leaves the person, the tool and the moment that made it?",
     "thinking_reached": "The driving question of the domain Semantic records. The working answer so far: the meaning is in the record and its definitions, never in the tool that shows it. The specification says what is meant, one core implementation carries it out, and every tool reads the same thing.",
     "tensions": "- Identity and Assertion: the specification is free to change until the first full public release, and after that it stays continuous for the records already written.\n- Strict and repairable: a tool that refuses bad data can also refuse the repair.",
-    "unresolved_questions": "- What must travel with a record for a stranger to read it, and what can be looked up?\n- How does a tool refuse what is wrong and still let it be repaired?",
-    "next_action": "Give the level to a fresh agent with one task from this domain, and record where its answer still lost meaning."
+    "unresolved_questions": "Each of these is a question of its own beneath this one:\n\n- How do we know that a write lost nothing?\n- How do we know that the specification and the tools still say the same thing?\n- What belongs in the specification, and what stays outside it?\n- How does the model change without leaving anyone behind?",
+    "next_action": "Give one real task from this domain to an agent that carries the branch, and see which question it adds to."
   },
   "lifecycleState": "open",
   "tags": [
@@ -18,7 +18,7 @@
     "driving-question"
   ],
   "createdAt": "2026-12-29T17:03:52.028713549+00:00",
-  "updatedAt": "2026-12-29T17:03:52.028715371+00:00",
+  "updatedAt": "2026-12-29T17:18:34.212216570+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"
