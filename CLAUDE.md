@@ -66,7 +66,7 @@ Write a `com.semanticops.programme/finding` in Suggestions, tagged `flow-stop`, 
 ## Decision flow
 
 Decisions have their own flow, parallel to work: container `68b6eb64`, six stages (Arise, Settle by principle, Place, Decide, Record, Cite and revisit). It applies whenever you propose, apply or find a decision.
-- **Placement.** Name the boundary where the decision removes choices: link the domain if one exists, otherwise add a tag `boundary:<slug>` in plain words. Never create a domain just to place a decision.
+- **Placement.** Name the boundary where the decision removes choices by linking the domain. If no domain fits, say in the decision who will have to follow it. Never create a domain just to place a decision. (`boundary:<slug>` tags are no longer used: owner, 2026-12-29.)
 - **Principles first.** Before escalating, apply the decision compass and the recorded principles (remedy e120cf12).
 - **Stops.** Record a decision that stopped, as you meet it, as a finding tagged `decision-stop` that `evidences` its stage. That covers a decision that:
   - vanished once a principle was applied;
@@ -74,7 +74,7 @@ Decisions have their own flow, parallel to work: container `68b6eb64`, six stage
   - could not be found, or lived only in a branch;
   - was asked again.
 
-The rule is proposed decision 199dd369. Read with `srs find --tag decision-stop` and `srs find --tag boundary:<slug>`.
+The rule is decision 199dd369, ratified 2026-10-29. Read the stops with `srs find --tag decision-stop`.
 
 ## Research
 
