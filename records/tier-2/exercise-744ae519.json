@@ -1,0 +1,27 @@
+{
+  "instanceId": "744ae519-5466-437f-9483-d27f0a4719ac",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How do people and agents decide well together, when no one of them can hold the whole?",
+    "thinking_reached": "The driving question of the domain Semantic engineering in practice. The working answer so far: meaning is held in layers. A person agrees the layer that sets the direction, agents work below it by mandate, and each keeps a record the other can read.",
+    "tensions": "- Human judgement and agent throughput: if a person decides each item, the queue is one only they can drain. If agents act alone, change arrives that nobody can test or understand.\n- Depth and overload: too thin a top layer hides what is below it, and too much of it is not read.",
+    "unresolved_questions": "- Which layer has to be agreed by a person, and which can agents keep by themselves?\n- How does an agent notice that the layer it was handed no longer fits?",
+    "next_action": "Hand this level to fresh agents with the levels below it, and record what they still had to be told."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "driving-question"
+  ],
+  "createdAt": "2026-12-29T17:03:51.833600398+00:00",
+  "updatedAt": "2026-12-29T17:03:51.833601943+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
