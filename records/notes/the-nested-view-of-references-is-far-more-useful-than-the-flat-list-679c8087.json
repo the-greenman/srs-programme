@@ -1,0 +1,25 @@
+{
+  "instanceId": "679c8087-ac1e-45b9-bb3f-5c49343a8f3b",
+  "title": "The nested view of references is far more useful than the flat list",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "words",
+      "label": "The owner's words, 2026-12-29",
+      "content": "This nested view is far more useful than the current system."
+    },
+    {
+      "name": "context",
+      "label": "Context",
+      "content": "The owner's judgement after opening the trial view of two essays' references, grouped by paragraph and by points not made yet (srs-web#626, question 2; exercise a77b9ec1)."
+    }
+  ],
+  "createdAt": "2026-12-29T20:27:48.600594676+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
