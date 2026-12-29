@@ -1,0 +1,27 @@
+{
+  "instanceId": "7bdeac55-a04a-42d0-92b4-6f6722130c63",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How do we keep work moving?",
+    "thinking_reached": "The driving question of the domain Programme coordination, in the owner's words. The working answer so far: work moves when it is always clear what is being worked on, what the next step is and who it waits for. More tools for queues and routing made more work, and did not make that clearer.",
+    "tensions": "- Reviewable and fast: work that moves faster than people can take it in stops with them.",
+    "unresolved_questions": "- What has to be handed over for someone else to pick the work up in the same place?\n- Which of the ways we stop work protect something, and which only make it wait?",
+    "next_action": "See whether a new session, given one short note of where the work is, names the same next step as the last one."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "driving-question"
+  ],
+  "createdAt": "2026-12-29T17:31:52.532950581+00:00",
+  "updatedAt": "2026-12-29T17:31:52.532952086+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
