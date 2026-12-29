@@ -1,0 +1,27 @@
+{
+  "instanceId": "fab9711d-4b8f-4f3b-b1cf-6bcb4cbadba4",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How does a record keep its meaning when it leaves the person, the tool and the moment that made it?",
+    "thinking_reached": "The driving question of the domain Semantic records. The working answer so far: the meaning is in the record and its definitions, never in the tool that shows it. The specification says what is meant, one core implementation carries it out, and every tool reads the same thing.",
+    "tensions": "- Identity and Assertion: the specification is free to change until the first full public release, and after that it stays continuous for the records already written.\n- Strict and repairable: a tool that refuses bad data can also refuse the repair.",
+    "unresolved_questions": "- What must travel with a record for a stranger to read it, and what can be looked up?\n- How does a tool refuse what is wrong and still let it be repaired?",
+    "next_action": "Give the level to a fresh agent with one task from this domain, and record where its answer still lost meaning."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "driving-question"
+  ],
+  "createdAt": "2026-12-29T17:03:52.028713549+00:00",
+  "updatedAt": "2026-12-29T17:03:52.028715371+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
