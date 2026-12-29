@@ -1,0 +1,22 @@
+{
+  "instanceId": "1b4b1151-1d4d-4f3a-9d51-e7c392efb830",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "What must we own to keep cyclical work moving, and what can we rent?",
+    "thinking_reached": "From the owner, 2026-12-29: do we need to take over the orchestration of agentic working? How do we manage the ongoing, cyclical workings? Cloud routines do not give us a flow, and we may need our own platform work.\n\nThree things are held together in the word orchestration:\n- The state of a cycle: which step it is at, what came back, what is due, who holds it.\n- The wake-up: what starts the next step.\n- The run: a model, a sandbox, a sign-in.\n\nWhat we have seen. A cloud routine gives a clock and a run, and each run starts cold. On 2026-12-29 nineteen schedules made about 37 runs a day, and 17 of those served two working groups. Between 12 and 29 December those groups wrote 34 reports; 25 say the group is paused, waiting for the owner to acknowledge earlier reports. The clock went on turning and one delegated change was merged. (Part of the period was also deliberately slow.)\n\nWhat the platform offers, from its documentation on 2026-12-29. A program can start a routine at once and pass it text, and pull request events can start one. No feature was found that keeps the state of a process of several steps and moves it from run to run.\n\nWhat we already have. SRS has Protocols with runs that hold a current stage. The minutes runner in srs-lab drives any Protocol: it writes a brief for the stage, calls an agent, checks what comes back, refuses with reasons, and moves on. The clerk's service already runs timed jobs on the owner's machine.\n\nThe hypothesis: we own the state of the cycle and the rule for what comes next, and rent the wake-up and the run. That is a small loop over parts we have, and not a platform.",
+    "tensions": "- Own and rent: what we own we must keep alive; what we rent can change under us or be lost without notice.\n- Clock and event: a clock never misses and mostly finds nothing; an event is timely and can be missed.",
+    "unresolved_questions": "- Where does the loop live (see exercise 4926701b, where does the protocol runner live)? On the owner's machine it stops when the machine does.\n- Which sign-in may many scheduled runs use? The documentation allows scripts under a subscription and says its limits assume ordinary individual use.\n- What would show this wrong: a cycle whose state is kept still stalls, because the wait is for a person and no tool was the cause.",
+    "next_action": "Take one cycle round by hand as a Protocol run, with no scheduler: a due decision, from finding it to its smallest adjustment and its next return. Note at each step what was needed to start the next. Build only what was missing twice."
+  },
+  "lifecycleState": "open",
+  "createdAt": "2026-12-29T18:57:01.657089725+00:00",
+  "updatedAt": "2026-12-29T18:57:01.657092623+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
