@@ -1,0 +1,27 @@
+{
+  "instanceId": "3250f6d9-50fb-4475-b99b-571d85c1d18a",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How do we build a good long-term memory?",
+    "thinking_reached": "A question of the domain Agent memory, from the owner. The working answer so far: the project memory (srs-context) and the tree of context, kept current by a dream that turns moments into a model. Its job is to hold the answers and principles found along the way, where the next person with the question will meet them.\n\nWhat we see: the dream runs, but in December most runs could only measure, because the place they run in stops them reading the other repositories. The brief has held the same 14 entries through its last eight runs, and 279 of 338 records have no recorded reading.",
+    "tensions": "- Keeping the store tidy and keeping its meaning alive: a memory can be valid, checked and current and still not hold what was learned.",
+    "unresolved_questions": "- How does an answer found in a conversation reach the question it belongs to?\n- What would show that the memory is good: that it is read, or that nobody has to ask again?",
+    "next_action": "Let one dream do its whole work, starting from the answers and principles of a single day's conversation, and see what a new session then knows."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "driving-question"
+  ],
+  "createdAt": "2026-12-29T17:34:51.644941900+00:00",
+  "updatedAt": "2026-12-29T17:34:51.644943524+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

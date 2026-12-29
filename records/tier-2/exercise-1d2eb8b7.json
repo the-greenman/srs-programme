@@ -1,0 +1,27 @@
+{
+  "instanceId": "1d2eb8b7-695f-4505-8698-f9bedc2eb299",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How do we keep a short-term memory for the active conversation?",
+    "thinking_reached": "A question of the domain Agent memory, from the owner. The working answer so far: one note for each piece of work, saying where we are: the question, the process, one next step and what waits for a person. It is replaced each time and never added to. On 2026-12-29 two new sessions without it named two different next steps; three with it named the same one.",
+    "tensions": "- Everything kept and one thing live: the more that is recorded, the harder it is to see what is being worked on.",
+    "unresolved_questions": "- What makes sure the note is rewritten before a conversation ends?\n- What happens when two conversations work on the same thing at once?",
+    "next_action": "Use the note across several changes of conversation, and count the times it was out of date."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "driving-question"
+  ],
+  "createdAt": "2026-12-29T17:34:51.447243940+00:00",
+  "updatedAt": "2026-12-29T17:34:51.447245622+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
