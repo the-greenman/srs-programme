@@ -6,10 +6,10 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "How do people and agents decide well together, when no one of them can hold the whole?",
-    "thinking_reached": "The driving question of the domain Semantic engineering in practice. The working answer so far: meaning is held in layers. A person agrees the layer that sets the direction, agents work below it by mandate, and each keeps a record the other can read.",
+    "thinking_reached": "The driving question of the domain Semantic engineering in practice. The working answer so far: meaning is held in layers. A person agrees the layer that sets the direction: what a level is for and which way it leans. Agents work below it by mandate and keep the questions and answers there themselves. Each keeps a record the other can read.\n\nChanged 2026-12-29: the line between the two is now stated. In a small trial, agents told only to maintain their questions still asked the owner. Told which part was agreed and which was theirs, three out of three updated the question themselves.",
     "tensions": "- Human judgement and agent throughput: if a person decides each item, the queue is one only they can drain. If agents act alone, change arrives that nobody can test or understand.\n- Depth and overload: too thin a top layer hides what is below it, and too much of it is not read.",
-    "unresolved_questions": "- Which layer has to be agreed by a person, and which can agents keep by themselves?\n- How does an agent notice that the layer it was handed no longer fits?",
-    "next_action": "Hand this level to fresh agents with the levels below it, and record what they still had to be told."
+    "unresolved_questions": "- Does the line between what is agreed and what agents keep hold up in real work?\n- How does an agent notice that the layer it was handed no longer fits?\n- How is a leaning's exception worded so that it is not taken as permission?",
+    "next_action": "Give one real task to an agent that carries this level and the one below it, and record what it still had to be told."
   },
   "lifecycleState": "open",
   "tags": [
@@ -18,7 +18,7 @@
     "driving-question"
   ],
   "createdAt": "2026-12-29T17:03:51.833600398+00:00",
-  "updatedAt": "2026-12-29T17:03:51.833601943+00:00",
+  "updatedAt": "2026-12-29T17:08:59.796841697+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"
