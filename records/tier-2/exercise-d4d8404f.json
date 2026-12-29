@@ -6,10 +6,10 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "Where should the record of a protocol run live?",
-    "thinking_reached": "Raised by srs-rust#1711 (Research: Minutes with provenance, part 4). No option chosen.",
+    "thinking_reached": "Raised by srs-rust#1711 (Research: Minutes with provenance, part 4). No option chosen.\n\nChanged 2026-12-29: archives and slices now carry protocol runs (srs-rust#1711). The specification still gives a run no shape and no place, so the question stays open.",
     "tensions": "Options, none chosen:\n- A. ProtocolRun becomes a spec entity with a place in the repository layout, carried in archives and slices.\n- B. Process-step records in the document, as the prototype does: ordinary records, already portable.\n- C. Both: the run for live state, records for history.",
     "unresolved_questions": "Whether anyone needs to continue a half-finished run after a hand-over; whether process steps as records clutter the document.",
-    "next_action": "Decide with the fix for srs-rust#1711."
+    "next_action": "Decide whether a run is an entity in the specification."
   },
   "lifecycleState": "open",
   "tags": [
@@ -18,7 +18,7 @@
     "topic:minutes"
   ],
   "createdAt": "2026-11-27T09:47:56.609549612+00:00",
-  "updatedAt": "2026-11-27T09:47:56.609553718+00:00",
+  "updatedAt": "2026-12-29T17:17:36.532417340+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:claude-code",

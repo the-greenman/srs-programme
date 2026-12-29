@@ -1,0 +1,26 @@
+{
+  "instanceId": "7c70c502-441a-4e7b-93fe-00c072729c57",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How does the model change without leaving anyone behind?",
+    "thinking_reached": "The working answer so far: the model is free to change until the first full public release. Each change lands together with the step that brings older repositories forward, so every release opens every repository that exists.",
+    "tensions": "- Identity and Assertion: changing freely now makes the model better, and every change is paid for by the records already written.",
+    "unresolved_questions": "- What tells us the time has come to hold still: a date, or someone outside relying on it?\n- What do we owe a repository we do not know exists?",
+    "next_action": "Say what would count as the first person outside who relies on the model."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research"
+  ],
+  "createdAt": "2026-12-29T17:18:32.520935248+00:00",
+  "updatedAt": "2026-12-29T17:18:32.520936697+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

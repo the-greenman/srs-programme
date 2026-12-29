@@ -1,0 +1,26 @@
+{
+  "instanceId": "f2754502-236a-48aa-8eb3-5a93510a32ab",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "What belongs in the specification, and what stays outside it?",
+    "thinking_reached": "The working answer so far: the specification holds the foundation, and only what is needed to use it. The reasons sit beside it. Particular renderings and tools stay outside.",
+    "tensions": "- Mechanism and policy: a rule every implementation can declare and check belongs in the specification. Other rules belong to those who use it.",
+    "unresolved_questions": "- When does something every tool needs become part of the foundation?\n- What does a growing specification cost the people who have to hold it (SP-04)?",
+    "next_action": "Take the draft RFCs one by one and say what would be lost if each stayed outside."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research"
+  ],
+  "createdAt": "2026-12-29T17:17:08.114328379+00:00",
+  "updatedAt": "2026-12-29T17:17:08.114330417+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

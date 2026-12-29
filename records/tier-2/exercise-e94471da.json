@@ -1,0 +1,26 @@
+{
+  "instanceId": "e94471da-8411-415a-90f6-84cca6871153",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How do we know that a write lost nothing?",
+    "thinking_reached": "The working answer so far: a tool refuses what it cannot do whole, carries what it does not understand, and says what it left out. Several decisions already say parts of this. Nobody had asked the question they answer.",
+    "tensions": "- Strict and repairable: a refused write protects the meaning, and can also block the repair.",
+    "unresolved_questions": "- Which writes can still succeed while dropping something?\n- How does an agent see the difference between performing an act and imitating its shape?",
+    "next_action": "List the ways a write has lost meaning (SP-06, SP-07, SP-08) and mark which of them a tool now refuses."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research"
+  ],
+  "createdAt": "2026-12-29T17:17:07.564591444+00:00",
+  "updatedAt": "2026-12-29T17:17:07.564594681+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
