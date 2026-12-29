@@ -1,0 +1,26 @@
+{
+  "instanceId": "63899bc7-dbb4-4414-860f-61d60db3c2cd",
+  "title": "Vignette 2026-12-29: detail is held at the leaves and only appears as you approach; a question goes down the branch and the answer is checked on the way back up",
+  "tags": [
+    "vignette",
+    "topic:semantic-theory",
+    "topic:memory"
+  ],
+  "sections": [
+    {
+      "name": "narrative",
+      "content": "thinking this site was by having a kind of root sort of scene, and then every bit of detail branched off and went off into kind of branches, twigs and leaves, and things only became, that was a way of holding the detail somewhere far away that only comes into appearance in the moment that you really go towards it. So as you move towards an object over there, like if I talk about the building across the road here that I can see through the window, I only get, like in the VR system that we were working on, from this distance I get a very low level of detail that's enough to see all of the shapes. So I can see the shapes of the windows, I can see the shapes of the balconies, but I don't need to know at a centimetre level of detail, how those window frames look from this distance. Only when I'm standing within 2 feet of that window do I need to know at a centimetre level, what colour is it, or whatever. So all of that detail remains actually completely out of memory and unloaded, and that's how on a very lightweight device like a Quest you can represent extremely detailed things by this kind of branch and leaf system. It's different, but it reminds me of something similar where you basically offload the detail to branching agents in such a way that you're also basically dealing with a memory limitation problem. It is. So you only need to have that detail. By having a branching system, you can traverse the branch in the moment that you need an answer, and you can also send things back up the branch. Things you can go move down the branch to the kind of the leaf node right at the end that holds like a yes or a no to a very complex question that started up when you need to, but only when you need to. And then it can also send information back up, and like when you need that answer, it can be pulled up the branch, and it can be at each level verified through a filter of a set of contexts that belong at that different domain level. But the whole branch doesn't need to have all that information. It's like all of the information is held in different stages that come down to the beginning, so down to the leaf. So I mean, it's a theory, but I mean it might be a way in which you could not only deal with the memory problem, but it'd be interesting because then you'd essentially you'd have to break down your context information into something that's relevant for each level and go like, right, okay, I'm going to start with a very complex question up here, and then we're going to break down the domain knowledge into these different parts, so that in the end, the leaf at the end is literally going to say yes or no, and that's the level of complexity it's going to be dealing with. It's not like the big question, but actually something that can really provide a very simple answer to, and then the next level will check, does that seem relevant, and then the next level will check, did what they do, was that also relevant? That's one thing."
+    },
+    {
+      "name": "source",
+      "content": "A spoken conversation, shared by the owner with Claude Code (cloud session), 2026-12-29, as 'Some fragments of conversation on semantic theory'; transcript recorded verbatim, first of three parts. Speakers are not marked; most of the words appear to be another person's, speaking to the owner. The transcript starts mid-sentence."
+    }
+  ],
+  "createdAt": "2026-12-29T13:12:34.007552467+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
