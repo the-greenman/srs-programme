@@ -18,6 +18,6 @@ env:
 
 jobs:
   validate:
-    uses: the-greenman/clerk/.github/workflows/programme-validate.yml@06c391e2f6043ef0980046bde368c8198961fa90
+    uses: the-greenman/clerk/.github/workflows/programme-validate.yml@16aac00115ea5ac56f00e8065de65b1f73ebb299
     with:
-      clerk-ref: 06c391e2f6043ef0980046bde368c8198961fa90
+      clerk-ref: 16aac00115ea5ac56f00e8065de65b1f73ebb299

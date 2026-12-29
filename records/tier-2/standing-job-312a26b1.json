@@ -7,7 +7,7 @@
   "fieldValues": {
     "title": "Close the editor cycle and report",
     "description": "Gather the WG Agent-supported editor cycle (previous close to this close, daily at 11:30 UTC at the current rhythm), ratify the group's ready decisions in one group session, escalate stops and over-budget items as proposed decisions, write the run-report and post it on semanticops.com#31 with the group-tagged wg-report marker line.",
-    "done_when": "A run-report record exists for the cycle and the same report is a comment on semanticops.com#31 whose first line is <!-- wg-report cycle=<date> group=wg:agent-editor -->.",
+    "done_when": "A run-report record exists for the cycle and the same report is a comment on semanticops.com#31 whose first line is <!-- wg-report cycle=<date> group=wg:agent-editor for-owner=<n> -->, n counting the items the report is the first to bring to the owner (clerk routines/wg-steward.md, step 6).",
     "trigger": "Daily 11:30 UTC (the cycle close; the owner can amend the rhythm)",
     "size": "1 run-report plus escalations",
     "routine_id": "trig_015Yt9omLyQ4nXXxCRD1pPxe",
@@ -15,7 +15,7 @@
   },
   "lifecycleState": "draft",
   "createdAt": "2026-10-19T17:14:50.903757629+00:00",
-  "updatedAt": "2026-10-19T17:14:50.903763308+00:00",
+  "updatedAt": "2026-12-29T19:28:56.774214873+00:00",
   "createdBy": {
     "kind": "human",
     "id": "human:the-greenman"
