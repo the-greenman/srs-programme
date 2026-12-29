@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   apply:
-    uses: the-greenman/clerk/.github/workflows/programme-derive-priority.yml@16aac00115ea5ac56f00e8065de65b1f73ebb299
+    uses: the-greenman/clerk/.github/workflows/programme-derive-priority.yml@6e8a8fba133d8645fd34b6f6aa3bfd1c51e22ca3
     with:
-      clerk-ref: 16aac00115ea5ac56f00e8065de65b1f73ebb299
+      clerk-ref: 6e8a8fba133d8645fd34b6f6aa3bfd1c51e22ca3
     secrets: inherit
