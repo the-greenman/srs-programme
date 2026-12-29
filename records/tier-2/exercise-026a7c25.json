@@ -1,0 +1,31 @@
+{
+  "instanceId": "026a7c25-0c81-4bb2-a97a-944da74a655b",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "Enough? How does a group, of people or of agents, know it has enough to act, and when to turn?",
+    "thinking_reached": "An agent's draft from the conversation of 2026-12-29 (container 6e24882c). The vignettes hold the words; this is a reading of them.\n\n**The question.** Deciding is not having the answer. It is judging that we know enough to act now, and saying beforehand what would tell us to change direction. It is navigation: steering between two sides that are both true.\n\n**The map.** Two sides (as one, together) across three levels give six things a group needs to be able to see:\n- The whole: its purpose and boundary; what members promise each other.\n- The relations: the roles and groups that act; the rules they are judged by.\n- The parts: the decision; how it was reached.\n\nWhere one is undefined, somebody fills the gap without being named. The missing piece defines the system.\n\n**The path of one matter through the map.**\n1. Boundary: what are we for, what is out of scope, who is a member?\n2. Way in: how does anyone raise something, and what must it meet?\n3. Decision: what did we decide, in agreed words, and why was that enough?\n4. Mandate: who may now act, within what bounds, ignoring what, until when, and how do they report back?\n5. Check against the whole: does this break the promise that holds us together, and who does it land on hardest?\n6. Way back: what would show we were wrong or have done enough, who may say so, and must the group then listen? This includes a fair way to change, leave or close the group.\n\n**Enough, for each part.** Do not count people or gather everything. Ask which part of the map we know least about, look there next, and ask someone who lives there. Archetypes can show which question is missing; they cannot answer for the people concerned.\n\n**Why people and agents are one case.** Both can hold only so much at once. A mandate says what to hold and what to ignore. Autonomy is safe when decisions are visible and can be stopped, not when permission is asked for each one.\n\n**Already held in muSrs.** Claim C-134 (f4461e03) reads the whole corpus as being about thresholds under the parent enquiry Enough?, with experimental support for setting a threshold in advance. Remedy R-2b (4c199252) is the written mandate. Claim C-203 (d96aede3) holds the six capacities.",
+    "tensions": "Options, none chosen:\n- (a) One brief for both: the six steps become a single short form that a working group and an agent both use. Leads to one practice to teach and test. Risks a form that is too heavy for ten people.\n- (b) Two forms, one theory: a one-page version for groups, and a mandate brief for agents that can be checked by machine. Leads to a better fit. Risks the two drifting apart.\n- (c) Theory only: keep this as an explanation of what muDemocracy and the clerk already do, and add no form. Leads to no new process. Risks staying untested.\n\nTensions underneath:\n- Act as one, or together: never settled, only chosen for now and said openly.\n- Hold together, or leave room to differ.\n- Know more, or move.",
+    "unresolved_questions": "- Does an undefined part really get filled by hidden power? That every group has six parts is true by how the map is drawn; this is the claim that can fail. For real groups, predict who rules from the missing piece, then look.\n- Does answering the six questions help a group of 10 to 20, compared with only writing decisions down?\n- When have we done enough? C-134 says muSrs is strong on reopening a decision and nearly silent on stopping.\n- Who may say 'we were wrong', and when must the group listen? This may be the democratic part, since a laboratory or an army can also define what would prove it wrong.\n- Do the I Ching, agent and group versions share one structure, or does the comparison create the likeness? A comparison needs to say in what respect two things are alike, and where they are not.",
+    "next_action": "The owner reads it against the vignettes and says what is wrong. Then try it once on a real group: each member answers the six questions alone, and the group compares. Where the answers differ, that part is not yet shared."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "suggestion",
+    "exercise",
+    "research",
+    "topic:enough",
+    "topic:small-democracy",
+    "topic:decisions"
+  ],
+  "createdAt": "2026-12-29T14:12:48.754042043+00:00",
+  "updatedAt": "2026-12-29T14:12:48.754043468+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
