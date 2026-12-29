@@ -1,0 +1,22 @@
+{
+  "instanceId": "a77b9ec1-2a0e-4a56-b084-f8230b1c85f9",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How does an essay's pool of references stay readable when agents keep adding to it?",
+    "thinking_reached": "From srs-web#626, question 2. The owner, 2026-12-29: nothing is flat; in practice we need groups of things (boundary, cluster, domain) and we drill down; we can only answer by forming a hypothesis and trying it.\n\nWhat is there today: the references tray is one flat list, with quotations nested under their source. Real essays hold 145, 73, 28, 5 and 3 references, mostly added by agents.\n\nFirst hypothesis: group by the paragraph each reference is linked to. The data said no. 78 of 145 references in one essay and 69 of 73 in another are linked to no paragraph. Grouping the rest by the claim they support gives almost one group per reference.\n\nFirst trial, 2026-12-29. An agent read the 124 unplaced references of those two essays (quotations left with their sources) and placed each one: 50 under a paragraph, 60 under a point that no paragraph makes yet, 4 under the essay as a whole, 10 as not belonging. The 60 fell into 20 named points. It was one agent reading shortened text, and nobody has checked its choices.\n\nThe hypothesis now: a pool reads well as groups that open, in three parts. The essay's paragraphs, in their order; points not made yet, which show the writer what is missing; and the few that belong to the whole or to nothing. The agent that finds a reference places it as it adds it, and says why.",
+    "tensions": "- Placing at once and placing later: the finder knows why it chose a reference, but in an early draft the paragraph it belongs to does not exist yet.\n- The agent's groups and the writer's: a named point not made yet is a suggestion about the essay, and the text is the writer's.",
+    "unresolved_questions": "- Does the writer find what they need for a paragraph faster than in the flat list, and are the named points ones they recognise?\n- Where is a point not made yet kept? An empty paragraph in the outline may already be enough, with no new kind of record.\n- When does a group need groups inside it? The largest in the trial had 17.\n\nWhat would show this wrong: the writer still searches or scrolls the whole list, or moves more than a quarter of what the agent placed.",
+    "next_action": "The writer opens the trial view of the two essays and says whether the groups help and whether the named points are recognisable. Only then change the references tray and the enrichment agent's brief."
+  },
+  "lifecycleState": "open",
+  "createdAt": "2026-12-29T20:22:37.440813628+00:00",
+  "updatedAt": "2026-12-29T20:23:58.379102194+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
