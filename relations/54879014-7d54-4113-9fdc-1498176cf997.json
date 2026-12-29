@@ -1,0 +1,13 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "54879014-7d54-4113-9fdc-1498176cf997",
+  "relationType": "derived-from",
+  "sourceInstanceId": "026a7c25-0c81-4bb2-a97a-944da74a655b",
+  "targetInstanceId": "639af7cd-38d2-46a6-9a9a-337da6fcb4d7",
+  "createdAt": "2026-12-29T14:13:02.860806950+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:musrs-relay",
+    "name": "MuSRS relay"
+  }
+}
