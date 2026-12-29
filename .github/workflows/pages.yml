@@ -17,6 +17,6 @@ concurrency:
 
 jobs:
   deploy:
-    uses: the-greenman/clerk/.github/workflows/programme-pages.yml@06c391e2f6043ef0980046bde368c8198961fa90
+    uses: the-greenman/clerk/.github/workflows/programme-pages.yml@6e8a8fba133d8645fd34b6f6aa3bfd1c51e22ca3
     with:
-      clerk-ref: 06c391e2f6043ef0980046bde368c8198961fa90
+      clerk-ref: 6e8a8fba133d8645fd34b6f6aa3bfd1c51e22ca3
