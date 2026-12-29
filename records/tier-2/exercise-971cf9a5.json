@@ -6,10 +6,10 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "How does a person or an agent know what work was done?",
-    "thinking_reached": "From the owner, 2026-12-29.\n\nWhat we tried: a description on every pull request with fixed lines (problem number, care mode, builder, mandate) and a decisions block; run reports; the desk.\n\nWhy it does not answer the question: the lines say how the work was classed and who did it. They do not set the result beside what was asked.\n\nWhat we learned: the owner asked for four things instead (2026-12-26): what was the problem, how does it show up, how is it solved here, and what does this change about the future. Decision c728157c, still proposed, says work is accepted by comparing it with the request. In twelve delivered pieces, two showed any sign of being used afterwards.\n\nThe better way to try: the four answers, and who will use this.\n\nWhat we would let go of: the lines that only class the work, once we know that no check or person needs them.",
+    "thinking_reached": "From the owner, 2026-12-29.\n\nWhat we tried: a description on every pull request with fixed lines (problem number, care mode, builder, mandate) and a decisions block; run reports; the desk.\n\nWhy it does not answer the question: the lines say how the work was classed and who did it. They do not set the result beside what was asked.\n\nWhat we learned: the owner asked for four things instead (2026-12-26): what was the problem, how does it show up, how is it solved here, and what does this change about the future. Decision c728157c, still proposed, says work is accepted by comparing it with the request. In twelve delivered pieces, two showed any sign of being used afterwards.\n\nThe better way to try: the four answers, and who will use this.\n\nWhat we would let go of: the lines that only class the work, once we know that no check or person needs them.\n\nTried 2026-12-29 on ten merged pull requests. One reader saw only the descriptions; a second compared the answers with the request and the change.\n- Eight of ten descriptions were enough to know what was done.\n- The other two (srs#1109, clerk#322) described an early version. Later commits changed the work and part of the description stayed as it was.\n- The first reader would have accepted five without looking further. Four were safe. The fifth, clerk#322, refused every session copy and was fixed five days later (clerk#324, clerk#325).\n- What helped was plain prose: what was wrong, what changed, what follows. Cell, mode, builder, mandate and placement basis helped with none of the ten.\n- Most often missing: how the result stands against the request, and what was left undone.\n\nThis is ten cases, and the first reader had seen our working instructions, so was not a true outsider.",
     "tensions": "- Said for the reader and said for the tool: a page a person can judge from, and lines a check can count.",
-    "unresolved_questions": "- Can someone who did not see the work say from the description alone what changed and whether it is what was asked?",
-    "next_action": "Take ten merged pull requests. Give the description alone to a reader who has not seen the work, ask what was done and whether it meets the request, and compare with the change itself."
+    "unresolved_questions": "- Would a short list of what was asked, done and not done, checked against the final change just before merging, have caught srs#1109 and clerk#322?\n- Who reads the lines that only class the work? A check or the desk may still need them.",
+    "next_action": "On the next five pull requests, set the request's acceptance lines beside what was done and not done, and reread the description against the final change before merging. Count how often that rereading changes something. If it never does in five, drop it."
   },
   "lifecycleState": "open",
   "tags": [
@@ -17,7 +17,7 @@
     "research"
   ],
   "createdAt": "2026-12-29T18:29:46.539059610+00:00",
-  "updatedAt": "2026-12-29T18:29:46.539061095+00:00",
+  "updatedAt": "2026-12-29T18:42:11.450909461+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"
