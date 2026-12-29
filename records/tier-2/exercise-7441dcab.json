@@ -6,17 +6,17 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "How does the owner review so that review is judgement, not clicking?",
-    "thinking_reached": "No option chosen. Raised as an open question in Research (6. Sovereignty: doing what the human is good at), 2026-10-30, and turned into an exercise so options are explored before any decision.",
-    "tensions": "Options, none chosen:\n- A. Review the story: a vignette and everything derived from it, side by side.\n- B. Review what changed since the last look.\n- C. Review only the low-confidence items.\n- D. Review a sample, as an audit.",
+    "thinking_reached": "No option chosen. Raised as an open question in Research (6. Sovereignty: doing what the human is good at), 2026-10-30, and turned into an exercise so options are explored before any decision.\n\nChanged 2026-12-29: the owner asks it more widely, 'How do we actually judge what is in a pr?', for a person or an agent. What we have seen since: a second reader changed the result in 7 of 12 pieces traced, and the compass questions stopped or turned proposals. In both, the reviewer had something to compare the work with: what was asked, or what was already decided. That suggests an option E: compare the work with the request and with what is already held, and show the reviewer only where they differ (decision c728157c, proposed).",
+    "tensions": "Options, none chosen:\n- A. Review the story: a vignette and everything derived from it, side by side.\n- B. Review what changed since the last look.\n- C. Review only the low-confidence items.\n- D. Review a sample, as an audit.\n- E. Review the comparison: what was asked beside what was done, with the differences named.",
     "unresolved_questions": "How long each takes, and how often it changes a record. Session logs show seven ratifications in 47 seconds.",
-    "next_action": "Try each form in one session and record the time and the changes made."
+    "next_action": "Try each form in one session and record the time and the changes made. Begin with E on the next piece of work that reaches the owner."
   },
   "tags": [
     "exercise",
     "research"
   ],
   "createdAt": "2026-10-30T10:07:41.355016063+00:00",
-  "updatedAt": "2026-10-30T10:07:41.355019518+00:00",
+  "updatedAt": "2026-12-29T18:30:01.373545250+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"
