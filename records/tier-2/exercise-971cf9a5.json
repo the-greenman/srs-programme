@@ -1,0 +1,26 @@
+{
+  "instanceId": "971cf9a5-e885-4068-9e89-433813c5eedd",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How does a person or an agent know what work was done?",
+    "thinking_reached": "From the owner, 2026-12-29.\n\nWhat we tried: a description on every pull request with fixed lines (problem number, care mode, builder, mandate) and a decisions block; run reports; the desk.\n\nWhy it does not answer the question: the lines say how the work was classed and who did it. They do not set the result beside what was asked.\n\nWhat we learned: the owner asked for four things instead (2026-12-26): what was the problem, how does it show up, how is it solved here, and what does this change about the future. Decision c728157c, still proposed, says work is accepted by comparing it with the request. In twelve delivered pieces, two showed any sign of being used afterwards.\n\nThe better way to try: the four answers, and who will use this.\n\nWhat we would let go of: the lines that only class the work, once we know that no check or person needs them.",
+    "tensions": "- Said for the reader and said for the tool: a page a person can judge from, and lines a check can count.",
+    "unresolved_questions": "- Can someone who did not see the work say from the description alone what changed and whether it is what was asked?",
+    "next_action": "Take ten merged pull requests. Give the description alone to a reader who has not seen the work, ask what was done and whether it meets the request, and compare with the change itself."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research"
+  ],
+  "createdAt": "2026-12-29T18:29:46.539059610+00:00",
+  "updatedAt": "2026-12-29T18:29:46.539061095+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
