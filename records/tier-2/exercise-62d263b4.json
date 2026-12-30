@@ -1,0 +1,27 @@
+{
+  "instanceId": "62d263b4-bcf4-4c65-8a8a-a2f36d58ad0f",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How do people, and the agents who work with them, decide well, let others decide, and come back to what they decided?",
+    "thinking_reached": "The driving question of the domain Decide. The working answer so far: the middle is strong and both ends are weak. Options, reasons and earlier decisions are now written down before a choice. But an answer given in conversation is not yet a decision, and nothing brings an old decision back to be looked at.",
+    "tensions": "- Judging and agreeing: a form can make sure that alternatives are shown, and cannot make anybody weigh them.\n- Settled and open: a decision has to hold so that others can rely on it, and has to come back so that it can be wrong.",
+    "unresolved_questions": "- Is a person's own answer, read back to them once with its reason, next step and return, enough to be the decision?\n- When an old decision is brought back with what became of it, does anything change?\n- What does a person need to be asked, and what is only asked out of habit?",
+    "next_action": "Two tests until 13 January 2027. First: an answer read back once is the decision. Wrong if the wording is corrected more than once in ten, or if a decision turns up that nobody made. Second: three old decisions are brought back on one page, to keep, change or end. Wrong if the return changes nothing. What is seen is written here."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "driving-question"
+  ],
+  "createdAt": "2026-12-30T14:57:02.983581218+00:00",
+  "updatedAt": "2026-12-30T14:57:02.983582712+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}

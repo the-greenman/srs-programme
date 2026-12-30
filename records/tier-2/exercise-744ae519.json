@@ -6,10 +6,10 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "How do people and agents decide well together, when no one of them can hold the whole?",
-    "thinking_reached": "The driving question of the domain Semantic engineering in practice. The working answer so far: meaning is held in layers. A person agrees the layer that sets the direction: what a level is for and which way it leans. Agents work below it by mandate and keep the questions and answers there themselves. Each keeps a record the other can read.\n\nChanged 2026-12-29: the line between the two is now stated. In a small trial, agents told only to maintain their questions still asked the owner. Told which part was agreed and which was theirs, three out of three updated the question themselves.",
+    "thinking_reached": "The driving question of the domain Semantic engineering in practice. The working answer so far: meaning is held in layers. A person agrees the layer that sets the direction: what a level is for and which way it leans. Agents work below it by mandate and keep the questions and answers there themselves. Each keeps a record the other can read.\n\nEvery level carries its active question, how it could be answered, and what has been found so far. Most of these never need a person to validate them. An answer is written at the level where it is of use, so that it is not forgotten.\n\nChanged 2026-12-29: the line between the two is now stated. In a small trial, agents told only to maintain their questions still asked the owner. Told which part was agreed and which was theirs, three out of three updated the question themselves.\n\nChanged 2026-12-30: the owner confirmed that line, and made the active question a standard part of every level.",
     "tensions": "- Human judgement and agent throughput: if a person decides each item, the queue is one only they can drain. If agents act alone, change arrives that nobody can test or understand.\n- Depth and overload: too thin a top layer hides what is below it, and too much of it is not read.",
     "unresolved_questions": "- Does the line between what is agreed and what agents keep hold up in real work?\n- How does an agent notice that the layer it was handed no longer fits?\n- How is a leaning's exception worded so that it is not taken as permission?",
-    "next_action": "Give one real task to an agent that carries this level and the one below it, and record what it still had to be told."
+    "next_action": "Being tested by the work on RFC-062 (srs-rust#1782), the first real task whose builder and reviewer carry this level and the one below it. We expect agents to update these questions themselves, without asking. Wrong if an answer is changed and the owner would have stopped it, or if nobody updates one without being told. Record here what the agents still had to be told."
   },
   "lifecycleState": "open",
   "tags": [
@@ -18,7 +18,7 @@
     "driving-question"
   ],
   "createdAt": "2026-12-29T17:03:51.833600398+00:00",
-  "updatedAt": "2026-12-29T17:08:59.796841697+00:00",
+  "updatedAt": "2026-12-30T14:58:57.322233315+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"
