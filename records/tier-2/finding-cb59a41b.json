@@ -9,7 +9,8 @@
     "summary": "The reviewer rejects correctly, but no seat goes back to a rejected PR: the builder brief builds one NEW issue per run. On 2026-11-02 three of the four open third-party-ready PRs sat rejected on fixable gates: srs-rust#1540 (a cargo fmt diff, rejected 10-30 20:42), srs-rust#1541 (the site CLI reference not regenerated for the new --fields flag, rejected 10-30 22:42) and srs-rust#1487 (red Test and merge conflicts since 10-28). Open group PRs count against the budget, so the three also held 3 of the group's 10 slots.",
     "evidence": [
       "wg-quorum comments on srs-rust#1540, #1541, #1487",
-      "clerk group-state wg:third-party-ready, 2026-11-02: 1 merged + 4 open of 10"
+      "clerk group-state wg:third-party-ready, 2026-11-02: 1 merged + 4 open of 10",
+      "rfc-drafter run session_01LP2XeJ5AkP33wcVUpSNRxb (2026-12-30 06:25 UTC): wg:third-party-ready pause cleared ('ok', cycle 2026-12-29T11:30Z) but room 0, 0 merged + 10 open of a budget of 10; all ten open group PRs carry a wg-quorum verdict=reject with red gates and no commit since: srs#1079 (12-04), srs-vscode#174 (12-01), srs#1096 (12-08, conflicting), srs-rust#1770 and #1771 (12-08), srs#1102 and #1103 (12-10), srs-rust#1776 and #1777 (12-17), srs-web#874 (12-18); so the only queued RFC request, srs#1012, could not be taken and no RFC was drafted"
     ],
     "body": "Rework is the cheapest work in the system (the change is written and reviewed; only a gate is red) and it has no owner. A remedy: the builder's first step each run is its own group's rejected PRs, oldest first, before it picks a new issue."
   },
@@ -17,7 +18,7 @@
     "flow-stop"
   ],
   "createdAt": "2026-11-02T11:55:30.634814472+00:00",
-  "updatedAt": "2026-11-02T11:55:30.634817668+00:00",
+  "updatedAt": "2026-12-30T06:28:11.764040842+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:claude-code",
