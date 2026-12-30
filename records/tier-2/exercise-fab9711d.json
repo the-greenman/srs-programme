@@ -6,10 +6,10 @@
   "typeName": "exercise",
   "fieldValues": {
     "title": "How does a record keep its meaning when it leaves the person, the tool and the moment that made it?",
-    "thinking_reached": "The driving question of the domain Semantic records. The working answer so far: the meaning is in the record and its definitions, never in the tool that shows it. The specification says what is meant, one core implementation carries it out, and every tool reads the same thing.\n\nLearned 2026-12-30, about changing the model: a revision number reserved in advance held finished work behind unfinished work. A change now takes its number when it is ready to land (rfc-decision-0b1a9660).",
+    "thinking_reached": "The driving question of the domain Semantic records. The working answer so far: the meaning is in the record and its definitions, never in the tool that shows it. The specification says what is meant, one core implementation carries it out, and every tool reads the same thing.\n\nLearned 2026-12-30, about changing the model: a revision number reserved in advance held finished work behind unfinished work. A change now takes its number when it is ready to land (rfc-decision-0b1a9660).\n\nLearned 2026-12-30, about the specification and the tools, from building RFC-062 (srs-rust#1791): one test beside each rule shows that the rule was read, and not that it holds everywhere. With every rule tested and passing, 19 protected places in the engine were broken on purpose, one at a time; ten breaks went unnoticed, and nine of those were real. So a rule that says 'every' needs a list of its places and one deliberate break for each. Where a rule can honestly be read in two ways, no test helps: the question goes back to the specification.\n\nLearned 2026-12-30, about writes, from the same work: one shared comparison is needed and is not enough, because nothing makes a place use it. Each write needs its own check that nothing was lost, and a check that a refused write changed nothing.",
     "tensions": "- Identity and Assertion: the specification is free to change until the first full public release, and after that it stays continuous for the records already written.\n- Strict and repairable: a tool that refuses bad data can also refuse the repair.",
     "unresolved_questions": "Each of these is a question of its own beneath this one:\n\n- How do we know that a write lost nothing?\n- How do we know that the specification and the tools still say the same thing?\n- What belongs in the specification, and what stays outside it?\n- How does the model change without leaving anyone behind?",
-    "next_action": "Three of these are being tested by the work on RFC-062 (srs-rust#1782). What is seen is written here.\n\n- The specification and the tools: we expect one named test beside each rule to be enough. Wrong if a rule's test passes while the engine does something else.\n- A write lost nothing: we expect a reader who did not build it to find no write that can lose a relation. Wrong if they find one that every test missed.\n- Leaving nobody behind: we expect a rehearsal on copies to find every place that names an engine build. Wrong if the day of the switch finds one more."
+    "next_action": "Being tested by the work on RFC-062. What is seen is written here.\n\n- The specification and the tools: we expected one named test beside each rule to be enough. It was wrong. We now expect that a list of places with a deliberate break for each is enough. Wrong if the separate reader of srs-rust#1791 finds a place that is not on the list.\n- A write lost nothing: we expect that reader to find no write that can lose a relation. Wrong if they find one that every test missed.\n- Leaving nobody behind: we expect a rehearsal on copies to find every place that names an engine build. Wrong if the day of the switch finds one more."
   },
   "lifecycleState": "open",
   "tags": [
@@ -18,7 +18,7 @@
     "driving-question"
   ],
   "createdAt": "2026-12-29T17:03:52.028713549+00:00",
-  "updatedAt": "2026-12-30T14:57:30.766089976+00:00",
+  "updatedAt": "2026-12-30T15:55:26.896288710+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "claude-code"
