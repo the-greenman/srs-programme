@@ -1,0 +1,27 @@
+{
+  "instanceId": "d43ee968-8550-463d-b6ac-8ba1100e8df4",
+  "typeId": "7f73b83e-4a5b-4c6d-8e9f-1a2b3c4d5e6f",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "exercise",
+  "fieldValues": {
+    "title": "How does somebody follow a meaning from one repository to where it came from in another?",
+    "thinking_reached": "The driving question of the domain Between repositories. The working answer so far: the holder of a relation names the other repository at one end, and the relation stays valid whether or not the other side can be reached. A check says when the far end cannot be found. Until this is built, the tie is an address written as text, which nothing checks.\n\nLearned 2026-12-30: one text address in a set of 356 named the wrong repository, and nothing had told us.",
+    "tensions": "- Pointing and reaching: a relation must stay true when the other repository is away, and is only useful when somebody can get there.\n- Open and private: a public repository that points into a private one tells the world that something is there.",
+    "unresolved_questions": "- Does anybody follow a checked link where they did not follow a written address?\n- Where does a person meet the link, and not only an agent or a command?\n- What should a reader see when the far end is private, or gone?",
+    "next_action": "Being tested by the work on RFC-062 (srs-rust#1782). Expected: once the text addresses are relations, an agent reaches the source of an idea in another repository without being told where it is. Wrong if nobody has followed one for a reason of their own by 28 February 2027. What is seen is written here."
+  },
+  "lifecycleState": "open",
+  "tags": [
+    "exercise",
+    "research",
+    "driving-question"
+  ],
+  "createdAt": "2026-12-30T14:57:02.778001817+00:00",
+  "updatedAt": "2026-12-30T14:57:02.778003774+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
