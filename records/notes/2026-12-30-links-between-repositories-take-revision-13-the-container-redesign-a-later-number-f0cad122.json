@@ -1,0 +1,25 @@
+{
+  "instanceId": "f0cad122-e789-48d1-8987-f59e6e06a266",
+  "title": "2026-12-30 · Links between repositories take revision 13, the container redesign a later number",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "asked",
+      "label": "What was asked",
+      "content": "Proposed as a lasting rule: a data revision takes its number when its work is ready, so finished work never waits behind unfinished work. The cost is one more switch-over of every repository when the container redesign lands. It would be wrong if the container work then has to undo something the links put in place. Asked: \"Do you agree to that rule, with links between repositories taking revision 13 and the container redesign taking a later number?\" This changes the ruling of 2026-12-20 (vignette ddd4133e, answer 3: \"14\")."
+    },
+    {
+      "name": "words",
+      "label": "The owner's words",
+      "content": "Yes, links take revision 13, containers take a later number."
+    }
+  ],
+  "createdAt": "2026-12-30T13:51:25.320271100+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
