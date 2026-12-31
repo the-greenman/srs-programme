@@ -1,0 +1,25 @@
+{
+  "instanceId": "969a2d7d-ec9f-4194-9883-df2c302ba30b",
+  "title": "2026-12-31 · A record can be superseded by a record in another repository",
+  "tags": [
+    "vignette"
+  ],
+  "sections": [
+    {
+      "name": "asked",
+      "label": "What was asked",
+      "content": "Question 6 on srs#1112: may a link to a record in another repository count as the link a record needs, for example to be marked \"superseded\"? Suggested: yes, refusing when we can see the record is not there and warning when we cannot check."
+    },
+    {
+      "name": "words",
+      "label": "The owner's words",
+      "content": "We can supercede with a remote record."
+    }
+  ],
+  "createdAt": "2026-12-31T09:55:10.766347162+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/note.json"
+}
