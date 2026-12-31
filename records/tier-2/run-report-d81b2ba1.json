@@ -1,0 +1,23 @@
+{
+  "instanceId": "d81b2ba1-6454-4c01-9032-bc76c6548fcb",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Agent-supported editor: run report 2026-12-31",
+    "run_date": "2026-12-31",
+    "chose": "WG Agent-supported editor: cycle 2026-12-30 11:30 to 2026-12-31 11:30 UTC\n1. Decisions for you: one new item. srs-rust#1795 (fix(relations): a refused write returns the finding's own code, answers bug srs-rust#1794; `gate:owner-merge`) is green on all six checks, reviewed with a reviewer quorum comment (approve), and waits for you to merge. Still on your desk, already reported: srs#1116 (`gate:owner-merge`, green and clean), srs-web#709 (P1 bug, `needs-input`, untouched since 2026-11-04) and srs-web#626 (`needs-input`; you answered 2026-12-29, what it waits for now is your judgement of the trial view). Action needed: approve (merge #1795 and #1116), decide (#709, #626). Urgency: medium.\n2. Decided within mandate: none. No session held: the group log holds no proposed decision, so nothing was ready to ratify.\n3. Done: 2 group PRs merged this cycle, both `gate:owner-merge` and merged by the owner account: srs-rust#1791 (link a record to a record in another repository, RFC-062, data revision 13; 2026-12-30 16:46) and srs#1117 (RFC-062 takes data revision 13; 2026-12-30 14:53). srs#1118 (move the specification to data revision 13) merged 2026-12-31 10:14, also owner-merge. 0 delegated, so no budget used. No quorum comment is on these three PRs; they were owner merges, so none was required.\n4. Stuck or lost: srs#1116 (namespace the four relation type keys, answers bug srs#1115) has been green and clean since 2026-12-29 and waits for you to merge. srs-rust#1795 as in 1. Needs-input: srs-web#709, #626. Housekeeping, repeated: srs-web#634 is open and `ready`, and the Builder released it again at 2026-12-31 04:23 because srs-web#867 already carries it (the remainder is outside srs-web); srs-rust#1527 is shipped by #1773 but still open and `ready`. Close both if their acceptance is met. No red gates. srs-vscode and semanticops.com had no group PRs.\n5. Budget: 0 of 10 delegated merges this cycle; 0 open delegated. Pause state: running.\n5b. Awaiting ratification: none recorded as proposed in the logs.\n6. Next: ready group issues: srs-web#847, #787, #634 (see 4), #601, srs-rust#1527 (see 4), srs#1030, srs#387. Top 3 in the Builder's order (no local priorities; P2, then oldest): srs-web#787, #601, #847. Open group PRs: 0 delegated, 2 owner-merge (srs#1116, srs-rust#1795). Budget left: 10. Queue fed for about 1 cycle. Waits on you: merging srs#1116 and srs-rust#1795, #709, #626. Fed by the analyst: not needed.\n6b. Exercises: none open.\n7. What we learned: the revision 13 work (RFC-062) went through three owner merges in two days with no delegated merges, so the group's budget is idle while the owner's merge queue is where flow waits. I1: `clerk measure` found 0 PRs merged in its window (it opens at the 11:30 cycleStart), so wrote no result; the useful/noisy/misleading line is yours to give in a session. I2 to I4: pending. Build triggers: ratified decisions are well past 10; srs-web#560 may be ready to unpark.\n\n",
+    "rationale": "No escalations raised: nothing outside the mandate or budget stopped a run that is not already an open ask (srs-web#709, #626) or an owner merge (srs#1116, srs-rust#1795). No decision was proposed in the group log, so no session was held.",
+    "figures": "Merged 0 of 10 delegated; 3 owner-merge (srs-rust#1791, srs#1117, srs#1118); 0 open delegated; 2 open owner-merge; running.",
+    "landed_as": "https://github.com/the-greenman/srs-programme/pull/962"
+  },
+  "createdAt": "2026-12-31T11:33:19.317304684+00:00",
+  "updatedAt": "2026-12-31T11:33:19.317308655+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
