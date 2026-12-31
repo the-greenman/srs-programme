@@ -1,0 +1,12 @@
+{
+  "$schema": "https://srs.semanticops.com/schema/2.0/relation.json",
+  "relationId": "b37f72e0-3700-494d-ac35-4f4fe08e9d2c",
+  "relationType": "com.mudemocracy.argument/within-boundary",
+  "sourceInstanceId": "10be365f-1bb8-4829-b29a-4f19c53075d5",
+  "targetInstanceId": "b3bcd516-35bf-4ea8-b264-9e61ad6b3b17",
+  "createdAt": "2026-12-31T18:54:41.247633020+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  }
+}

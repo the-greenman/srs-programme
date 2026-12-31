@@ -1,0 +1,23 @@
+{
+  "instanceId": "10be365f-1bb8-4829-b29a-4f19c53075d5",
+  "typeId": "eff00965-e1f5-4da0-bdfd-c7c705c3b8ea",
+  "typeVersion": 1,
+  "typeNamespace": "com.semanticops.method",
+  "typeName": "principle",
+  "fieldValues": {
+    "statement": "Spec first over shipping ahead",
+    "boundary_clause": "None: spec first always (owner ruling on C5, 2026-10-09). Sending a build, a draft or a preview to anyone outside the group counts as shipping, whoever asks for it and however early it is.",
+    "context": "Applies in the SRS implementation boundary. Rule evidenced by ADR-048 rule 1; the always clause is the owner's ruling on C5. Suggested change, 31 December 2026: the last sentence of the clause is new. In a test that day, agents were given this principle with its domain's page and asked what to do when a partner wanted a build before the specification was accepted. Five of six would have sent a draft build, reading 'shipping' as a release and not as sending something out. With or without the page, the principle as worded did not cover the case. Wrong if: agents given the new wording still send the draft, or the owner means partners to see work before the specification.",
+    "source_ref": [
+      "source-documents/boundaries-2026-10-09/proposal.md (section 3.3)",
+      "source-documents/boundaries-2026-10-09/proposal.md (section 4, owner ruling C5)"
+    ]
+  },
+  "createdAt": "2026-12-31T18:54:27.897146187+00:00",
+  "updatedAt": "2026-12-31T18:54:27.897159306+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "claude-code"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
