@@ -1,0 +1,23 @@
+{
+  "instanceId": "c450be51-3ad9-4bfa-a594-d11d3af7fb50",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Third-party ready: cycle close 2026-12-31",
+    "run_date": "2026-12-31",
+    "chose": "WG Third-party ready: cycle 2026-12-30 11:30 to 2026-12-31 11:30 UTC\n\nRunning (pause: ok). Nothing changed since the 12-30 report.\n1. Decisions for you: nothing new. Two decisions still wait on you, unchanged:\n- Proposed 38b627c5: do the twelve discovery exclusion scenarios test the result set or the Text Projection (srs#726 Q7)? Action needed: decide.\n- Proposed b67d003c: does an exclusion in a filter name one filter or a list (RFC-058 Open Question 2)? Action needed: decide. It holds srs#1102.\nOther proposed escalations in the group log are unchanged and not re-listed.\n\n2. Decided within mandate: none. No group PR merged, so no builder decision was ready and no group session was held.\n\n3. Done: 0 merges this cycle (0 delegated, 0 owner-merge). No quorum lines.\n\n4. Stuck or lost: the same 10 open group PRs, none pushed to since 12-18 (checked 12-31). Every one still has a red check.\n- srs#1103, #1102, #1096, #1079: red on pr-classification (no Mode, Cell, Door line in the body); #1096 also has a merge conflict.\n- srs-rust#1770, #1771, #1776, #1777: red on Schema Drift. The cause (srs-rust#1772) merged 12-26, so each only needs its branch updated from master.\n- srs-vscode#174: red on check-payload-schema-drift since 12-01. srs-web#874: red on E2E (Playwright).\nDay 13 of this stall: the budget is full of PRs nobody is assigned to repair, so the Builder opens nothing new.\n\n5. Budget: 0 of 10 delegated merges this cycle; 10 open, room 0. Pause state: running.\n5b. Awaiting ratification: none beyond the proposed escalations in 1.\n\n6. Next: the stall is the 10 stuck PRs holding the budget, not the queue. Local priorities: none. Group PRs in flight: 10; budget left 0. Queue fed for about 0 cycles of new opens until room frees. What waits on you: the two decisions; clearing or closing the stuck PRs would free the budget. Fed by the analyst: not needed.\n6b. Exercises: none open in the group log.\n\n7. What we learned: the same as yesterday; a full budget of mechanically red PRs stops the group without anyone being asked. I1: no result (nothing merged in the window); the useful/noisy/misleading line stays the owner's. I2 to I4: pending. Build triggers: not reached (srs-web#560 stays parked).\n",
+    "rationale": "No escalation was raised: no run stopped on something outside the mandate this cycle. The two open decisions and the stuck-PR stall were already brought to the owner on 2026-12-30.",
+    "figures": "0 merged, 10 open, budget room 0 of 10; pause ok; I1 no result.",
+    "landed_as": "PENDING"
+  },
+  "createdAt": "2026-12-31T11:34:55.750427118+00:00",
+  "updatedAt": "2026-12-31T11:34:55.750430221+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
