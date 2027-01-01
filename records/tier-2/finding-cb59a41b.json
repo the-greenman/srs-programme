@@ -13,7 +13,8 @@
       "rfc-drafter run session_01LP2XeJ5AkP33wcVUpSNRxb (2026-12-30 06:25 UTC): wg:third-party-ready pause cleared ('ok', cycle 2026-12-29T11:30Z) but room 0, 0 merged + 10 open of a budget of 10; all ten open group PRs carry a wg-quorum verdict=reject with red gates and no commit since: srs#1079 (12-04), srs-vscode#174 (12-01), srs#1096 (12-08, conflicting), srs-rust#1770 and #1771 (12-08), srs#1102 and #1103 (12-10), srs-rust#1776 and #1777 (12-17), srs-web#874 (12-18); so the only queued RFC request, srs#1012, could not be taken and no RFC was drafted",
       "rfc-drafter run session_01LP2XeEETyqCiac62CfnsrT (2026-12-30 12:25 UTC): new cycle 2026-12-30T11:30Z opened with the same ten rejected PRs still open (0 merged + 10 open of 10, room 0, pause ok), so srs#1012 again could not be taken; the stop now spans two budget cycles",
       "rfc-drafter runs 2026-12-31 06:25 and 12:25 UTC and 2027-01-01 00:25 UTC (session_01LP2XeHw7pBAd9q6y7agmwm): cycle 2026-12-31T11:30Z opened with the same ten rejected PRs still open and none updated since 2026-12-18 (0 merged + 10 open of 10, room 0, pause ok), so srs#1012 again could not be taken; the stop now spans three budget cycles and six drafter runs",
-      "rfc-drafter run 2027-01-01 06:25 UTC (session_01LP2XeHhbiKqwTQWiAqMJo3): cycle 2026-12-31T11:30Z still 0 merged + 10 open of 10 (room 0, pause ok); the same ten rejected PRs are open and none updated since 2026-12-18, so srs#1012 again could not be taken; seven drafter runs now"
+      "rfc-drafter run 2027-01-01 06:25 UTC (session_01LP2XeHhbiKqwTQWiAqMJo3): cycle 2026-12-31T11:30Z still 0 merged + 10 open of 10 (room 0, pause ok); the same ten rejected PRs are open and none updated since 2026-12-18, so srs#1012 again could not be taken; seven drafter runs now",
+      "rfc-drafter run 2027-01-01 12:25 UTC (session_01LP2XeGfDKNYaXNEpYJoTxJ): cycle 2027-01-01T11:30Z opened with the same ten PRs open (0 merged + 10 open of 10, room 0, pause ok), so srs#1012 again could not be taken; eight drafter runs now. Counter-evidence of movement: between 12:02 and 12:26 UTC all ten were reworked (master merged in, the rejected gate causes repaired, each marked ready for the reviewer seat again), so the lane should open once the reviewer seat passes them"
     ],
     "body": "Rework is the cheapest work in the system (the change is written and reviewed; only a gate is red) and it has no owner. A remedy: the builder's first step each run is its own group's rejected PRs, oldest first, before it picks a new issue."
   },
@@ -21,7 +22,7 @@
     "flow-stop"
   ],
   "createdAt": "2026-11-02T11:55:30.634814472+00:00",
-  "updatedAt": "2027-01-01T06:27:30.400249426+00:00",
+  "updatedAt": "2027-01-01T12:27:44.168979432+00:00",
   "createdBy": {
     "kind": "ai",
     "id": "agent:claude-code",
