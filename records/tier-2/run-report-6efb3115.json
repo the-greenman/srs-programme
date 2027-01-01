@@ -1,0 +1,23 @@
+{
+  "instanceId": "6efb3115-a94b-42bf-9e22-7424853628cb",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Agent-supported editor: run report 2027-01-01",
+    "run_date": "2027-01-01",
+    "chose": "WG Agent-supported editor: cycle 2026-12-31 11:30 to 2027-01-01 11:30 UTC\n1. Decisions for you: none new. Still on your desk, already reported: srs#1116 (`gate:owner-merge`, green and clean since 2026-12-29), srs-rust#1795 (`gate:owner-merge`, reviewed approve; it is now behind master, so it needs an update before it can merge), srs-web#709 (P1 bug, `needs-input`, untouched since 2026-11-04) and srs-web#626 (`needs-input`, waits for your judgement of the trial view). Action needed: approve (merge #1116 and #1795), decide (#709, #626). Urgency: medium.\n2. Decided within mandate: none. No session held: the group log holds no decision in `proposed`, so nothing was ready to ratify.\n3. Done: 0 group PRs merged this cycle. PRs merged in the governed repos were not group work (issue templates clerk#224, help refactor srs-web#894, validation de-duplication srs-rust#1800, srs-rust#1796 owner merge); none carries `wg:agent-editor`.\n4. Stuck or lost: srs#1116 and srs-rust#1795 as in 1. Needs-input: srs-web#709, #626. Housekeeping, repeated for a second report: srs-web#634 is open and `ready` although srs-web#867 carries it, and srs-rust#1527 is shipped by srs-rust#1773 but still open and `ready`. Close both if their acceptance is met. No red gates. No quorum comments were needed (no merges).\n5. Budget: 0 of 10 delegated merges this cycle; 0 open delegated. Pause state: running.\n5b. Awaiting ratification: none recorded as proposed in the logs.\n6. Next: ready group issues: srs-web#847, #787, #634 (see 4), #601, srs-rust#1527 (see 4), srs#1030, srs#387. Top 3 in the Builder's order (no local priorities; P2, then oldest): srs-web#787, #601, #847. Open group PRs: 0 delegated, 2 owner-merge. Budget left: 10. Queue fed for about 1 cycle. Waits on you: merging srs#1116 and srs-rust#1795, #709, #626. Fed by the analyst: not needed.\n6b. Exercises: none open.\n7. What we learned: the group's delegated budget has been idle for two cycles while two owner-merge bug fixes wait on you, so flow waits at the owner's merge queue, not in the build. I1: `clerk measure` found 0 PRs merged in its window (it opens at the 11:30 cycleStart), so wrote no result; the useful/noisy/misleading line is yours to give in a session. I2 to I4: pending. Build triggers: ratified decisions are well past 10; srs-web#560 may be ready to unpark. The 2026-12-31 report is not yet acknowledged; it brought an item, so one more unacknowledged report that brings something new would pause new work.",
+    "rationale": "No escalations raised: nothing outside the mandate or budget stopped a run that is not already an open ask (srs-web#709, #626) or an owner merge (srs#1116, srs-rust#1795). No decision was proposed in the group log, so no session was held.",
+    "figures": "Merged 0 of 10 delegated; 0 open delegated; 2 open owner-merge; running.",
+    "landed_as": "https://github.com/the-greenman/srs-programme/pull/969"
+  },
+  "createdAt": "2027-01-01T11:33:19.911777249+00:00",
+  "updatedAt": "2027-01-01T11:33:19.911786426+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
