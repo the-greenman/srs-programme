@@ -1,0 +1,23 @@
+{
+  "instanceId": "c1b83bdf-b0db-49f8-a251-aae92f828d87",
+  "typeId": "8d355a63-f6f5-4739-80f5-88376ce1e0bd",
+  "typeVersion": 1,
+  "typeNamespace": "com.mudemocracy.stewardship",
+  "typeName": "run-report",
+  "fieldValues": {
+    "title": "WG Third-party ready: cycle close 2027-01-02",
+    "run_date": "2027-01-02",
+    "chose": "WG Third-party ready: cycle 2027-01-01 11:30 to 2027-01-02 11:30 UTC\n\nRunning (pause: ok). The stall broke: three PRs merged, the first since the budget filled.\n1. Decisions for you: nothing new. Two decisions still wait on you, unchanged:\n- Proposed 38b627c5: do the twelve discovery exclusion scenarios test the result set or the Text Projection (srs#726 Q7)? Action needed: decide.\n- Proposed b67d003c: does an exclusion in a filter name one filter or a list (RFC-058 Open Question 2)? Action needed: decide. It holds srs#1102.\n\n2. Decided within mandate: none ratified. No merged PR named a builder decision, so no group session was held.\n\n3. Done: 3 merges (3 delegated, 0 owner-merge), each after a reject on a red gate that was cleared outside the diff, then an approve:\n- srs-rust#1770 render: a supplied container selects sections, never re-points one. builder tpr-builder / reviewer tpr-reviewer / mandate 83b841f1.\n- srs#1079 docs(usage): record update fieldValuesMode and note_update patch rules. builder tpr-builder / reviewer tpr-reviewer / mandate 00567bf1 (non-normative).\n- srs-vscode#174 record update merge mode instead of client-side field merges. builder tpr-builder / reviewer tpr-reviewer / mandate 00567bf1 (non-normative).\n\n4. Stuck or lost: 7 group PRs open, all now on fresh heads (pushed 01-01, after the 12-18 standstill); each still shows its last quorum as reject on an older head, so each needs a re-review.\n- srs-rust#1771, #1776, #1777: behind master; the Schema Drift cause (srs-rust#1772) is merged. New: srs-rust#1779 says a stale schema-sync PR holds Schema Drift red on sibling PRs.\n- srs#1096, #1102, #1103: #1102 and #1103 are red on pr-classification (body lacks the Mode, Cell, Door line).\n- srs-web#874: last quorum rejected on the E2E (Playwright) job at an older head; clean now.\nIssues stopped on needs-input: srs-rust#1765, #1536, #1397; srs#1085, #1077, #1074, #1053, #787. No claims released. Every merged PR carries a quorum line.\n\n5. Budget: 3 of 10 delegated merges this cycle; 7 open, room 3. Pause state: running.\n5b. Awaiting ratification: none beyond the two proposed escalations in 1 (opened 12-10 and 12-11, 23 and 22 days).\n\n6. Next: the queue is thin. Open `ready` + group issues: srs-rust#1769 (also blocked), srs-rust#1496, srs#1012 (a question), srs#851: 4 ready, 3 workable, budget 10. Queue running dry: 4 ready, budget 10. Needs feeding: the analyst can draw on the spec-to-implementation drift list and the open exercises. Top 3 in the Builder's order (no local priorities, so `priority:` then oldest): srs-rust#1496, srs#851, srs#1012. Group PRs in flight: 7; budget left 3. What waits on you: the two decisions. Fed by the analyst: not needed.\n6b. Exercises: none open in the group log.\n\n7. What we learned: the stall cleared when the red causes outside the PRs (schema mirror sync, a missing classification line) were fixed and heads refreshed; a full budget of mechanically red PRs stops the group until someone repairs them, and the repair came from the reviewer and builder, not the owner. I1: no result recorded for the cycle (the measure window opened at 11:30 today; an all-repo dry run for 01-01 to 01-02 showed 1 of 19 merged PRs grounded to a problem, not written). The useful/noisy/misleading line stays the owner's to give in a session. I2 to I4: pending. Build triggers: not reached (srs-web#560 stays parked).",
+    "rationale": "No escalation was raised: no run stopped on something outside the mandate this cycle. The two open decisions 38b627c5 and b67d003c are unchanged and already on the owner's desk.",
+    "figures": "3 merged (delegated), 7 open, budget room 3 of 10; pause ok; I1 no result recorded.",
+    "landed_as": "PENDING"
+  },
+  "createdAt": "2027-01-02T11:35:32.563369696+00:00",
+  "updatedAt": "2027-01-02T11:35:44.698437674+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:tpr-steward",
+    "name": "Third-party-ready steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
