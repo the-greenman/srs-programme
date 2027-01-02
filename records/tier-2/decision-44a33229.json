@@ -1,0 +1,30 @@
+{
+  "instanceId": "44a33229-aba0-4f00-a67b-14302198d7dc",
+  "typeId": "1fcad6a2-9f78-5e41-94ba-d82e88b822f3",
+  "typeVersion": 1,
+  "typeNamespace": "governance",
+  "typeName": "decision",
+  "fieldValues": {
+    "title": "Escalation: what code does a refused relation write return on the wire (srs-rust#1794, srs-rust#1795)?",
+    "decision_question": "When a relation write is refused, does a client read the reason from the error's own code (the fix waiting in srs-rust#1795) or from one general code `relation-validation` with the reason only in the message (today, and what the specification's conformance fixtures say)?",
+    "context": "Problem: srs-rust#1795 fixes bug srs-rust#1794, but its Test check is red and cannot go green alone. Five normative conformance scenarios in the specification (conformance/relations/scenarios.json), the cross-repository scenarios and the README table all say a refused relation write answers `relation-validation`. The fix returns the finding's own code (`relation-endpoint-unknown`, `relation-type-unknown`, ...). The builder will not weaken the test, and changing the fixtures is a change to normative conformance text, which needs a door.\nWhy it matters: clients are told to branch on the error code and never to read the message (ADR-048 rule 6). With one general code a client cannot tell a missing record from a malformed id without breaking that rule, which is the drift SP-01 names. Changing the code changes what every third party sees on a refusal.\nOptions and consequences: (A) The error's own code is the wire code. Needs Door 3 (an RFC-062 revision that states the code of a refused relation write, or Door 1 if a ruling already says so), a srs PR updating the five scenarios, the cross-repository scenarios and the README, and srs-rust#1795 merging right after it. Clients can branch on the reason. (B) Keep `relation-validation` and put the specific code in the error's `details`. The fixtures stay, srs-rust#1795 is reworked, and clients read a second field for the reason. (C) Leave it as it is and close both issues. The fixtures stay, and the rule that clients never read messages stays unmet for relations.\nRecommendation: A.\nAction needed: decide.\nUrgency: medium; srs-rust#1795 has been open since 2026-12-31 and now fails its own gate.\nAnswers: SP-01\nSource: srs-rust#1795 repair comment of 2027-01-01 16:22; srs-rust#1794; srs#1115.",
+    "friction": "A bug fix cannot land because the specification's own fixtures say the opposite, and the door to change those is not the builder's or the reviewer's to open. Without a ruling the PR stays red and the bug stays open.",
+    "alternatives_considered": "A. The error's own code is the wire code. Leads to: a normative change (Door 3 or Door 1), a spec PR and srs-rust#1795 landing together; clients can branch on the reason.\nB. Keep `relation-validation`, put the specific code in details. Leads to: no normative change to the code; srs-rust#1795 is reworked; clients read two places.\nC. Do nothing. Leads to: the fixtures and the code stay as they are; the bug stays open or is closed unfixed.",
+    "key_requirements": "One way per goal; clients branch on the code, never the message (ADR-048 rule 6); the spec fixtures and the engine say the same thing (SP-01); a normative change names its door.",
+    "decision_statement": "A refused relation write returns the finding's own code as the error code. An RFC-062 revision states it, the srs conformance scenarios and README are updated in one PR, and srs-rust#1795 merges right after it.",
+    "rationale": "It is the only option that meets ADR-048 rule 6 without a second field, and the spec and engine then agree.",
+    "revisit_when": "A client or third-party implementation depends on `relation-validation` as the code for a refused relation write, or the error-code list in the README grows past what clients can branch on.",
+    "next_steps": "If A: the owner names the door; the builder drafts the srs PR with the updated fixtures; srs-rust#1795 merges after it. If B: srs-rust#1795 is reworked to put the code in details. If C: both issues are closed with the reason.",
+    "owner": "human:the-greenman",
+    "status": "proposed"
+  },
+  "lifecycleState": "proposed",
+  "createdAt": "2027-01-02T11:33:38.333048270+00:00",
+  "updatedAt": "2027-01-02T11:33:42.621539629+00:00",
+  "createdBy": {
+    "kind": "ai",
+    "id": "agent:editor-steward",
+    "name": "Agent-supported editor steward"
+  },
+  "$schema": "https://srs.semanticops.com/schema/2.0/record.json"
+}
